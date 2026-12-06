@@ -108,6 +108,8 @@
     .about-phd { color:#186c60; background:#def2e9; border-radius:99px; padding:5px 12px; font-size:.8rem; }
     .about-intro { max-width:890px; margin:0; color:#42535f; }
     .about-intro strong { font-weight:600; }
+    .about-publications { max-width:890px; margin:12px 0 0; color:#42535f; }
+    #about-venues { scroll-margin-top:var(--anchor-offset); }
     .about-explorer { --about-violet:var(--violet); --about-teal:var(--teal); --about-copper:var(--amber); }
     .about-explorer [hidden] { display:none !important; }
     .about-tabs { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; padding:5px; margin-bottom:19px; background:linear-gradient(100deg,#f2eef9,#edf5f5 55%,#fbf2e9); border:1px solid #e3e2eb; border-radius:10px; }
@@ -142,12 +144,12 @@
     .about-card p { margin:0; color:#52616d; font-size:.88rem; line-height:1.6; }
     .about-panel-foot { display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:7px 18px; margin:15px 0 0; font-size:.82rem; color:var(--muted); }
     .about-panel-foot a { text-decoration:none; }
-    .about-personal { scroll-margin-top:var(--anchor-offset); margin:0 0 17px; }
+    .about-personal { scroll-margin-top:var(--anchor-offset); margin:15px 0 12px; }
     .about-personal h3 { margin:0 0 5px; color:#824c2f; }
     .about-personal p { margin:0; font-size:.9rem; }
     .about-personal p + p { margin-top:7px; }
-    .mode-tagline { margin:11px 0 12px; color:#824c2f; font:400 1.14rem/1.4 Georgia,"Times New Roman",serif; text-align:center; }
-    .personal-modes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin:0; }
+    .mode-tagline { margin:8px 0 0; color:#824c2f; font:400 1.14rem/1.4 Georgia,"Times New Roman",serif; text-align:center; }
+    .personal-modes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; max-width:720px; margin:0 auto; }
     .personal-modes figure { min-width:0; margin:0; overflow:hidden; border:1px solid #ecdac9; border-radius:8px; background:#fbf6f2; }
     .personal-modes img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:contain; background:#251f1b; }
     .personal-modes figcaption { display:grid; padding:7px 10px 8px; color:#485661; font-size:.82rem; text-align:center; }
@@ -182,43 +184,33 @@
     .trajectory-mobile span { display:block; color:#3e4d58; font-size:.92rem; line-height:1.55; }
     .venue { font-style:italic; color:var(--muted); }
     .status { display:inline-block; margin-left:5px; padding:1px 7px; border-radius:4px; background:#fbedd9; color:#8b5720; font-size:.78rem; font-weight:400; text-transform:uppercase; letter-spacing:.03em; }
-    #news { --section-accent:var(--amber); --section-tint:#fdf5eb; }
-    #about-venues { --section-accent:var(--teal); --section-tint:#edf7f4; }
-    #about-projects { --section-accent:var(--violet); --section-tint:#f5f0fc; }
-    .news-list,.selected-list,.ongoing-list { list-style:none; margin:0; padding:0; }
-    .news-list li { border-left:3px solid #ecdac9; padding-left:13px; }
-    .news-list h3,.selected-list h3,.ongoing-list h3 { margin:0 0 4px; color:var(--blue2); }
-    .news-list p,.selected-list p,.ongoing-list p { margin:0; color:#485661; font-size:.9rem; }
-    .news-list .selected-role,.selected-list .selected-role { color:var(--teal); font-size:.8rem; }
-    .selected-list > li,.ongoing-list > li { padding:12px 0; }
-    .selected-list > li + li,.ongoing-list > li + li { border-top:1px solid var(--line); }
-    .selected-list > li { display:grid; grid-template-columns:112px minmax(0,1fr); align-items:start; gap:14px; }
-    .selected-figure { display:block; }
-    .selected-figure img { display:block; width:100%; aspect-ratio:4/3; object-fit:contain; border:1px solid var(--line); border-radius:6px; background:#fff; }
-    .ongoing-list h3 { font-weight:600; }
-    .selected-list .entry-links,.ongoing-list .entry-links { margin-top:3px; font-size:.8rem; }
+    #news { --section-accent:var(--amber); }
+    #about-projects,#ongoing-details { --section-accent:var(--violet); }
+    section.plain-section { margin:24px 0; padding:0; border:0; border-radius:0; box-shadow:none; background:none; }
+    .plain-section h2 { margin:0 0 9px; padding:0; border:0; font-size:1.42rem; }
+    .news-entry { margin:0; color:#485661; font-size:.9rem; }
+    .news-entry time { color:var(--amber); font-weight:600; }
+    .research-titles { margin:0; padding-left:18px; font-size:.9rem; }
+    .research-titles li + li { margin-top:3px; }
+    .ongoing-list { list-style:none; margin:0; padding:0; }
+    .ongoing-list li { padding:8px 0; }
+    .ongoing-list li + li,.paper + .paper { border-top:1px solid var(--line); }
+    .ongoing-list h3 { margin:0 0 3px; color:var(--blue2); font-weight:600; }
+    .ongoing-list p { margin:0; color:#485661; font-size:.9rem; }
+    .ongoing-list .entry-links { margin-top:3px; font-size:.8rem; }
     .ongoing-list [id],.paper[id] { scroll-margin-top:var(--anchor-offset); }
     .full-publications > summary { width:fit-content; color:var(--blue); cursor:pointer; font-size:.9rem; }
-    .full-publications[open] > summary { margin-bottom:13px; }
-    .paper-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:17px; }
-    .paper-abstract { margin-top:13px; border-top:1px solid #dce3ed; padding-top:9px; }
-    .paper-abstract summary { cursor:pointer; color:#665084; font-size:.85rem; min-height:34px; padding:5px 0; }
-    .paper-abstract p { margin:8px 0 0; font-size:.88rem; line-height:1.75; color:#435460; overflow-wrap:anywhere; }
+    .full-publications[open] > summary { margin-bottom:4px; }
+    .paper { padding:8px 0; }
+    .paper-title { margin:0 0 3px; color:var(--blue2); font:400 1rem/1.36 Georgia,"Times New Roman",serif; }
+    .paper-meta { margin:0 0 2px; color:var(--muted); font-size:.82rem; line-height:1.5; }
+    .metric { display:inline-block; margin:0 3px; color:#17685b; white-space:nowrap; }
+    .paper-desc { margin:0; font-size:.86rem; line-height:1.5; }
+    .paper-links { display:flex; flex-wrap:wrap; gap:2px 12px; margin:2px 0 0; font-size:.8rem; }
+    .paper-abstract { margin-top:4px; font-size:.85rem; }
+    .paper-abstract summary { cursor:pointer; color:var(--violet); }
+    .paper-abstract p { margin:4px 0 0; color:#435460; }
     .paper-abstract summary:focus-visible { outline:2px solid #367d9f; outline-offset:4px; }
-    .paper { display:flex; flex-direction:column; min-width:0; min-height:100%; overflow:hidden; border:1px solid #cdddea; border-radius:9px; background:linear-gradient(160deg,#fff 35%,#f0f6fc); transition:transform .2s,box-shadow .2s; }
-    .paper:hover { transform:translateY(-2px); box-shadow:0 9px 24px rgba(25,55,70,.1); }
-    .paper img { width:100%; height:135px; min-height:135px; object-fit:cover; background:var(--blue2); }
-    .paper img.figure-thumb { object-fit:contain; padding:8px; background:#fff; }
-    .paper-body { display:flex; flex:1; flex-direction:column; padding:15px 16px; }
-    .paper-title { margin:0 0 7px; font:400 1rem/1.36 Georgia,"Times New Roman",serif; }
-    .paper-meta { margin:0 0 8px; color:var(--muted); font-size:.82rem; line-height:1.45; }
-    .metric { display:inline-block; margin:3px 2px 0 4px; padding:1px 6px; border-radius:4px; color:#17685b; background:#dff2e9; font-style:normal; font-weight:400; white-space:nowrap; }
-    .paper-desc { margin:0 0 10px; font-size:.86rem; line-height:1.5; }
-    .paper-links { display:flex; flex-wrap:wrap; gap:7px; margin-top:auto; padding-top:3px; }
-    .paper-links a { padding:3px 8px; border:1px solid #bdcfe4; border-radius:4px; background:#eaf2fd; font-size:.78rem; font-weight:400; }
-    .paper-links a[href*="scholar.google.com"] { color:var(--violet); background:#f0eafa; border-color:#d4c4e8; }
-    .compact { margin:5px 0; padding-left:21px; }
-    .compact li { margin:5px 0; }
     .service-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
     .service-card { display:flex; flex-direction:column; min-width:0; overflow:hidden; border:1px solid #e5d2dc; border-radius:9px; background:linear-gradient(150deg,#fff 35%,#fcf0f5); transition:transform .2s,box-shadow .2s; }
     .service-card:hover { transform:translateY(-2px); box-shadow:0 9px 24px rgba(25,55,70,.1); }
@@ -234,7 +226,7 @@
     .service-link { display:inline-block; padding:4px 9px; border:1px solid #dfbdce; border-radius:4px; color:#934260; background:#f8eaf1; font-size:.8rem; font-weight:400; }
     footer { text-align:center; color:var(--muted); padding:0 25px 36px; font-size:.88rem; }
     @media (max-width:900px) {
-      .paper-grid,.service-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .service-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
       .about-tab { padding:10px 6px; font-size:.82rem; gap:6px; }
     }
     @media (max-width:720px) {
@@ -249,7 +241,7 @@
       .avatar { margin:auto; width:150px; height:150px; }
       .actions,.tags,.socials { justify-content:center; }
       h1 { font-size:2.35rem; }
-      .two-col,.paper-grid,.service-grid { grid-template-columns:1fr; gap:20px; }
+      .two-col,.service-grid { grid-template-columns:1fr; gap:20px; }
       section { padding:25px 22px; }
       .trajectory-panel { padding:8px 0 0; }
       .trajectory-chart { display:none; }
@@ -264,7 +256,6 @@
       .about-panel-foot { align-items:flex-start; }
     }
     @media (max-width:480px) {
-      .paper img { height:125px; min-height:0; }
       .service-cover { height:230px; min-height:0; }
       .about-tabs { gap:3px; padding:4px; }
       .about-tab { gap:6px; padding:9px 5px; font-size:.78rem; }
@@ -273,7 +264,6 @@
       main { padding-left:18px; padding-right:18px; }
       section { padding-left:18px; padding-right:18px; }
       .experience-entry { padding:12px 14px; }
-      .selected-list > li { grid-template-columns:74px minmax(0,1fr); gap:10px; }
       .about-card { grid-template-columns:55px minmax(0,1fr); column-gap:11px; }
       .about-motif { width:55px; }
     }
@@ -290,9 +280,8 @@
       <div class="nav-links">
         <a href="#about">About Me</a>
         <a href="#news">News</a>
-        <a href="#about-venues">Selected Publications</a>
-        <a href="#about-projects">Ongoing Research</a>
         <a href="#experience">Research Experience</a>
+        <a href="#about-projects">Ongoing Research</a>
         <a href="#publications">Full Publication List</a>
         <a href="#service">Academic Service</a>
       </div>
@@ -325,94 +314,28 @@
         <span class="about-phd">PhD applications · Fall 2027</span>
       </div>
       <p class="about-intro">My undergraduate background is in Statistics and Economics, and I am currently pursuing a master's degree in Statistics and Econometrics at the University of Macau, with expected graduation in May 2027. I plan to pursue a PhD in Engineering at the State Key Laboratory of Internet of Things for Smart City (SKL-IOTSC), University of Macau, in 2027. My research focuses on <strong>AI for Science</strong>, combining stochastic processes, statistical inference, and mathematical optimization with graph learning, probabilistic diffusion models, Bayesian inference, and physics-informed neural operators. My interests include cross-domain generalization, learning across physical regimes, dynamical system identification, and uncertainty quantification, as well as neuro-symbolic learning, reinforcement learning, large language models (LLMs), and multi-agent systems for scientific reasoning and discovery. I currently serve as a Research Assistant at SKL-IOTSC and maintain active research collaborations and academic exchanges with researchers at the University of Macau, the University of Hong Kong, and Macquarie University in Australia.</p>
+      <p class="about-publications" id="about-venues">My publication record includes nine journal papers (eight published and one accepted) and one accepted AAMAS workshop paper. My published work includes articles in <a href="https://doi.org/10.1016/j.jare.2025.09.001" target="_blank" rel="noopener"><i>Journal of Advanced Research</i></a> (IF 17.1), <a href="https://doi.org/10.1016/j.patcog.2026.113418" target="_blank" rel="noopener"><i>Pattern Recognition</i></a> (IF 9.1), and <a href="https://doi.org/10.1016/j.neunet.2026.109274" target="_blank" rel="noopener"><i>Neural Networks</i></a> (IF 7.2). <a href="#research-stressgdiff">StressGDiff</a> has been accepted by <i>Reliability Engineering &amp; System Safety</i> (IF 13.7).</p>
+      <div class="about-personal" id="fitness-credentials">
+        <h3>Beyond Research</h3>
+        <p class="personal-note">Outside academia, I enjoy strength training, swimming, basketball, and boxing (181 cm / 77 kg). I obtained China's National Vocational Qualification for Fitness Coaches in 2025 and have a strong interest in posture improvement, fitness coaching, strength training, and healthy weight and fat management.</p>
+        <p class="personal-note">If you have any questions about fitness, exercise, or fat loss, feel free to reach out! I'm always happy to share my experience, and if you're in Macau, let's hit the gym together! 💪</p>
+      </div>
+      <div class="personal-modes">
+        <figure>
+          <img src="images/homepage/research-mode.gif" alt="White-shirt research animation" width="960" height="540" loading="lazy" decoding="async">
+          <figcaption><strong>Research Mode</strong></figcaption>
+        </figure>
+        <figure>
+          <img src="images/homepage/gym-mode.gif" alt="Black-shirt strength-training animation" width="960" height="540" loading="lazy" decoding="async">
+          <figcaption><strong>Gym Mode</strong></figcaption>
+        </figure>
+      </div>
+      <p class="mode-tagline"><strong>Training models by day, training muscles by night.</strong></p>
     </section>
 
-    <section id="news">
+    <section id="news" class="plain-section">
       <h2>News</h2>
-      <ol class="news-list">
-        <li>
-          <h3><time datetime="2026">2026</time> · Paper Acceptance</h3>
-          <p>Excited to share that our paper, <a href="#research-stressgdiff">StressGDiff: Risk-Guided Heterogeneous Graph Diffusion for Stress-Scenario Discovery in Renewable-Rich Power Systems</a>, has been accepted by <em>Reliability Engineering &amp; System Safety (RESS)</em>.</p>
-          <p class="selected-role">Second Author &amp; Corresponding Author</p>
-        </li>
-      </ol>
-    </section>
-
-    <section id="about-venues">
-      <h2>Selected Publications</h2>
-      <ol class="selected-list">
-        <li>
-          <a class="selected-figure" href="paper-images/stressgdiff-overview-20261023.webp" target="_blank" rel="noopener" aria-label="Open the framework figure for Reliability Engineering &amp; System Safety (RESS)"><img src="paper-images/stressgdiff-overview-20261023.webp" alt="StressGDiff framework overview from the manuscript" loading="lazy" decoding="async"></a>
-          <div>
-            <h3>Reliability Engineering &amp; System Safety (RESS)</h3>
-            <p class="selected-role">Second Author &amp; Corresponding Author · Accepted · 2026</p>
-            <p>StressGDiff: Risk-Guided Heterogeneous Graph Diffusion for Stress-Scenario Discovery in Renewable-Rich Power Systems</p>
-            <p class="entry-links"><a href="#research-stressgdiff">Full entry</a></p>
-          </div>
-        </li>
-        <li>
-          <a class="selected-figure" href="paper-images/dung-beetle-framework.jpg" target="_blank" rel="noopener" aria-label="Open the framework figure for Neural Networks (NN)"><img src="paper-images/dung-beetle-framework.jpg" alt="Adaptive population-reduction mechanism from the published paper" loading="lazy" decoding="async"></a>
-          <div>
-            <h3>Neural Networks (NN)</h3>
-            <p class="selected-role">First Author · 2026</p>
-            <p>Multi-strategy enhanced dung beetle algorithm and its application for bankruptcy prediction</p>
-            <p class="entry-links"><a href="https://doi.org/10.1016/j.neunet.2026.109274" target="_blank" rel="noopener">DOI</a></p>
-          </div>
-        </li>
-        <li>
-          <a class="selected-figure" href="paper-images/beaver-framework.jpg" target="_blank" rel="noopener" aria-label="Open the framework figure for Journal of Advanced Research (JAR)"><img src="paper-images/beaver-framework.jpg" alt="Graphical abstract of the Beaver Behavior Optimizer paper" loading="lazy" decoding="async"></a>
-          <div>
-            <h3>Journal of Advanced Research (JAR)</h3>
-            <p class="selected-role">Co-first Author · 2025</p>
-            <p>Beaver Behavior optimizer for solar PV parameter identification and engineering problems</p>
-            <p class="entry-links"><a href="https://doi.org/10.1016/j.jare.2025.09.001" target="_blank" rel="noopener">DOI</a></p>
-          </div>
-        </li>
-        <li>
-          <a class="selected-figure" href="paper-images/rppg-framework.jpg" target="_blank" rel="noopener" aria-label="Open the framework figure for Pattern Recognition (PR)"><img src="paper-images/rppg-framework.jpg" alt="FLNM-Net architecture from the published paper" loading="lazy" decoding="async"></a>
-          <div>
-            <h3>Pattern Recognition (PR)</h3>
-            <p class="selected-role">Co-author · 2026</p>
-            <p>FLNM-Net: Frequency-Adaptive and Luminance-Noise Aware Mask Network for rPPG</p>
-            <p class="entry-links"><a href="https://doi.org/10.1016/j.patcog.2026.113418" target="_blank" rel="noopener">DOI</a></p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <section id="about-projects">
-      <h2>Ongoing Research</h2>
-      <ol class="ongoing-list">
-        <li id="research-sturd">
-          <h3>STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</h3>
-          <p>Physics-guided probabilistic transfer learning across heterogeneous physical environments, combining hierarchical residual diffusion, regional adaptation, learning-curve analysis, and Wasserstein geometry to investigate the mechanisms of knowledge transfer and uncertainty generalization under data scarcity.</p>
-        </li>
-        <li id="research-ei-hlrd">
-          <h3>HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</h3>
-          <p>Physics-guided generative modeling that integrates deterministic spectral anchoring with hierarchical residual diffusion to characterize joint probabilistic distributions, cross-period dependence, extreme engineering demands, and physical consistency.</p>
-          <p class="entry-links"><a href="paper-images/hfda-pc-hrd-framework-20261121.webp" target="_blank" rel="noopener">Framework figure</a></p>
-        </li>
-        <li id="research-dmgdn">
-          <h3>DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</h3>
-          <p>Dynamic graph learning and diffusion-based modeling for structural change detection in nonstationary complex systems, focusing on evolving dependency structures, multivariate dynamics, interpretable diagnostics, and applications in financial and engineering systems.</p>
-          <p class="entry-links"><a href="paper-images/dmgdn-workflow-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
-        </li>
-        <li id="research-pic-go">
-          <h3>PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</h3>
-          <p>Physics-informed neural operators integrating frozen physical dynamics with selective neural residual correction, focusing on generalization across hidden physical regimes, dynamical system prediction, and physically consistent learning.</p>
-          <p class="entry-links"><a href="paper-images/pic-go-overview-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
-        </li>
-        <li id="research-fadc">
-          <h3>FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</h3>
-          <p>LLM-driven scientific knowledge discovery through structured intent compilation, symbolic constraint validation, and controllable subgroup search, bridging natural-language research requirements with interpretable and reproducible computational discovery.</p>
-          <p class="entry-links"><a href="paper-images/fadc-overview-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
-        </li>
-        <li id="current-agent-study">
-          <h3>Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</h3>
-          <p>LLM-driven generative multi-agent modeling integrating economic theory, heterogeneous agent behavior, and complex systems simulation to investigate AI adoption dynamics, risk propagation, collective behavior, and risk governance mechanisms.</p>
-          <p class="entry-links"><a href="https://arxiv.org/abs/2608.15181" target="_blank" rel="noopener">arXiv preprint</a></p>
-        </li>
-      </ol>
+      <p class="news-entry"><time datetime="2026">2026</time> · <a href="#research-stressgdiff">StressGDiff</a> accepted by <i>Reliability Engineering &amp; System Safety</i> (second and corresponding author).</p>
     </section>
 
     <section id="experience">
@@ -448,23 +371,19 @@
       </div>
     </section>
 
-    <section id="more-about-me" aria-label="Beyond Research and research foundations">
-      <div class="personal-modes">
-        <figure>
-          <img src="images/homepage/research-mode.gif" alt="White-shirt research animation" width="960" height="540" loading="lazy" decoding="async">
-          <figcaption><strong>Research Mode</strong></figcaption>
-        </figure>
-        <figure>
-          <img src="images/homepage/gym-mode.gif" alt="Black-shirt strength-training animation" width="960" height="540" loading="lazy" decoding="async">
-          <figcaption><strong>Gym Mode</strong></figcaption>
-        </figure>
-      </div>
-      <p class="mode-tagline"><strong>Training models by day, training muscles by night.</strong></p>
-      <div class="about-personal" id="fitness-credentials">
-        <h3>Beyond Research</h3>
-        <p class="personal-note">Outside academia, I enjoy strength training, swimming, basketball, and boxing (181 cm / 77 kg). I obtained China's National Vocational Qualification for Fitness Coaches in 2025 and have a strong interest in posture improvement, fitness coaching, strength training, and healthy weight and fat management.</p>
-        <p class="personal-note">If you have any questions about fitness, exercise, or fat loss, feel free to reach out! I'm always happy to share my experience, and if you're in Macau, let's hit the gym together! 💪</p>
-      </div>
+    <section id="about-projects" class="plain-section">
+      <h2>Ongoing Research</h2>
+      <ul class="research-titles">
+        <li><a href="#research-sturd">STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</a></li>
+        <li><a href="#research-ei-hlrd">HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</a></li>
+        <li><a href="#research-dmgdn">DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</a></li>
+        <li><a href="#research-pic-go">PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</a></li>
+        <li><a href="#research-fadc">FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</a></li>
+        <li><a href="#current-agent-study">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</a></li>
+      </ul>
+    </section>
+
+    <section id="more-about-me" aria-label="Research foundations and trajectory">
       <div class="about-explorer" id="about-explorer">
         <div class="about-tabs" aria-label="Explore my research" hidden>
           <button class="about-tab" type="button" id="about-tab-foundations" aria-controls="about-foundations">
@@ -606,31 +525,109 @@
       </div>
     </section>
 
-    <section id="publications">
+    <section id="publications" class="plain-section">
       <h2>Full Publication List</h2>
       <details class="full-publications">
         <summary>View all 10 entries</summary>
-        <div class="paper-grid">
+        <div class="paper-list">
           <article class="paper" id="research-stressgdiff">
-            <a href="paper-images/stressgdiff-overview-20261023.webp" target="_blank" rel="noopener" aria-label="Open StressGDiff overview at full size"><img class="figure-thumb" src="paper-images/stressgdiff-overview-20261023.webp" alt="StressGDiff framework overview from the manuscript" width="2000" height="1386" loading="lazy" decoding="async"></a>
-            <div class="paper-body">
-              <h3 class="paper-title">StressGDiff: Risk-Guided Heterogeneous Graph Diffusion for Stress-Scenario Discovery in Renewable-Rich Power Systems</h3>
-              <p class="paper-meta"><strong>Dedai Wei</strong> · <span class="venue">Reliability Engineering &amp; System Safety</span>, 2026 · Second Author &amp; Corresponding Author <span class="status">Accepted</span></p>
-              <p class="paper-desc">Risk-guided graph diffusion for rare but credible load, renewable, and price stress trajectories.</p>
-              <details class="paper-abstract"><summary>Read abstract</summary><p>As wind and solar penetration increases, power-system reliability risk is shifting from conventional capacity adequacy toward trajectory-level stress driven by load, renewable availability, reserve pressure, ramping demand, and scarcity-sensitive market signals. This paper proposes StressGDiff, a risk-guided heterogeneous graph diffusion framework for reliability-oriented stress screening in renewable-rich power systems. StressGDiff learns a graph-conditioned diffusion prior over load, wind, solar, and price nodes. During inference, the frozen prior is guided by train-derived objectives for net-load peaks, reserve-pressure accumulation, compound scarcity, and price-stress co-occurrence. Range, ramp, capacity, and hour-conditioned guardrails constrain the search to credible operating regions. On PJM 2023 test windows, StressGDiff increases the stress discovery rate from 0.114 to 0.999 and raises the reserve-pressure integral from 8.6 to 221.1 GWh, with zero raw range violations. On a 2024–2025 external holdout, the stress discovery rate reaches 1.000 and the reserve-pressure integral reaches 278.0 GWh. Robustness tests, mechanism interpretation, reserve screening, and RTS-GMLC DC-OPF replay show stable stress discovery associated with sustained reserve pressure, renewable drought, compound scarcity, and stronger load-shedding consequences. StressGDiff provides an interpretable stress-screening layer for reserve planning and operational risk identification in renewable-rich power systems.</p></details>
-            </div>
+            <h3 class="paper-title">StressGDiff: Risk-Guided Heterogeneous Graph Diffusion for Stress-Scenario Discovery in Renewable-Rich Power Systems</h3>
+            <p class="paper-meta"><strong>Dedai Wei</strong> · <span class="venue">Reliability Engineering &amp; System Safety</span>, 2026 · Second Author &amp; Corresponding Author <span class="status">Accepted</span> <span class="metric">JCR Q1 · IF 13.7</span></p>
+            <p class="paper-desc">Risk-guided graph diffusion for rare but credible load, renewable, and price stress trajectories.</p>
+            <p class="paper-links"><a href="paper-images/stressgdiff-overview-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
+            <details class="paper-abstract"><summary>Read abstract</summary><p>As wind and solar penetration increases, power-system reliability risk is shifting from conventional capacity adequacy toward trajectory-level stress driven by load, renewable availability, reserve pressure, ramping demand, and scarcity-sensitive market signals. This paper proposes StressGDiff, a risk-guided heterogeneous graph diffusion framework for reliability-oriented stress screening in renewable-rich power systems. StressGDiff learns a graph-conditioned diffusion prior over load, wind, solar, and price nodes. During inference, the frozen prior is guided by train-derived objectives for net-load peaks, reserve-pressure accumulation, compound scarcity, and price-stress co-occurrence. Range, ramp, capacity, and hour-conditioned guardrails constrain the search to credible operating regions. On PJM 2023 test windows, StressGDiff increases the stress discovery rate from 0.114 to 0.999 and raises the reserve-pressure integral from 8.6 to 221.1 GWh, with zero raw range violations. On a 2024–2025 external holdout, the stress discovery rate reaches 1.000 and the reserve-pressure integral reaches 278.0 GWh. Robustness tests, mechanism interpretation, reserve screening, and RTS-GMLC DC-OPF replay show stable stress discovery associated with sustained reserve pressure, renewable drought, compound scarcity, and stronger load-shedding consequences. StressGDiff provides an interpretable stress-screening layer for reserve planning and operational risk identification in renewable-rich power systems.</p></details>
           </article>
-          <article class="paper"><img class="figure-thumb" src="paper-images/dung-beetle-framework.jpg" alt="Adaptive population-reduction mechanism from the published paper"><div class="paper-body"><h3 class="paper-title">Multi-strategy enhanced dung beetle algorithm and its application for bankruptcy prediction</h3><p class="paper-meta"><strong>Wei, D.</strong>, Ouyang, K., et al. · <span class="venue">Neural Networks</span>, 2026 <span class="metric">JCR Q1 · IF 6.3</span></p><p class="paper-desc">Multi-strategy stochastic optimization with neural prediction and feature selection.</p><div class="paper-links"><a href="https://doi.org/10.1016/j.neunet.2026.109274" target="_blank" rel="noopener">DOI</a><a href="https://scholar.google.com/scholar?q=%22Multi-strategy+enhanced+dung+beetle+algorithm+and+its+application+for+bankruptcy+prediction%22" target="_blank" rel="noopener">Scholar</a></div></div></article>
-          <article class="paper"><img class="figure-thumb" src="paper-images/agent-overview.png" alt="Overview of the generative-agent simulation from the arXiv paper"><div class="paper-body"><h3 class="paper-title"><a href="https://arxiv.org/abs/2608.15181" target="_blank" rel="noopener">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</a></h3><p class="paper-meta">Yuan, Y., <strong>Wei, D.</strong>, et al. · <span class="venue">AAMAS Workshop</span>, 2026 <span class="status">Accepted</span></p><p class="paper-desc">Generative agents simulate heterogeneous AI-adoption decisions and evaluate risk-transfer mechanisms.</p><div class="paper-links"><a href="https://arxiv.org/abs/2608.15181" target="_blank" rel="noopener">arXiv preprint</a><a href="https://arxiv.org/pdf/2608.15181" target="_blank" rel="noopener">PDF</a><a href="https://scholar.google.com/scholar?q=%22Insurance+as+AI+Risk+Infrastructure%3A+A+Generative-Agent+Simulation+of+AI+Adoption%22" target="_blank" rel="noopener">Scholar</a></div></div></article>
-          <article class="paper"><img class="figure-thumb" src="paper-images/digital-framework.png" alt="Research framework from the published paper"><div class="paper-body"><h3 class="paper-title">Digital inclusive finance and high-quality enterprise development</h3><p class="paper-meta"><strong>Wei, D.</strong>, et al. · <span class="venue">Scientific Reports</span>, 2025 <span class="metric">JCR Q1 · IF 4.3</span></p><p class="paper-desc">A hybrid statistical and deep-learning framework for complex panel data.</p><div class="paper-links"><a href="https://doi.org/10.1038/s41598-025-14610-y" target="_blank" rel="noopener">DOI</a><a href="https://scholar.google.com/scholar?q=%22A+comprehensive+analysis+of+digital+inclusive+finance%27s+influence+on+high+quality+enterprise+development%22" target="_blank" rel="noopener">Scholar</a></div></div></article>
-          <article class="paper"><img class="figure-thumb" src="paper-images/low-carbon-framework.svg" alt="Causal evaluation framework for the low-carbon pilot city study"><div class="paper-body"><h3 class="paper-title">Low-carbon Pilot Cities and Financialization of Listed Companies</h3><p class="paper-meta">Wan, M., <strong>Wei, D.</strong>, et al. · <span class="venue">Finance Research Letters</span>, 2025 <span class="metric">JCR Q1 · IF 7.6</span></p><p class="paper-desc">Causal modeling, mechanism testing, and robust policy-effect estimation.</p><div class="paper-links"><a href="https://doi.org/10.1016/j.frl.2024.106386" target="_blank" rel="noopener">DOI</a><a href="https://scholar.google.com/scholar?q=%22Low-carbon+Pilot+Cities+and+Financialization+of+Listed+Companies%22" target="_blank" rel="noopener">Scholar</a></div></div></article>
-          <article class="paper"><img class="figure-thumb" src="paper-images/beaver-framework.jpg" alt="Graphical abstract of the Beaver Behavior Optimizer paper"><div class="paper-body"><h3 class="paper-title">Beaver Behavior optimizer for solar PV parameter identification and engineering problems</h3><p class="paper-meta">Ouyang, K., <strong>Wei, D.</strong>, et al. · <span class="venue">Journal of Advanced Research</span>, 2025 <span class="metric">JCR Q1 · IF 13.0</span></p><p class="paper-desc">Nature-inspired stochastic optimization for photovoltaic parameter identification.</p><div class="paper-links"><a href="https://doi.org/10.1016/j.jare.2025.09.001" target="_blank" rel="noopener">DOI</a><a href="https://scholar.google.com/scholar?q=%22Beaver+Behavior+optimizer%22+%22solar+PV+parameter+identification%22" target="_blank" rel="noopener">Scholar</a></div></div></article>
-          <article class="paper"><img class="figure-thumb" src="paper-images/bird-framework.png" alt="MOEBS-Transformer framework from the published paper"><div class="paper-body"><h3 class="paper-title">Multiple Objectives Escaping Bird Search Optimization for Transformer stock prediction</h3><p class="paper-meta"><strong>Wei, D.</strong>, et al. · <span class="venue">Scientific Reports</span>, 2025 <span class="metric">JCR Q1 · IF 4.3</span></p><p class="paper-desc">Multi-objective search coupled with a Transformer prediction architecture.</p><div class="paper-links"><a href="https://doi.org/10.1038/s41598-025-88883-8" target="_blank" rel="noopener">DOI</a><a href="https://scholar.google.com/scholar?q=%22Multiple+Objectives+Escaping+Bird+Search+Optimization%22" target="_blank" rel="noopener">Scholar</a></div></div></article>
-          <article class="paper"><img class="figure-thumb" src="paper-images/uav-pareto.jpg" alt="Pareto optimization diagram from the published paper"><div class="paper-body"><h3 class="paper-title">Multi-objective Red-billed Blue Magpie Optimizer for UAV path planning</h3><p class="paper-meta">Ouyang, K., <strong>Wei, D.</strong>, et al. · <span class="venue">Results in Engineering</span>, 2025 <span class="metric">JCR Q1 · IF 7.9</span></p><p class="paper-desc">Pareto optimization for safe, smooth, and efficient three-dimensional paths.</p><div class="paper-links"><a href="https://doi.org/10.1016/j.rineng.2025.106785" target="_blank" rel="noopener">DOI</a><a href="https://scholar.google.com/scholar?q=%22Multi-objective+Red-billed+Blue+Magpie+Optimizer%22" target="_blank" rel="noopener">Scholar</a></div></div></article>
-          <article class="paper"><img class="figure-thumb" src="paper-images/newton-optimizer.jpg" alt="Optimizer mechanism diagram from the published paper"><div class="paper-body"><h3 class="paper-title">Newton Downhill Optimizer for engineering optimization and breast-cancer feature selection</h3><p class="paper-meta">Xiao, W., <strong>Wei, D.</strong>, et al. · <span class="venue">Biomedical Signal Processing and Control</span>, 2025 <span class="metric">JCR Q1 · IF 4.9</span></p><p class="paper-desc">A Newton-inspired optimizer for engineering search and compact feature selection.</p><div class="paper-links"><a href="https://doi.org/10.1016/j.bspc.2025.109184" target="_blank" rel="noopener">DOI</a><a href="https://scholar.google.com/scholar?q=%22Newton+Downhill+Optimizer%22+%22Breast+Cancer+Feature+Selection%22" target="_blank" rel="noopener">Scholar</a></div></div></article>
-          <article class="paper"><img class="figure-thumb" src="paper-images/rppg-framework.jpg" alt="FLNM-Net architecture from the published paper"><div class="paper-body"><h3 class="paper-title">FLNM-Net: Frequency-Adaptive and Luminance-Noise Aware Mask Network for rPPG</h3><p class="paper-meta">Xiao, W., Ouyang, K., …, <strong>Wei, D.</strong>, et al. · <span class="venue">Pattern Recognition</span>, 2026 <span class="metric">JCR Q1 · IF 7.5</span></p><p class="paper-desc">Frequency-adaptive neural masking for robust physiological-signal extraction from video.</p><div class="paper-links"><a href="https://doi.org/10.1016/j.patcog.2026.113418" target="_blank" rel="noopener">DOI</a><a href="https://scholar.google.com/scholar?q=%22FLNM-Net%22+%22rPPG%22" target="_blank" rel="noopener">Scholar</a></div></div></article>
+          <article class="paper">
+            <h3 class="paper-title">Multi-strategy enhanced dung beetle algorithm and its application for bankruptcy prediction</h3>
+            <p class="paper-meta"><strong>Wei, D.</strong>, Ouyang, K., et al. · <span class="venue">Neural Networks</span>, 2026 <span class="metric">JCR Q1 · IF 7.2</span> · First Author</p>
+            <p class="paper-desc">Multi-strategy stochastic optimization with neural prediction and feature selection.</p>
+            <p class="paper-links"><a href="https://doi.org/10.1016/j.neunet.2026.109274" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22Multi-strategy+enhanced+dung+beetle+algorithm+and+its+application+for+bankruptcy+prediction%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/dung-beetle-framework.jpg" target="_blank" rel="noopener">Framework figure</a></p>
+          </article>
+          <article class="paper">
+            <h3 class="paper-title"><a href="https://arxiv.org/abs/2608.15181" rel="noopener" target="_blank">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</a></h3>
+            <p class="paper-meta">Yuan, Y., <strong>Wei, D.</strong>, et al. · <span class="venue">AAMAS Workshop</span>, 2026 <span class="status">Accepted</span></p>
+            <p class="paper-desc">Generative agents simulate heterogeneous AI-adoption decisions and evaluate risk-transfer mechanisms.</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2608.15181" rel="noopener" target="_blank">arXiv preprint</a><a href="https://arxiv.org/pdf/2608.15181" rel="noopener" target="_blank">PDF</a><a href="https://scholar.google.com/scholar?q=%22Insurance+as+AI+Risk+Infrastructure%3A+A+Generative-Agent+Simulation+of+AI+Adoption%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/agent-overview.png" target="_blank" rel="noopener">Framework figure</a></p>
+          </article>
+          <article class="paper">
+            <h3 class="paper-title">Digital inclusive finance and high-quality enterprise development</h3>
+            <p class="paper-meta"><strong>Wei, D.</strong>, et al. · <span class="venue">Scientific Reports</span>, 2025 <span class="metric">JCR Q1 · IF 4.3</span></p>
+            <p class="paper-desc">A hybrid statistical and deep-learning framework for complex panel data.</p>
+            <p class="paper-links"><a href="https://doi.org/10.1038/s41598-025-14610-y" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22A+comprehensive+analysis+of+digital+inclusive+finance%27s+influence+on+high+quality+enterprise+development%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/digital-framework.png" target="_blank" rel="noopener">Framework figure</a></p>
+          </article>
+          <article class="paper">
+            <h3 class="paper-title">Low-carbon Pilot Cities and Financialization of Listed Companies</h3>
+            <p class="paper-meta">Wan, M., <strong>Wei, D.</strong>, et al. · <span class="venue">Finance Research Letters</span>, 2025 <span class="metric">JCR Q1 · IF 7.6</span></p>
+            <p class="paper-desc">Causal modeling, mechanism testing, and robust policy-effect estimation.</p>
+            <p class="paper-links"><a href="https://doi.org/10.1016/j.frl.2024.106386" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22Low-carbon+Pilot+Cities+and+Financialization+of+Listed+Companies%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/low-carbon-framework.svg" target="_blank" rel="noopener">Framework figure</a></p>
+          </article>
+          <article class="paper">
+            <h3 class="paper-title">Beaver Behavior optimizer for solar PV parameter identification and engineering problems</h3>
+            <p class="paper-meta">Ouyang, K., <strong>Wei, D.</strong>, et al. · <span class="venue">Journal of Advanced Research</span>, 2025 <span class="metric">JCR Q1 · IF 17.1</span> · Co-first Author</p>
+            <p class="paper-desc">Nature-inspired stochastic optimization for photovoltaic parameter identification.</p>
+            <p class="paper-links"><a href="https://doi.org/10.1016/j.jare.2025.09.001" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22Beaver+Behavior+optimizer%22+%22solar+PV+parameter+identification%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/beaver-framework.jpg" target="_blank" rel="noopener">Framework figure</a></p>
+          </article>
+          <article class="paper">
+            <h3 class="paper-title">Multiple Objectives Escaping Bird Search Optimization for Transformer stock prediction</h3>
+            <p class="paper-meta"><strong>Wei, D.</strong>, et al. · <span class="venue">Scientific Reports</span>, 2025 <span class="metric">JCR Q1 · IF 4.3</span></p>
+            <p class="paper-desc">Multi-objective search coupled with a Transformer prediction architecture.</p>
+            <p class="paper-links"><a href="https://doi.org/10.1038/s41598-025-88883-8" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22Multiple+Objectives+Escaping+Bird+Search+Optimization%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/bird-framework.png" target="_blank" rel="noopener">Framework figure</a></p>
+          </article>
+          <article class="paper">
+            <h3 class="paper-title">Multi-objective Red-billed Blue Magpie Optimizer for UAV path planning</h3>
+            <p class="paper-meta">Ouyang, K., <strong>Wei, D.</strong>, et al. · <span class="venue">Results in Engineering</span>, 2025 <span class="metric">JCR Q1 · IF 7.9</span></p>
+            <p class="paper-desc">Pareto optimization for safe, smooth, and efficient three-dimensional paths.</p>
+            <p class="paper-links"><a href="https://doi.org/10.1016/j.rineng.2025.106785" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22Multi-objective+Red-billed+Blue+Magpie+Optimizer%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/uav-pareto.jpg" target="_blank" rel="noopener">Framework figure</a></p>
+          </article>
+          <article class="paper">
+            <h3 class="paper-title">Newton Downhill Optimizer for engineering optimization and breast-cancer feature selection</h3>
+            <p class="paper-meta">Xiao, W., <strong>Wei, D.</strong>, et al. · <span class="venue">Biomedical Signal Processing and Control</span>, 2025 <span class="metric">JCR Q1 · IF 4.9</span></p>
+            <p class="paper-desc">A Newton-inspired optimizer for engineering search and compact feature selection.</p>
+            <p class="paper-links"><a href="https://doi.org/10.1016/j.bspc.2025.109184" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22Newton+Downhill+Optimizer%22+%22Breast+Cancer+Feature+Selection%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/newton-optimizer.jpg" target="_blank" rel="noopener">Framework figure</a></p>
+          </article>
+          <article class="paper">
+            <h3 class="paper-title">FLNM-Net: Frequency-Adaptive and Luminance-Noise Aware Mask Network for rPPG</h3>
+            <p class="paper-meta">Xiao, W., Ouyang, K., …, <strong>Wei, D.</strong>, et al. · <span class="venue">Pattern Recognition</span>, 2026 <span class="metric">JCR Q1 · IF 9.1</span> · Co-author</p>
+            <p class="paper-desc">Frequency-adaptive neural masking for robust physiological-signal extraction from video.</p>
+            <p class="paper-links"><a href="https://doi.org/10.1016/j.patcog.2026.113418" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22FLNM-Net%22+%22rPPG%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/rppg-framework.jpg" target="_blank" rel="noopener">Framework figure</a></p>
+          </article>
         </div>
       </details>
+    </section>
+
+    <section id="ongoing-details" class="plain-section">
+      <h2>Ongoing Research Details</h2>
+      <ol class="ongoing-list">
+        <li id="research-sturd">
+          <h3>STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</h3>
+          <p>Physics-guided probabilistic transfer learning across heterogeneous physical environments, combining hierarchical residual diffusion, regional adaptation, learning-curve analysis, and Wasserstein geometry to investigate the mechanisms of knowledge transfer and uncertainty generalization under data scarcity.</p>
+        </li>
+        <li id="research-ei-hlrd">
+          <h3>HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</h3>
+          <p>Physics-guided generative modeling that integrates deterministic spectral anchoring with hierarchical residual diffusion to characterize joint probabilistic distributions, cross-period dependence, extreme engineering demands, and physical consistency.</p>
+          <p class="entry-links"><a href="paper-images/hfda-pc-hrd-framework-20261121.webp" target="_blank" rel="noopener">Framework figure</a></p>
+        </li>
+        <li id="research-dmgdn">
+          <h3>DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</h3>
+          <p>Dynamic graph learning and diffusion-based modeling for structural change detection in nonstationary complex systems, focusing on evolving dependency structures, multivariate dynamics, interpretable diagnostics, and applications in financial and engineering systems.</p>
+          <p class="entry-links"><a href="paper-images/dmgdn-workflow-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
+        </li>
+        <li id="research-pic-go">
+          <h3>PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</h3>
+          <p>Physics-informed neural operators integrating frozen physical dynamics with selective neural residual correction, focusing on generalization across hidden physical regimes, dynamical system prediction, and physically consistent learning.</p>
+          <p class="entry-links"><a href="paper-images/pic-go-overview-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
+        </li>
+        <li id="research-fadc">
+          <h3>FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</h3>
+          <p>LLM-driven scientific knowledge discovery through structured intent compilation, symbolic constraint validation, and controllable subgroup search, bridging natural-language research requirements with interpretable and reproducible computational discovery.</p>
+          <p class="entry-links"><a href="paper-images/fadc-overview-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
+        </li>
+        <li id="current-agent-study">
+          <h3>Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</h3>
+          <p>LLM-driven generative multi-agent modeling integrating economic theory, heterogeneous agent behavior, and complex systems simulation to investigate AI adoption dynamics, risk propagation, collective behavior, and risk governance mechanisms.</p>
+          <p class="entry-links"><a href="https://arxiv.org/abs/2608.15181" target="_blank" rel="noopener">arXiv preprint</a></p>
+        </li>
+      </ol>
     </section>
 
     <section id="service">
