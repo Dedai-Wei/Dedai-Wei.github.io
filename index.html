@@ -190,8 +190,9 @@
     .plain-section h2 { margin:0 0 9px; padding:0; border:0; font-size:1.42rem; }
     .news-entry { margin:0; color:#485661; font-size:.9rem; }
     .news-entry time { color:var(--amber); font-weight:600; }
-    .research-titles { margin:0; padding-left:18px; font-size:.9rem; }
+    .research-titles { scroll-margin-top:var(--anchor-offset); margin:8px 0 0; padding-left:18px; font-size:.9rem; }
     .research-titles li + li { margin-top:3px; }
+    .research-state { color:var(--muted); font-size:.82rem; white-space:nowrap; }
     .ongoing-list { list-style:none; margin:0; padding:0; }
     .ongoing-list li { padding:8px 0; }
     .ongoing-list li + li,.paper + .paper { border-top:1px solid var(--line); }
@@ -278,10 +279,9 @@
     <div class="nav-inner">
       <a class="brand" href="#top">Dedai Wei</a>
       <div class="nav-links">
+        <a href="#news">News &amp; Ongoing Research</a>
         <a href="#about">About Me</a>
-        <a href="#news">News</a>
         <a href="#experience">Research Experience</a>
-        <a href="#about-projects">Ongoing Research</a>
         <a href="#publications">Full Publication List</a>
         <a href="#service">Academic Service</a>
       </div>
@@ -308,6 +308,19 @@
   </header>
 
   <main>
+    <section id="news" class="plain-section">
+      <h2>News &amp; Ongoing Research</h2>
+      <p class="news-entry"><time datetime="2026">2026</time> · <a href="#research-stressgdiff">StressGDiff</a> accepted by <i>Reliability Engineering &amp; System Safety</i> (second and corresponding author).</p>
+      <ul class="research-titles" id="about-projects">
+        <li><a href="#research-sturd">STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</a><span class="research-state"> · Manuscript</span></li>
+        <li><a href="#research-ei-hlrd">HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</a><span class="research-state"> · Manuscript</span></li>
+        <li><a href="#research-dmgdn">DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</a><span class="research-state"> · Under Review</span></li>
+        <li><a href="#research-pic-go">PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</a><span class="research-state"> · Manuscript</span></li>
+        <li><a href="#research-fadc">FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</a><span class="research-state"> · Under Review</span></li>
+        <li><a href="#current-agent-study">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</a><span class="research-state"> · Under Review (Extended Version)</span></li>
+      </ul>
+    </section>
+
     <section id="about">
       <div class="about-heading">
         <h2>About Me</h2>
@@ -331,11 +344,6 @@
         </figure>
       </div>
       <p class="mode-tagline"><strong>Training models by day, training muscles by night.</strong></p>
-    </section>
-
-    <section id="news" class="plain-section">
-      <h2>News</h2>
-      <p class="news-entry"><time datetime="2026">2026</time> · <a href="#research-stressgdiff">StressGDiff</a> accepted by <i>Reliability Engineering &amp; System Safety</i> (second and corresponding author).</p>
     </section>
 
     <section id="experience">
@@ -369,18 +377,6 @@
           <p class="experience-papers"><strong>Related Paper:</strong> <a href="https://arxiv.org/abs/2608.15181" target="_blank" rel="noopener">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</a></p>
         </article>
       </div>
-    </section>
-
-    <section id="about-projects" class="plain-section">
-      <h2>Ongoing Research</h2>
-      <ul class="research-titles">
-        <li><a href="#research-sturd">STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</a></li>
-        <li><a href="#research-ei-hlrd">HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</a></li>
-        <li><a href="#research-dmgdn">DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</a></li>
-        <li><a href="#research-pic-go">PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</a></li>
-        <li><a href="#research-fadc">FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</a></li>
-        <li><a href="#current-agent-study">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</a></li>
-      </ul>
     </section>
 
     <section id="more-about-me" aria-label="Research foundations and trajectory">
