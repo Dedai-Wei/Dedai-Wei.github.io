@@ -106,7 +106,7 @@
     .about-heading { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px 22px; margin-bottom:18px; padding-bottom:12px; border-bottom:2px solid var(--section-accent); }
     .about-heading h2 { margin:0; padding:0; border:0; }
     .about-phd { color:#186c60; background:#def2e9; border-radius:99px; padding:5px 12px; font-size:.8rem; }
-    .about-intro { max-width:890px; margin:0 0 22px; color:#42535f; }
+    .about-intro { max-width:890px; margin:0; color:#42535f; }
     .about-intro strong { font-weight:600; }
     .about-explorer { --about-violet:var(--violet); --about-teal:var(--teal); --about-copper:var(--amber); }
     .about-explorer [hidden] { display:none !important; }
@@ -290,9 +290,9 @@
       <div class="nav-links">
         <a href="#about">About Me</a>
         <a href="#news">News</a>
-        <a href="#experience">Research Experience</a>
         <a href="#about-venues">Selected Publications</a>
         <a href="#about-projects">Ongoing Research</a>
+        <a href="#experience">Research Experience</a>
         <a href="#publications">Full Publication List</a>
         <a href="#service">Academic Service</a>
       </div>
@@ -325,6 +325,130 @@
         <span class="about-phd">PhD applications · Fall 2027</span>
       </div>
       <p class="about-intro">My undergraduate background is in Statistics and Economics, and I am currently pursuing a master's degree in Statistics and Econometrics at the University of Macau, with expected graduation in May 2027. I plan to pursue a PhD in Engineering at the State Key Laboratory of Internet of Things for Smart City (SKL-IOTSC), University of Macau, in 2027. My research focuses on <strong>AI for Science</strong>, combining stochastic processes, statistical inference, and mathematical optimization with graph learning, probabilistic diffusion models, Bayesian inference, and physics-informed neural operators. My interests include cross-domain generalization, learning across physical regimes, dynamical system identification, and uncertainty quantification, as well as neuro-symbolic learning, reinforcement learning, large language models (LLMs), and multi-agent systems for scientific reasoning and discovery. I currently serve as a Research Assistant at SKL-IOTSC and maintain active research collaborations and academic exchanges with researchers at the University of Macau, the University of Hong Kong, and Macquarie University in Australia.</p>
+    </section>
+
+    <section id="news">
+      <h2>News</h2>
+      <ol class="news-list">
+        <li>
+          <h3><time datetime="2026">2026</time> · Paper Acceptance</h3>
+          <p>Excited to share that our paper, <a href="#research-stressgdiff">StressGDiff: Risk-Guided Heterogeneous Graph Diffusion for Stress-Scenario Discovery in Renewable-Rich Power Systems</a>, has been accepted by <em>Reliability Engineering &amp; System Safety (RESS)</em>.</p>
+          <p class="selected-role">Second Author &amp; Corresponding Author</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="about-venues">
+      <h2>Selected Publications</h2>
+      <ol class="selected-list">
+        <li>
+          <a class="selected-figure" href="paper-images/stressgdiff-overview-20261023.webp" target="_blank" rel="noopener" aria-label="Open the framework figure for Reliability Engineering &amp; System Safety (RESS)"><img src="paper-images/stressgdiff-overview-20261023.webp" alt="StressGDiff framework overview from the manuscript" loading="lazy" decoding="async"></a>
+          <div>
+            <h3>Reliability Engineering &amp; System Safety (RESS)</h3>
+            <p class="selected-role">Second Author &amp; Corresponding Author · Accepted · 2026</p>
+            <p>StressGDiff: Risk-Guided Heterogeneous Graph Diffusion for Stress-Scenario Discovery in Renewable-Rich Power Systems</p>
+            <p class="entry-links"><a href="#research-stressgdiff">Full entry</a></p>
+          </div>
+        </li>
+        <li>
+          <a class="selected-figure" href="paper-images/dung-beetle-framework.jpg" target="_blank" rel="noopener" aria-label="Open the framework figure for Neural Networks (NN)"><img src="paper-images/dung-beetle-framework.jpg" alt="Adaptive population-reduction mechanism from the published paper" loading="lazy" decoding="async"></a>
+          <div>
+            <h3>Neural Networks (NN)</h3>
+            <p class="selected-role">First Author · 2026</p>
+            <p>Multi-strategy enhanced dung beetle algorithm and its application for bankruptcy prediction</p>
+            <p class="entry-links"><a href="https://doi.org/10.1016/j.neunet.2026.109274" target="_blank" rel="noopener">DOI</a></p>
+          </div>
+        </li>
+        <li>
+          <a class="selected-figure" href="paper-images/beaver-framework.jpg" target="_blank" rel="noopener" aria-label="Open the framework figure for Journal of Advanced Research (JAR)"><img src="paper-images/beaver-framework.jpg" alt="Graphical abstract of the Beaver Behavior Optimizer paper" loading="lazy" decoding="async"></a>
+          <div>
+            <h3>Journal of Advanced Research (JAR)</h3>
+            <p class="selected-role">Co-first Author · 2025</p>
+            <p>Beaver Behavior optimizer for solar PV parameter identification and engineering problems</p>
+            <p class="entry-links"><a href="https://doi.org/10.1016/j.jare.2025.09.001" target="_blank" rel="noopener">DOI</a></p>
+          </div>
+        </li>
+        <li>
+          <a class="selected-figure" href="paper-images/rppg-framework.jpg" target="_blank" rel="noopener" aria-label="Open the framework figure for Pattern Recognition (PR)"><img src="paper-images/rppg-framework.jpg" alt="FLNM-Net architecture from the published paper" loading="lazy" decoding="async"></a>
+          <div>
+            <h3>Pattern Recognition (PR)</h3>
+            <p class="selected-role">Co-author · 2026</p>
+            <p>FLNM-Net: Frequency-Adaptive and Luminance-Noise Aware Mask Network for rPPG</p>
+            <p class="entry-links"><a href="https://doi.org/10.1016/j.patcog.2026.113418" target="_blank" rel="noopener">DOI</a></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="about-projects">
+      <h2>Ongoing Research</h2>
+      <ol class="ongoing-list">
+        <li id="research-sturd">
+          <h3>STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</h3>
+          <p>Physics-guided probabilistic transfer learning across heterogeneous physical environments, combining hierarchical residual diffusion, regional adaptation, learning-curve analysis, and Wasserstein geometry to investigate the mechanisms of knowledge transfer and uncertainty generalization under data scarcity.</p>
+        </li>
+        <li id="research-ei-hlrd">
+          <h3>HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</h3>
+          <p>Physics-guided generative modeling that integrates deterministic spectral anchoring with hierarchical residual diffusion to characterize joint probabilistic distributions, cross-period dependence, extreme engineering demands, and physical consistency.</p>
+          <p class="entry-links"><a href="paper-images/hfda-pc-hrd-framework-20261121.webp" target="_blank" rel="noopener">Framework figure</a></p>
+        </li>
+        <li id="research-dmgdn">
+          <h3>DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</h3>
+          <p>Dynamic graph learning and diffusion-based modeling for structural change detection in nonstationary complex systems, focusing on evolving dependency structures, multivariate dynamics, interpretable diagnostics, and applications in financial and engineering systems.</p>
+          <p class="entry-links"><a href="paper-images/dmgdn-workflow-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
+        </li>
+        <li id="research-pic-go">
+          <h3>PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</h3>
+          <p>Physics-informed neural operators integrating frozen physical dynamics with selective neural residual correction, focusing on generalization across hidden physical regimes, dynamical system prediction, and physically consistent learning.</p>
+          <p class="entry-links"><a href="paper-images/pic-go-overview-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
+        </li>
+        <li id="research-fadc">
+          <h3>FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</h3>
+          <p>LLM-driven scientific knowledge discovery through structured intent compilation, symbolic constraint validation, and controllable subgroup search, bridging natural-language research requirements with interpretable and reproducible computational discovery.</p>
+          <p class="entry-links"><a href="paper-images/fadc-overview-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
+        </li>
+        <li id="current-agent-study">
+          <h3>Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</h3>
+          <p>LLM-driven generative multi-agent modeling integrating economic theory, heterogeneous agent behavior, and complex systems simulation to investigate AI adoption dynamics, risk propagation, collective behavior, and risk governance mechanisms.</p>
+          <p class="entry-links"><a href="https://arxiv.org/abs/2608.15181" target="_blank" rel="noopener">arXiv preprint</a></p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="experience">
+      <h2>Research Experience</h2>
+      <div class="experience-list">
+        <article class="experience-entry">
+          <h3>Physics-guided Generative AI &amp; Bayesian Inference</h3>
+          <p class="experience-meta"><strong>2026–Present · Research Assistant</strong> · <a href="https://skliotsc.um.edu.mo/" target="_blank" rel="noopener">State Key Laboratory of Internet of Things for Smart City, University of Macau</a> · Prof. <a href="https://feg.um.edu.mo/people/sckuok/" target="_blank" rel="noopener">Sin-Chi Kuok</a> (former Macao Fellow; Research at Cornell; Visiting Scholar at Oxford &amp; Cambridge)</p>
+          <p>Development of physics-guided generative models and Bayesian inference methods, integrating probabilistic diffusion, physical constraints, and transfer learning for uncertainty quantification and system identification, with applications in earthquake engineering and structural health monitoring (SHM).</p>
+          <p class="experience-papers"><strong>Related Papers:</strong> <a href="#research-ei-hlrd">Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</a> (Manuscript); Cross-regional transfer of probabilistic seismic response spectra in data-scarce subduction regions (Manuscript).</p>
+        </article>
+        <article class="experience-entry">
+          <h3>Neuro-symbolic Learning &amp; Reinforcement Learning</h3>
+          <p class="experience-meta"><strong>2026–Present · Research Assistant</strong> · <a href="https://skliotsc.um.edu.mo/" target="_blank" rel="noopener">State Key Laboratory of Internet of Things for Smart City, University of Macau</a> · Prof. <a href="https://www.um.edu.mo/news-and-press-releases/press-release/detail/62583/" target="_blank" rel="noopener">Hongcai Zhang</a> (PhD, Tsinghua; Postdoc, UC Berkeley) &amp; Dr. Dundun Liu (PhD, SJTU)</p>
+          <p>Research on neuro-symbolic intelligence and reinforcement learning for complex energy systems, integrating neural networks, symbolic reasoning, retrieval-augmented generation (RAG), and physical constraints, with an emphasis on interpretable knowledge discovery, counterfactual reasoning, intelligent optimization, and physically consistent decision-making.</p>
+        </article>
+        <article class="experience-entry">
+          <h3>Time Series Analysis &amp; Econometric Theory</h3>
+          <p class="experience-meta"><strong>2025–2026 · Research Assistant</strong> · Department of Economics, University of Macau · Prof. <a href="https://econ.fss.um.edu.mo/avada_portfolio/yang-zu/" target="_blank" rel="noopener">Yang Zu</a> (PhD in Econometrics, University of Amsterdam &amp; Tinbergen Institute)</p>
+          <p>Research on nonstationary time series, stochastic processes, statistical inference, and econometric theory, focusing on high-frequency volatility estimation, time-varying statistical properties, dynamic dependence structures, and the underlying statistical mechanisms of complex stochastic systems.</p>
+        </article>
+        <article class="experience-entry">
+          <h3>Information Geometry &amp; Interpretable Representation Learning</h3>
+          <p class="experience-meta"><strong>Research Collaboration</strong> · Department of Applied Finance, Macquarie University · Prof. <a href="https://researchers.mq.edu.au/en/persons/yin-liao" target="_blank" rel="noopener">Yin Liao</a> (PhD, ANU)</p>
+          <p>Investigation of information representation and learning mechanisms in high-dimensional unstructured data through information entropy, spectral geometry, graph diffusion, optimal transport, and machine learning. Research focuses on information preservation, geometric structures, and predictive utility across representation spaces, with applications in financial risk modeling and interpretable artificial intelligence.</p>
+        </article>
+        <article class="experience-entry">
+          <h3>Generative Multi-agent Systems &amp; Computational Social Science</h3>
+          <p class="experience-meta"><strong>2026 · Research Collaboration</strong> · Department of Computer Science, University of Hong Kong · Xinwu Ye (PhD Student, HKU; former RA, Yale)</p>
+          <p>Research on LLM-driven generative multi-agent systems, integrating agent-based modeling, economic theory, and complex systems simulation to investigate the relationships between individual decision-making, agent interactions, and emergent collective behavior, with an emphasis on AI adoption dynamics, risk propagation, and governance mechanisms.</p>
+          <p class="experience-papers"><strong>Related Paper:</strong> <a href="https://arxiv.org/abs/2608.15181" target="_blank" rel="noopener">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="more-about-me" aria-label="Beyond Research and research foundations">
       <div class="personal-modes">
         <figure>
           <img src="images/homepage/research-mode.gif" alt="White-shirt research animation" width="960" height="540" loading="lazy" decoding="async">
@@ -480,127 +604,6 @@
           </div>
         </div>
       </div>
-    </section>
-
-    <section id="news">
-      <h2>News</h2>
-      <ol class="news-list">
-        <li>
-          <h3><time datetime="2026">2026</time> · Paper Acceptance</h3>
-          <p>Excited to share that our paper, <a href="#research-stressgdiff">StressGDiff: Risk-Guided Heterogeneous Graph Diffusion for Stress-Scenario Discovery in Renewable-Rich Power Systems</a>, has been accepted by <em>Reliability Engineering &amp; System Safety (RESS)</em>.</p>
-          <p class="selected-role">Second Author &amp; Corresponding Author</p>
-        </li>
-      </ol>
-    </section>
-
-    <section id="experience">
-      <h2>Research Experience</h2>
-      <div class="experience-list">
-        <article class="experience-entry">
-          <h3>Physics-guided Generative AI &amp; Bayesian Inference</h3>
-          <p class="experience-meta"><strong>2026–Present · Research Assistant</strong> · <a href="https://skliotsc.um.edu.mo/" target="_blank" rel="noopener">State Key Laboratory of Internet of Things for Smart City, University of Macau</a> · Prof. <a href="https://feg.um.edu.mo/people/sckuok/" target="_blank" rel="noopener">Sin-Chi Kuok</a> (former Macao Fellow; Research at Cornell; Visiting Scholar at Oxford &amp; Cambridge)</p>
-          <p>Development of physics-guided generative models and Bayesian inference methods, integrating probabilistic diffusion, physical constraints, and transfer learning for uncertainty quantification and system identification, with applications in earthquake engineering and structural health monitoring (SHM).</p>
-          <p class="experience-papers"><strong>Related Papers:</strong> <a href="#research-ei-hlrd">Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</a> (Manuscript); Cross-regional transfer of probabilistic seismic response spectra in data-scarce subduction regions (Manuscript).</p>
-        </article>
-        <article class="experience-entry">
-          <h3>Neuro-symbolic Learning &amp; Reinforcement Learning</h3>
-          <p class="experience-meta"><strong>2026–Present · Research Assistant</strong> · <a href="https://skliotsc.um.edu.mo/" target="_blank" rel="noopener">State Key Laboratory of Internet of Things for Smart City, University of Macau</a> · Prof. <a href="https://www.um.edu.mo/news-and-press-releases/press-release/detail/62583/" target="_blank" rel="noopener">Hongcai Zhang</a> (PhD, Tsinghua; Postdoc, UC Berkeley) &amp; Dr. Dundun Liu (PhD, SJTU)</p>
-          <p>Research on neuro-symbolic intelligence and reinforcement learning for complex energy systems, integrating neural networks, symbolic reasoning, retrieval-augmented generation (RAG), and physical constraints, with an emphasis on interpretable knowledge discovery, counterfactual reasoning, intelligent optimization, and physically consistent decision-making.</p>
-        </article>
-        <article class="experience-entry">
-          <h3>Time Series Analysis &amp; Econometric Theory</h3>
-          <p class="experience-meta"><strong>2025–2026 · Research Assistant</strong> · Department of Economics, University of Macau · Prof. <a href="https://econ.fss.um.edu.mo/avada_portfolio/yang-zu/" target="_blank" rel="noopener">Yang Zu</a> (PhD in Econometrics, University of Amsterdam &amp; Tinbergen Institute)</p>
-          <p>Research on nonstationary time series, stochastic processes, statistical inference, and econometric theory, focusing on high-frequency volatility estimation, time-varying statistical properties, dynamic dependence structures, and the underlying statistical mechanisms of complex stochastic systems.</p>
-        </article>
-        <article class="experience-entry">
-          <h3>Information Geometry &amp; Interpretable Representation Learning</h3>
-          <p class="experience-meta"><strong>Research Collaboration</strong> · Department of Applied Finance, Macquarie University · Prof. <a href="https://researchers.mq.edu.au/en/persons/yin-liao" target="_blank" rel="noopener">Yin Liao</a> (PhD, ANU)</p>
-          <p>Investigation of information representation and learning mechanisms in high-dimensional unstructured data through information entropy, spectral geometry, graph diffusion, optimal transport, and machine learning. Research focuses on information preservation, geometric structures, and predictive utility across representation spaces, with applications in financial risk modeling and interpretable artificial intelligence.</p>
-        </article>
-        <article class="experience-entry">
-          <h3>Generative Multi-agent Systems &amp; Computational Social Science</h3>
-          <p class="experience-meta"><strong>2026 · Research Collaboration</strong> · Department of Computer Science, University of Hong Kong · Xinwu Ye (PhD Student, HKU; former RA, Yale)</p>
-          <p>Research on LLM-driven generative multi-agent systems, integrating agent-based modeling, economic theory, and complex systems simulation to investigate the relationships between individual decision-making, agent interactions, and emergent collective behavior, with an emphasis on AI adoption dynamics, risk propagation, and governance mechanisms.</p>
-          <p class="experience-papers"><strong>Related Paper:</strong> <a href="https://arxiv.org/abs/2608.15181" target="_blank" rel="noopener">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</a></p>
-        </article>
-      </div>
-    </section>
-
-    <section id="about-venues">
-      <h2>Selected Publications</h2>
-      <ol class="selected-list">
-        <li>
-          <a class="selected-figure" href="paper-images/stressgdiff-overview-20261023.webp" target="_blank" rel="noopener" aria-label="Open the framework figure for Reliability Engineering &amp; System Safety (RESS)"><img src="paper-images/stressgdiff-overview-20261023.webp" alt="StressGDiff framework overview from the manuscript" loading="lazy" decoding="async"></a>
-          <div>
-            <h3>Reliability Engineering &amp; System Safety (RESS)</h3>
-            <p class="selected-role">Second Author &amp; Corresponding Author · Accepted · 2026</p>
-            <p>StressGDiff: Risk-Guided Heterogeneous Graph Diffusion for Stress-Scenario Discovery in Renewable-Rich Power Systems</p>
-            <p class="entry-links"><a href="#research-stressgdiff">Full entry</a></p>
-          </div>
-        </li>
-        <li>
-          <a class="selected-figure" href="paper-images/dung-beetle-framework.jpg" target="_blank" rel="noopener" aria-label="Open the framework figure for Neural Networks (NN)"><img src="paper-images/dung-beetle-framework.jpg" alt="Adaptive population-reduction mechanism from the published paper" loading="lazy" decoding="async"></a>
-          <div>
-            <h3>Neural Networks (NN)</h3>
-            <p class="selected-role">First Author · 2026</p>
-            <p>Multi-strategy enhanced dung beetle algorithm and its application for bankruptcy prediction</p>
-            <p class="entry-links"><a href="https://doi.org/10.1016/j.neunet.2026.109274" target="_blank" rel="noopener">DOI</a></p>
-          </div>
-        </li>
-        <li>
-          <a class="selected-figure" href="paper-images/beaver-framework.jpg" target="_blank" rel="noopener" aria-label="Open the framework figure for Journal of Advanced Research (JAR)"><img src="paper-images/beaver-framework.jpg" alt="Graphical abstract of the Beaver Behavior Optimizer paper" loading="lazy" decoding="async"></a>
-          <div>
-            <h3>Journal of Advanced Research (JAR)</h3>
-            <p class="selected-role">Co-first Author · 2025</p>
-            <p>Beaver Behavior optimizer for solar PV parameter identification and engineering problems</p>
-            <p class="entry-links"><a href="https://doi.org/10.1016/j.jare.2025.09.001" target="_blank" rel="noopener">DOI</a></p>
-          </div>
-        </li>
-        <li>
-          <a class="selected-figure" href="paper-images/rppg-framework.jpg" target="_blank" rel="noopener" aria-label="Open the framework figure for Pattern Recognition (PR)"><img src="paper-images/rppg-framework.jpg" alt="FLNM-Net architecture from the published paper" loading="lazy" decoding="async"></a>
-          <div>
-            <h3>Pattern Recognition (PR)</h3>
-            <p class="selected-role">Co-author · 2026</p>
-            <p>FLNM-Net: Frequency-Adaptive and Luminance-Noise Aware Mask Network for rPPG</p>
-            <p class="entry-links"><a href="https://doi.org/10.1016/j.patcog.2026.113418" target="_blank" rel="noopener">DOI</a></p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <section id="about-projects">
-      <h2>Ongoing Research</h2>
-      <ol class="ongoing-list">
-        <li id="research-sturd">
-          <h3>STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</h3>
-          <p>Physics-guided probabilistic transfer learning across heterogeneous physical environments, combining hierarchical residual diffusion, regional adaptation, learning-curve analysis, and Wasserstein geometry to investigate the mechanisms of knowledge transfer and uncertainty generalization under data scarcity.</p>
-        </li>
-        <li id="research-ei-hlrd">
-          <h3>HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</h3>
-          <p>Physics-guided generative modeling that integrates deterministic spectral anchoring with hierarchical residual diffusion to characterize joint probabilistic distributions, cross-period dependence, extreme engineering demands, and physical consistency.</p>
-          <p class="entry-links"><a href="paper-images/hfda-pc-hrd-framework-20261121.webp" target="_blank" rel="noopener">Framework figure</a></p>
-        </li>
-        <li id="research-dmgdn">
-          <h3>DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</h3>
-          <p>Dynamic graph learning and diffusion-based modeling for structural change detection in nonstationary complex systems, focusing on evolving dependency structures, multivariate dynamics, interpretable diagnostics, and applications in financial and engineering systems.</p>
-          <p class="entry-links"><a href="paper-images/dmgdn-workflow-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
-        </li>
-        <li id="research-pic-go">
-          <h3>PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</h3>
-          <p>Physics-informed neural operators integrating frozen physical dynamics with selective neural residual correction, focusing on generalization across hidden physical regimes, dynamical system prediction, and physically consistent learning.</p>
-          <p class="entry-links"><a href="paper-images/pic-go-overview-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
-        </li>
-        <li id="research-fadc">
-          <h3>FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</h3>
-          <p>LLM-driven scientific knowledge discovery through structured intent compilation, symbolic constraint validation, and controllable subgroup search, bridging natural-language research requirements with interpretable and reproducible computational discovery.</p>
-          <p class="entry-links"><a href="paper-images/fadc-overview-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
-        </li>
-        <li id="current-agent-study">
-          <h3>Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</h3>
-          <p>LLM-driven generative multi-agent modeling integrating economic theory, heterogeneous agent behavior, and complex systems simulation to investigate AI adoption dynamics, risk propagation, collective behavior, and risk governance mechanisms.</p>
-          <p class="entry-links"><a href="https://arxiv.org/abs/2608.15181" target="_blank" rel="noopener">arXiv preprint</a></p>
-        </li>
-      </ol>
     </section>
 
     <section id="publications">
