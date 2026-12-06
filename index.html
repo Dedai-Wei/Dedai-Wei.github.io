@@ -129,34 +129,10 @@
     .personal-modes figcaption { display:grid; padding:7px 10px 8px; color:#485661; font-size:.82rem; text-align:center; }
     .personal-modes figcaption strong { color:#824c2f; font-weight:600; }
     .meta { color:var(--muted); font-size:.92rem; }
-    .about-trajectory { scroll-margin-top:var(--anchor-offset); margin-top:19px; border-top:1px solid var(--line); padding-top:14px; }
-    .about-trajectory h3 { margin:0 0 7px; color:var(--blue2); }
-    .trajectory-intro { max-width:930px; margin:-2px 0 24px; color:#43515d; font-size:1rem; line-height:1.72; }
-    .trajectory-panel { --rp-math:#6f46b8; --rp-model:#087b72; --rp-engineering:#c7661b; --rp-learning:#2267a8; --rp-ai:#bd3f62; overflow:hidden; padding:4px 0 0; }
-    .trajectory-chart { width:100%; height:auto; display:block; }
-    .trajectory-chart .rp-frame { fill:none; stroke:#d4dde2; stroke-width:1.2; }
-    .trajectory-chart .rp-grid { stroke:#e1e7eb; stroke-width:1; }
-    .trajectory-chart .rp-axis { stroke:#526672; stroke-width:1.8; }
-    .trajectory-chart .rp-tick { stroke:#526672; stroke-width:1.4; }
-    .trajectory-chart .rp-axis-arrow { fill:#526672; }
-    .trajectory-chart .rp-growth { fill:none; stroke:#82929b; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; }
-    .trajectory-chart .rp-stream { stroke-width:3; stroke-linecap:round; opacity:.22; }
-    .trajectory-chart .rp-ray { fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; opacity:.9; }
-    .trajectory-chart .rp-symbol { stroke:#fff; stroke-width:4; paint-order:stroke fill; filter:drop-shadow(0 2px 3px rgba(25,45,55,.14)); }
-    .trajectory-chart .rp-stage { font-family:"Avenir Next Rounded","Trebuchet MS",sans-serif; font-size:19px; font-weight:400; letter-spacing:.1px; }
-    .trajectory-chart .rp-detail { fill:#34434e; font-family:"Avenir Next","Trebuchet MS",sans-serif; font-size:16px; font-weight:400; }
-    .trajectory-chart .rp-axis-label { fill:#52616c; font-family:"Avenir Next","Trebuchet MS",sans-serif; font-size:15px; font-weight:400; }
-    .trajectory-chart .rp-time { fill:#324651; font-family:"Avenir Next Rounded","Trebuchet MS",sans-serif; font-size:16px; font-weight:400; }
-    .trajectory-chart .rp-stage-group { transition:opacity .2s ease; }
-    .trajectory-chart:has(.rp-stage-group:hover) .rp-stage-group:not(:hover) { opacity:.52; }
-    .trajectory-mobile { display:none; }
-    .trajectory-mobile ol { list-style:none; position:relative; margin:5px 0 0; padding:0 0 0 42px; }
-    .trajectory-mobile ol:before { content:""; position:absolute; left:15px; top:17px; bottom:28px; width:2px; background:#ccd9df; }
-    .trajectory-mobile li { position:relative; padding:0 0 24px 10px; }
-    .trajectory-mobile li:last-child { padding-bottom:5px; }
-    .trajectory-mobile .rp-mobile-symbol { position:absolute; left:-42px; top:1px; width:30px; height:30px; filter:drop-shadow(0 2px 3px rgba(25,45,55,.16)); }
-    .trajectory-mobile strong { display:block; margin-bottom:3px; color:var(--rp-color); font:400 1.02rem/1.35 "Avenir Next Rounded","Trebuchet MS",sans-serif; }
-    .trajectory-mobile span { display:block; color:#3e4d58; font-size:.92rem; line-height:1.55; }
+    .about-trajectory { scroll-margin-top:var(--anchor-offset); margin:19px 0 0; border-top:1px solid var(--line); padding-top:14px; }
+    .about-trajectory a { display:block; }
+    .about-trajectory img { display:block; width:100%; height:auto; border-radius:8px; }
+    .about-trajectory a:focus-visible { outline:2px solid #367d9f; outline-offset:3px; }
     .venue { font-style:italic; color:var(--muted); }
     .status { display:inline-block; margin-left:5px; padding:1px 7px; border-radius:4px; background:#fbedd9; color:#8b5720; font-size:.78rem; font-weight:400; text-transform:uppercase; letter-spacing:.03em; }
     #news { --section-accent:var(--amber); }
@@ -231,9 +207,6 @@
       .paper-cover img { height:155px; }
       .paper-feature .paper-cover img,.research-overview img { max-height:220px; object-fit:contain; }
       section { padding:25px 22px; }
-      .trajectory-panel { padding:8px 0 0; }
-      .trajectory-chart { display:none; }
-      .trajectory-mobile { display:block; }
       .personal-modes { grid-template-columns:1fr; }
     }
     @media (max-width:480px) {
@@ -320,97 +293,9 @@
         <p class="personal-note">Outside academia, I enjoy strength training, swimming, basketball, and boxing (181 cm / 77 kg). I obtained China's National Vocational Qualification for Fitness Coaches in 2025 and have a strong interest in posture improvement, fitness coaching, strength training, and healthy weight and fat management.</p>
         <p class="personal-note">If you have any questions about fitness, exercise, or fat loss, feel free to reach out! I'm always happy to share my experience, and if you're in Macau, let's hit the gym together! 💪</p>
       </div>
-      <div class="about-trajectory" id="trajectory" aria-labelledby="trajectory-heading">
-        <h3 id="trajectory-heading">Research Trajectory</h3>
-        <p class="trajectory-intro">Since 2024, I have developed an interconnected research foundation in mathematical modeling, optimization, simulation, and deep learning, extending toward physics-informed learning, graph diffusion, and LLM-based scientific analysis. The diagram highlights this evolving emphasis; the methods overlap and continue to inform one another.</p>
-        <div class="trajectory-panel">
-        <svg class="trajectory-chart" viewBox="0 0 1060 625" role="img" aria-labelledby="trajectory-title trajectory-desc">
-        <title id="trajectory-title">Research trajectory from mathematical foundations to autonomous AI systems</title>
-        <desc id="trajectory-desc">Time progresses from 2024 to the present along the horizontal axis, while abstraction and autonomy increase vertically. Five differently shaped and colored stages trace the development from mathematics through modeling, engineering, machine learning, and AI systems.</desc>
-        <rect class="rp-frame" x="150" y="70" width="860" height="445"/>
-        <line class="rp-grid" x1="150" y1="500" x2="1010" y2="500"/>
-        <line class="rp-grid" x1="150" y1="405" x2="1010" y2="405"/>
-        <line class="rp-grid" x1="150" y1="310" x2="1010" y2="310"/>
-        <line class="rp-grid" x1="150" y1="215" x2="1010" y2="215"/>
-        <line class="rp-grid" x1="150" y1="120" x2="1010" y2="120"/>
-        <line class="rp-grid" x1="220" y1="70" x2="220" y2="515"/>
-        <line class="rp-grid" x1="405" y1="70" x2="405" y2="515"/>
-        <line class="rp-grid" x1="590" y1="70" x2="590" y2="515"/>
-        <line class="rp-grid" x1="775" y1="70" x2="775" y2="515"/>
-        <line class="rp-grid" x1="940" y1="70" x2="940" y2="515"/>
-        <line class="rp-axis" x1="150" y1="550" x2="1022" y2="550"/>
-        <polygon class="rp-axis-arrow" points="1022,550 1009,543 1009,557"/>
-        <line class="rp-axis" x1="150" y1="550" x2="150" y2="57"/>
-        <polygon class="rp-axis-arrow" points="150,57 143,70 157,70"/>
-        <line class="rp-tick" x1="220" y1="544" x2="220" y2="556"/>
-        <line class="rp-tick" x1="405" y1="544" x2="405" y2="556"/>
-        <line class="rp-tick" x1="590" y1="544" x2="590" y2="556"/>
-        <line class="rp-tick" x1="775" y1="544" x2="775" y2="556"/>
-        <line class="rp-tick" x1="940" y1="544" x2="940" y2="556"/>
-        <text class="rp-axis-label" x="132" y="505" text-anchor="end">Foundations</text>
-        <text class="rp-axis-label" x="132" y="410" text-anchor="end">Model Design</text>
-        <text class="rp-axis-label" x="132" y="315" text-anchor="end">Engineering AI</text>
-        <text class="rp-axis-label" x="132" y="220" text-anchor="end">Learning Systems</text>
-        <text class="rp-axis-label" x="132" y="125" text-anchor="end">Autonomous AI</text>
-        <text class="rp-axis-label" x="590" y="613" text-anchor="middle">Research development over time</text>
-        <text class="rp-time" x="220" y="580" text-anchor="middle">2024</text>
-        <text class="rp-time" x="405" y="580" text-anchor="middle">2024–2025</text>
-        <text class="rp-time" x="590" y="580" text-anchor="middle">2025</text>
-        <text class="rp-time" x="775" y="580" text-anchor="middle">2025–2026</text>
-        <text class="rp-time" x="940" y="580" text-anchor="middle">Current</text>
-        <line class="rp-stream" x1="220" y1="500" x2="1008" y2="500" stroke="var(--rp-math)"/>
-        <line class="rp-stream" x1="405" y1="405" x2="1008" y2="405" stroke="var(--rp-model)"/>
-        <line class="rp-stream" x1="590" y1="310" x2="1008" y2="310" stroke="var(--rp-engineering)"/>
-        <line class="rp-stream" x1="775" y1="215" x2="1008" y2="215" stroke="var(--rp-learning)"/>
-        <line class="rp-stream" x1="940" y1="120" x2="1008" y2="120" stroke="var(--rp-ai)"/>
-        <polyline class="rp-growth" points="220,500 405,405 590,310 775,215 940,120"/>
-        <g class="rp-stage-group">
-        <polyline class="rp-ray" points="220,500 238,461 250,461" stroke="var(--rp-math)"/>
-        <polygon class="rp-symbol" points="220,479 226,492 241,493 229,503 233,518 220,510 207,518 211,503 199,493 214,492" fill="var(--rp-math)"/>
-        <text class="rp-stage" x="258" y="447" fill="var(--rp-math)">Mathematical Foundations</text>
-        <text class="rp-detail" x="258" y="471">Statistics · Stochastic Processes</text>
-        <text class="rp-detail" x="258" y="492">Proof · Analytical Derivation</text>
-        </g>
-        <g class="rp-stage-group">
-        <polyline class="rp-ray" points="405,405 423,366 435,366" stroke="var(--rp-model)"/>
-        <circle class="rp-symbol" cx="405" cy="405" r="17" fill="var(--rp-model)"/>
-        <text class="rp-stage" x="443" y="352" fill="var(--rp-model)">Modeling &amp; Optimization</text>
-        <text class="rp-detail" x="443" y="376">Mathematical Modeling</text>
-        <text class="rp-detail" x="443" y="397">Stochastic Optimization · Simulation</text>
-        </g>
-        <g class="rp-stage-group">
-        <polyline class="rp-ray" points="590,310 608,271 620,271" stroke="var(--rp-engineering)"/>
-        <rect class="rp-symbol" x="573" y="293" width="34" height="34" rx="2" fill="var(--rp-engineering)"/>
-        <text class="rp-stage" x="628" y="257" fill="var(--rp-engineering)">Engineering Intelligence</text>
-        <text class="rp-detail" x="628" y="281">Engineering Applications</text>
-        <text class="rp-detail" x="628" y="302">Classification · Scientific Prediction</text>
-        </g>
-        <g class="rp-stage-group">
-        <polyline class="rp-ray" points="775,215 757,176 745,176" stroke="var(--rp-learning)"/>
-        <polygon class="rp-symbol" points="775,193 797,215 775,237 753,215" fill="var(--rp-learning)"/>
-        <text class="rp-stage" x="737" y="162" text-anchor="end" fill="var(--rp-learning)">Learning &amp; Generation</text>
-        <text class="rp-detail" x="737" y="186" text-anchor="end">Deep Learning · Graph Neural Networks</text>
-        <text class="rp-detail" x="737" y="207" text-anchor="end">Graph Diffusion · Generative Models</text>
-        </g>
-        <g class="rp-stage-group">
-        <polyline class="rp-ray" points="940,120 922,87 910,87" stroke="var(--rp-ai)"/>
-        <polygon class="rp-symbol" points="921,109 940,98 959,109 959,131 940,142 921,131" fill="var(--rp-ai)"/>
-        <text class="rp-stage" x="902" y="73" text-anchor="end" fill="var(--rp-ai)">Autonomous AI Systems</text>
-        <text class="rp-detail" x="902" y="97" text-anchor="end">Reinforcement Learning</text>
-        <text class="rp-detail" x="902" y="118" text-anchor="end">Large Language Models · Agent Systems</text>
-        </g>
-        </svg>
-        <div class="trajectory-mobile" aria-label="Research trajectory from mathematical foundations in 2024 to autonomous AI systems at present">
-        <ol>
-        <li style="--rp-color:var(--rp-math)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,2 20,11 30,12 22,19 25,29 16,23 7,29 10,19 2,12 12,11" fill="var(--rp-color)"/></svg><strong>2024 · Mathematical Foundations</strong><span>Statistics · Stochastic Processes · Proof · Analytical Derivation</span></li>
-        <li style="--rp-color:var(--rp-model)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="var(--rp-color)"/></svg><strong>2024–2025 · Modeling &amp; Optimization</strong><span>Mathematical Modeling · Stochastic Optimization · Numerical Simulation</span></li>
-        <li style="--rp-color:var(--rp-engineering)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="2" fill="var(--rp-color)"/></svg><strong>2025 · Engineering Intelligence</strong><span>Engineering Applications · Classification · Scientific Prediction</span></li>
-        <li style="--rp-color:var(--rp-learning)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,2 30,16 16,30 2,16" fill="var(--rp-color)"/></svg><strong>2025–2026 · Learning &amp; Generation</strong><span>Deep Learning · Graph Neural Networks · Graph Diffusion · Generative Models</span></li>
-        <li style="--rp-color:var(--rp-ai)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><polygon points="8,4 24,4 31,16 24,28 8,28 1,16" fill="var(--rp-color)"/></svg><strong>Current · Autonomous AI Systems</strong><span>Reinforcement Learning · Large Language Models · Agent Systems</span></li>
-        </ol>
-        </div>
-        </div>
-      </div>
+      <figure class="about-trajectory" id="trajectory">
+        <a href="images/homepage/research-journey-notebook.webp" target="_blank" rel="noopener"><img src="images/homepage/research-journey-notebook.webp" alt="My research journey from statistics and stochastic dynamics in 2024 through modeling, neural and graph learning, probabilistic diffusion, and information geometry to neuro-symbolic learning, reinforcement learning, and LLM agents." width="3400" height="1620" loading="lazy" decoding="async"></a>
+      </figure>
     </section>
 
     <section id="experience">
