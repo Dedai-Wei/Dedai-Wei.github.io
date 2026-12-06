@@ -111,20 +111,6 @@
     .mode-tagline + .about-intro { margin-top:14px; }
     .about-publications { max-width:890px; margin:12px 0 0; color:#42535f; }
     #about-venues { scroll-margin-top:var(--anchor-offset); }
-    .about-explorer { --about-violet:var(--violet); --about-teal:var(--teal); --about-copper:var(--amber); }
-    .about-explorer [hidden] { display:none !important; }
-    .about-tabs { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; padding:5px; margin-bottom:19px; background:linear-gradient(100deg,#f2eef9,#edf5f5 55%,#fbf2e9); border:1px solid #e3e2eb; border-radius:10px; }
-    .about-tab { --tab-accent:var(--violet); --tab-tint:#ece3fa; --tab-border:#c9b6e4; display:flex; align-items:center; justify-content:center; gap:9px; flex:1; min-height:44px; padding:10px 12px; border:1px solid transparent; border-radius:7px; color:var(--tab-accent); background:transparent; font:inherit; font-size:.9rem; font-weight:400; line-height:1.3; cursor:pointer; transition:color .18s,background .18s,border-color .18s; }
-    #about-tab-trajectory { --tab-accent:var(--rose); --tab-tint:#fae7ef; --tab-border:#e5b9cb; }
-    .about-tab svg { width:18px; height:18px; flex-shrink:0; fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
-    .about-tab:hover { color:var(--tab-accent); background:var(--tab-tint); }
-    .about-tab[aria-selected="true"] { color:var(--tab-accent); background:var(--tab-tint); border-color:var(--tab-border); box-shadow:0 2px 5px rgba(25,55,70,.06); }
-    .about-explorer :focus-visible,.full-publications summary:focus-visible { outline:2px solid #367d9f; outline-offset:4px; }
-    .about-panel { width:100%; scroll-margin-top:var(--anchor-offset); }
-    .about-panel + .about-panel { margin-top:26px; }
-    .about-explorer.is-interactive .about-panel { margin-top:0; animation:about-reveal .2s ease; }
-    .about-explorer.is-interactive .about-panel-heading { display:none; }
-    .about-explorer.is-interactive #trajectory .about-panel-heading { display:block; margin:3px 0 20px; color:var(--blue2); font-size:1.25rem; }
     .experience-list { display:grid; gap:12px; }
     .experience-entry { min-width:0; padding:15px 18px; border-left:3px solid var(--blue); border-radius:0 8px 8px 0; background:linear-gradient(110deg,#edf4fc,#fff); color:#42535f; }
     .experience-entry h3 { margin:0 0 6px; color:var(--blue2); font:600 1.1rem/1.35 Georgia,"Times New Roman",serif; }
@@ -132,19 +118,6 @@
     .experience-entry .experience-meta { margin-bottom:7px; color:var(--muted); font-size:.8rem; }
     .experience-entry .experience-papers { margin-top:7px; font-size:.82rem; }
     .experience-meta strong,.experience-papers strong { color:var(--blue2); font-weight:600; }
-    .about-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
-    .about-card { --card-accent:var(--blue); --card-tint:#edf4fc; --card-border:#cedeed; min-width:0; padding:17px 18px; border:1px solid var(--card-border); border-radius:9px; background:linear-gradient(150deg,var(--card-tint),#fff 95%); box-shadow:inset 0 3px 0 var(--card-accent); }
-    .about-card.math { --card-accent:var(--about-violet); --card-tint:#f1e9fb; --card-border:#dfd0ef; }
-    .about-card.learning { --card-accent:var(--about-teal); --card-tint:#e1f4ed; --card-border:#bfded4; }
-    .about-card.agents { --card-accent:var(--about-copper); --card-tint:#fff0df; --card-border:#efd8bd; }
-    .about-motif { width:100%; max-width:190px; height:52px; display:block; margin:0 0 10px; color:var(--card-accent); fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
-    .about-motif .motif-soft { stroke:currentColor; opacity:.25; }
-    .about-motif .motif-fill { fill:currentColor; stroke:none; opacity:.12; }
-    .about-motif .motif-node { fill:#fff; }
-    .about-card h4 { margin:0 0 7px; color:var(--card-accent); font:400 1.1rem/1.3 Georgia,"Times New Roman",serif; }
-    .about-card p { margin:0; color:#52616d; font-size:.88rem; line-height:1.6; }
-    .about-panel-foot { display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:7px 18px; margin:15px 0 0; font-size:.82rem; color:var(--muted); }
-    .about-panel-foot a { text-decoration:none; }
     .about-personal { scroll-margin-top:var(--anchor-offset); margin:15px 0 12px; }
     .about-personal h3 { margin:0 0 5px; color:#824c2f; }
     .about-personal p { margin:0; font-size:.9rem; }
@@ -155,8 +128,9 @@
     .personal-modes img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:contain; background:#251f1b; }
     .personal-modes figcaption { display:grid; padding:7px 10px 8px; color:#485661; font-size:.82rem; text-align:center; }
     .personal-modes figcaption strong { color:#824c2f; font-weight:600; }
-    @keyframes about-reveal { from { opacity:.4; transform:translateY(3px); } to { opacity:1; transform:translateY(0); } }
     .meta { color:var(--muted); font-size:.92rem; }
+    .about-trajectory { scroll-margin-top:var(--anchor-offset); margin-top:19px; border-top:1px solid var(--line); padding-top:14px; }
+    .about-trajectory h3 { margin:0 0 7px; color:var(--blue2); }
     .trajectory-intro { max-width:930px; margin:-2px 0 24px; color:#43515d; font-size:1rem; line-height:1.72; }
     .trajectory-panel { --rp-math:#6f46b8; --rp-model:#087b72; --rp-engineering:#c7661b; --rp-learning:#2267a8; --rp-ai:#bd3f62; overflow:hidden; padding:4px 0 0; }
     .trajectory-chart { width:100%; height:auto; display:block; }
@@ -196,24 +170,33 @@
     .research-titles li + li { margin-top:3px; }
     .research-state { color:var(--muted); font-size:.82rem; white-space:nowrap; }
     .ongoing-list { list-style:none; margin:0; padding:0; }
-    .ongoing-list li { padding:8px 0; }
-    .ongoing-list li + li,.paper + .paper { border-top:1px solid var(--line); }
-    .ongoing-list h3 { margin:0 0 3px; color:var(--blue2); font-weight:600; }
+    .ongoing-list > li { padding:12px 0; }
+    .ongoing-list > li + li { border-top:1px solid var(--line); }
+    .ongoing-list h3 { margin:0 0 6px; color:var(--blue2); font-weight:600; }
     .ongoing-list p { margin:0; color:#485661; font-size:.9rem; }
-    .ongoing-list .entry-links { margin-top:3px; font-size:.8rem; }
+    .ongoing-list .entry-links { margin-top:5px; font-size:.8rem; }
     .ongoing-list [id],.paper[id] { scroll-margin-top:var(--anchor-offset); }
-    .full-publications > summary { width:fit-content; color:var(--blue); cursor:pointer; font-size:.9rem; }
-    .full-publications[open] > summary { margin-bottom:4px; }
-    .paper { padding:8px 0; }
-    .paper-title { margin:0 0 3px; color:var(--blue2); font:400 1rem/1.36 Georgia,"Times New Roman",serif; }
-    .paper-meta { margin:0 0 2px; color:var(--muted); font-size:.82rem; line-height:1.5; }
+    .research-overview { display:grid; grid-template-columns:minmax(0,260px) minmax(0,1fr); gap:14px; align-items:start; }
+    .research-overview figure { margin:0; }
+    .research-overview figure > a { display:block; padding:6px; border:1px solid var(--line); border-radius:7px; background:white; }
+    .research-overview img { display:block; width:100%; height:auto; }
+    .paper-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+    .paper { min-width:0; border:1px solid #cdddea; border-radius:8px; overflow:hidden; background:linear-gradient(160deg,#fff 35%,#f0f6fc); }
+    .paper-cover { display:block; background:#fff; }
+    .paper-cover img { display:block; width:100%; height:145px; padding:7px; object-fit:contain; }
+    .paper-feature { display:grid; grid-column:1/-1; grid-template-columns:minmax(0,285px) minmax(0,1fr); }
+    .paper-feature .paper-cover { align-self:start; }
+    .paper-feature .paper-cover img { height:auto; }
+    .paper-cover:focus-visible,.research-overview a:focus-visible { outline:2px solid #367d9f; outline-offset:-3px; }
+    .paper-body { padding:11px 13px; }
+    .paper-title { margin:0 0 4px; color:var(--blue2); font:400 1rem/1.36 Georgia,"Times New Roman",serif; }
+    .paper-meta { margin:0 0 3px; color:var(--muted); font-size:.82rem; line-height:1.5; }
     .metric { display:inline-block; margin:0 3px; color:#17685b; white-space:nowrap; }
     .paper-desc { margin:0; font-size:.86rem; line-height:1.5; }
-    .paper-links { display:flex; flex-wrap:wrap; gap:2px 12px; margin:2px 0 0; font-size:.8rem; }
-    .paper-abstract { margin-top:4px; font-size:.85rem; }
-    .paper-abstract summary { cursor:pointer; color:var(--violet); }
-    .paper-abstract p { margin:4px 0 0; color:#435460; }
-    .paper-abstract summary:focus-visible { outline:2px solid #367d9f; outline-offset:4px; }
+    .paper-links { display:flex; flex-wrap:wrap; gap:2px 12px; margin:4px 0 0; font-size:.8rem; }
+    .paper-abstract { margin-top:9px; border-top:1px solid var(--line); padding-top:6px; color:#435460; font-size:.84rem; }
+    .paper-abstract h4 { margin:0 0 2px; color:var(--blue2); }
+    .paper-abstract p { margin:0; }
     .service-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
     .service-card { display:flex; flex-direction:column; min-width:0; overflow:hidden; border:1px solid #e5d2dc; border-radius:9px; background:linear-gradient(150deg,#fff 35%,#fcf0f5); transition:transform .2s,box-shadow .2s; }
     .service-card:hover { transform:translateY(-2px); box-shadow:0 9px 24px rgba(25,55,70,.1); }
@@ -229,8 +212,7 @@
     .service-link { display:inline-block; padding:4px 9px; border:1px solid #dfbdce; border-radius:4px; color:#934260; background:#f8eaf1; font-size:.8rem; font-weight:400; }
     footer { text-align:center; color:var(--muted); padding:0 25px 36px; font-size:.88rem; }
     @media (max-width:900px) {
-      .service-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
-      .about-tab { padding:10px 6px; font-size:.82rem; gap:6px; }
+      .paper-grid,.service-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
     }
     @media (max-width:720px) {
       .hero { background-image:linear-gradient(180deg,rgba(10,25,42,.46),rgba(10,25,42,.79) 58%,rgba(10,25,42,.83)),url("images/homepage/research-blackboard.png"); background-position:center,center; }
@@ -245,34 +227,25 @@
       .actions,.tags,.socials { justify-content:center; }
       h1 { font-size:2.35rem; }
       .two-col,.service-grid { grid-template-columns:1fr; gap:20px; }
+      .paper-grid,.paper-feature,.research-overview { grid-template-columns:1fr; gap:10px; }
+      .paper-cover img { height:155px; }
+      .paper-feature .paper-cover img,.research-overview img { max-height:220px; object-fit:contain; }
       section { padding:25px 22px; }
       .trajectory-panel { padding:8px 0 0; }
       .trajectory-chart { display:none; }
       .trajectory-mobile { display:block; }
-      .about-grid { grid-template-columns:1fr; gap:10px; }
       .personal-modes { grid-template-columns:1fr; }
-      .about-tab { min-width:0; }
-      .about-card { display:grid; grid-template-columns:65px minmax(0,1fr); column-gap:12px; padding:15px; }
-      .about-card h4 { align-self:center; margin:0; font-size:1rem; }
-      .about-card p { grid-column:1 / -1; margin-top:8px; }
-      .about-motif { grid-row:1; width:65px; height:38px; align-self:center; margin:0; }
-      .about-panel-foot { align-items:flex-start; }
     }
     @media (max-width:480px) {
       .service-cover { height:230px; min-height:0; }
-      .about-tabs { gap:3px; padding:4px; }
-      .about-tab { gap:6px; padding:9px 5px; font-size:.78rem; }
       .about-heading { gap:10px; }
       .about-phd { font-size:.74rem; padding:4px 9px; }
       main { padding-left:18px; padding-right:18px; }
       section { padding-left:18px; padding-right:18px; }
       .experience-entry { padding:12px 14px; }
-      .about-card { grid-template-columns:55px minmax(0,1fr); column-gap:11px; }
-      .about-motif { width:55px; }
     }
     @media (prefers-reduced-motion:reduce) {
       html { scroll-behavior:auto; }
-      .about-explorer *, .about-explorer *:before, .about-explorer *:after { animation:none !important; transition:none !important; }
     }
   </style>
 </head>
@@ -347,6 +320,97 @@
         <p class="personal-note">Outside academia, I enjoy strength training, swimming, basketball, and boxing (181 cm / 77 kg). I obtained China's National Vocational Qualification for Fitness Coaches in 2025 and have a strong interest in posture improvement, fitness coaching, strength training, and healthy weight and fat management.</p>
         <p class="personal-note">If you have any questions about fitness, exercise, or fat loss, feel free to reach out! I'm always happy to share my experience, and if you're in Macau, let's hit the gym together! 💪</p>
       </div>
+      <div class="about-trajectory" id="trajectory" aria-labelledby="trajectory-heading">
+        <h3 id="trajectory-heading">Research Trajectory</h3>
+        <p class="trajectory-intro">Since 2024, I have developed an interconnected research foundation in mathematical modeling, optimization, simulation, and deep learning, extending toward physics-informed learning, graph diffusion, and LLM-based scientific analysis. The diagram highlights this evolving emphasis; the methods overlap and continue to inform one another.</p>
+        <div class="trajectory-panel">
+        <svg class="trajectory-chart" viewBox="0 0 1060 625" role="img" aria-labelledby="trajectory-title trajectory-desc">
+        <title id="trajectory-title">Research trajectory from mathematical foundations to autonomous AI systems</title>
+        <desc id="trajectory-desc">Time progresses from 2024 to the present along the horizontal axis, while abstraction and autonomy increase vertically. Five differently shaped and colored stages trace the development from mathematics through modeling, engineering, machine learning, and AI systems.</desc>
+        <rect class="rp-frame" x="150" y="70" width="860" height="445"/>
+        <line class="rp-grid" x1="150" y1="500" x2="1010" y2="500"/>
+        <line class="rp-grid" x1="150" y1="405" x2="1010" y2="405"/>
+        <line class="rp-grid" x1="150" y1="310" x2="1010" y2="310"/>
+        <line class="rp-grid" x1="150" y1="215" x2="1010" y2="215"/>
+        <line class="rp-grid" x1="150" y1="120" x2="1010" y2="120"/>
+        <line class="rp-grid" x1="220" y1="70" x2="220" y2="515"/>
+        <line class="rp-grid" x1="405" y1="70" x2="405" y2="515"/>
+        <line class="rp-grid" x1="590" y1="70" x2="590" y2="515"/>
+        <line class="rp-grid" x1="775" y1="70" x2="775" y2="515"/>
+        <line class="rp-grid" x1="940" y1="70" x2="940" y2="515"/>
+        <line class="rp-axis" x1="150" y1="550" x2="1022" y2="550"/>
+        <polygon class="rp-axis-arrow" points="1022,550 1009,543 1009,557"/>
+        <line class="rp-axis" x1="150" y1="550" x2="150" y2="57"/>
+        <polygon class="rp-axis-arrow" points="150,57 143,70 157,70"/>
+        <line class="rp-tick" x1="220" y1="544" x2="220" y2="556"/>
+        <line class="rp-tick" x1="405" y1="544" x2="405" y2="556"/>
+        <line class="rp-tick" x1="590" y1="544" x2="590" y2="556"/>
+        <line class="rp-tick" x1="775" y1="544" x2="775" y2="556"/>
+        <line class="rp-tick" x1="940" y1="544" x2="940" y2="556"/>
+        <text class="rp-axis-label" x="132" y="505" text-anchor="end">Foundations</text>
+        <text class="rp-axis-label" x="132" y="410" text-anchor="end">Model Design</text>
+        <text class="rp-axis-label" x="132" y="315" text-anchor="end">Engineering AI</text>
+        <text class="rp-axis-label" x="132" y="220" text-anchor="end">Learning Systems</text>
+        <text class="rp-axis-label" x="132" y="125" text-anchor="end">Autonomous AI</text>
+        <text class="rp-axis-label" x="590" y="613" text-anchor="middle">Research development over time</text>
+        <text class="rp-time" x="220" y="580" text-anchor="middle">2024</text>
+        <text class="rp-time" x="405" y="580" text-anchor="middle">2024–2025</text>
+        <text class="rp-time" x="590" y="580" text-anchor="middle">2025</text>
+        <text class="rp-time" x="775" y="580" text-anchor="middle">2025–2026</text>
+        <text class="rp-time" x="940" y="580" text-anchor="middle">Current</text>
+        <line class="rp-stream" x1="220" y1="500" x2="1008" y2="500" stroke="var(--rp-math)"/>
+        <line class="rp-stream" x1="405" y1="405" x2="1008" y2="405" stroke="var(--rp-model)"/>
+        <line class="rp-stream" x1="590" y1="310" x2="1008" y2="310" stroke="var(--rp-engineering)"/>
+        <line class="rp-stream" x1="775" y1="215" x2="1008" y2="215" stroke="var(--rp-learning)"/>
+        <line class="rp-stream" x1="940" y1="120" x2="1008" y2="120" stroke="var(--rp-ai)"/>
+        <polyline class="rp-growth" points="220,500 405,405 590,310 775,215 940,120"/>
+        <g class="rp-stage-group">
+        <polyline class="rp-ray" points="220,500 238,461 250,461" stroke="var(--rp-math)"/>
+        <polygon class="rp-symbol" points="220,479 226,492 241,493 229,503 233,518 220,510 207,518 211,503 199,493 214,492" fill="var(--rp-math)"/>
+        <text class="rp-stage" x="258" y="447" fill="var(--rp-math)">Mathematical Foundations</text>
+        <text class="rp-detail" x="258" y="471">Statistics · Stochastic Processes</text>
+        <text class="rp-detail" x="258" y="492">Proof · Analytical Derivation</text>
+        </g>
+        <g class="rp-stage-group">
+        <polyline class="rp-ray" points="405,405 423,366 435,366" stroke="var(--rp-model)"/>
+        <circle class="rp-symbol" cx="405" cy="405" r="17" fill="var(--rp-model)"/>
+        <text class="rp-stage" x="443" y="352" fill="var(--rp-model)">Modeling &amp; Optimization</text>
+        <text class="rp-detail" x="443" y="376">Mathematical Modeling</text>
+        <text class="rp-detail" x="443" y="397">Stochastic Optimization · Simulation</text>
+        </g>
+        <g class="rp-stage-group">
+        <polyline class="rp-ray" points="590,310 608,271 620,271" stroke="var(--rp-engineering)"/>
+        <rect class="rp-symbol" x="573" y="293" width="34" height="34" rx="2" fill="var(--rp-engineering)"/>
+        <text class="rp-stage" x="628" y="257" fill="var(--rp-engineering)">Engineering Intelligence</text>
+        <text class="rp-detail" x="628" y="281">Engineering Applications</text>
+        <text class="rp-detail" x="628" y="302">Classification · Scientific Prediction</text>
+        </g>
+        <g class="rp-stage-group">
+        <polyline class="rp-ray" points="775,215 757,176 745,176" stroke="var(--rp-learning)"/>
+        <polygon class="rp-symbol" points="775,193 797,215 775,237 753,215" fill="var(--rp-learning)"/>
+        <text class="rp-stage" x="737" y="162" text-anchor="end" fill="var(--rp-learning)">Learning &amp; Generation</text>
+        <text class="rp-detail" x="737" y="186" text-anchor="end">Deep Learning · Graph Neural Networks</text>
+        <text class="rp-detail" x="737" y="207" text-anchor="end">Graph Diffusion · Generative Models</text>
+        </g>
+        <g class="rp-stage-group">
+        <polyline class="rp-ray" points="940,120 922,87 910,87" stroke="var(--rp-ai)"/>
+        <polygon class="rp-symbol" points="921,109 940,98 959,109 959,131 940,142 921,131" fill="var(--rp-ai)"/>
+        <text class="rp-stage" x="902" y="73" text-anchor="end" fill="var(--rp-ai)">Autonomous AI Systems</text>
+        <text class="rp-detail" x="902" y="97" text-anchor="end">Reinforcement Learning</text>
+        <text class="rp-detail" x="902" y="118" text-anchor="end">Large Language Models · Agent Systems</text>
+        </g>
+        </svg>
+        <div class="trajectory-mobile" aria-label="Research trajectory from mathematical foundations in 2024 to autonomous AI systems at present">
+        <ol>
+        <li style="--rp-color:var(--rp-math)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,2 20,11 30,12 22,19 25,29 16,23 7,29 10,19 2,12 12,11" fill="var(--rp-color)"/></svg><strong>2024 · Mathematical Foundations</strong><span>Statistics · Stochastic Processes · Proof · Analytical Derivation</span></li>
+        <li style="--rp-color:var(--rp-model)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="var(--rp-color)"/></svg><strong>2024–2025 · Modeling &amp; Optimization</strong><span>Mathematical Modeling · Stochastic Optimization · Numerical Simulation</span></li>
+        <li style="--rp-color:var(--rp-engineering)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="2" fill="var(--rp-color)"/></svg><strong>2025 · Engineering Intelligence</strong><span>Engineering Applications · Classification · Scientific Prediction</span></li>
+        <li style="--rp-color:var(--rp-learning)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,2 30,16 16,30 2,16" fill="var(--rp-color)"/></svg><strong>2025–2026 · Learning &amp; Generation</strong><span>Deep Learning · Graph Neural Networks · Graph Diffusion · Generative Models</span></li>
+        <li style="--rp-color:var(--rp-ai)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><polygon points="8,4 24,4 31,16 24,28 8,28 1,16" fill="var(--rp-color)"/></svg><strong>Current · Autonomous AI Systems</strong><span>Reinforcement Learning · Large Language Models · Agent Systems</span></li>
+        </ol>
+        </div>
+        </div>
+      </div>
     </section>
 
     <section id="experience">
@@ -382,251 +446,159 @@
       </div>
     </section>
 
-    <section id="more-about-me" aria-label="Research foundations and trajectory">
-      <div class="about-explorer" id="about-explorer">
-        <div class="about-tabs" aria-label="Explore my research" hidden>
-          <button class="about-tab" type="button" id="about-tab-foundations" aria-controls="about-foundations">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V5m0 13h18M5 15c5 0 3-10 7-10s2 10 8 10"/></svg>
-            <span>Foundations</span>
-          </button>
-          <button class="about-tab" type="button" id="about-tab-trajectory" aria-controls="trajectory">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v17h18M6 16l5-5 4 2 6-8m-6 0h6v6"/></svg>
-            <span>Trajectory</span>
-          </button>
-        </div>
-        <div class="about-panel" id="about-foundations" aria-labelledby="foundations-heading">
-          <h3 class="about-panel-heading" id="foundations-heading">Research foundations</h3>
-          <div class="about-grid">
-            <div class="about-card math">
-              <svg class="about-motif" viewBox="0 0 180 62" aria-hidden="true">
-                <path class="motif-soft" d="M6 51h166M22 8v47"/>
-                <path class="motif-fill" d="M25 50C52 50 57 13 82 13s27 37 61 37Z"/>
-                <path d="M25 50C52 50 57 13 82 13s27 37 61 37"/>
-                <path class="motif-soft" d="M82 13v37M54 31v19m58-19v19"/>
-                <circle cx="82" cy="13" r="3" fill="currentColor" stroke="none"/>
-              </svg>
-              <h4>Mathematical foundations</h4>
-              <p>Stochastic processes, statistical inference, mathematical modeling &amp; optimization.</p>
-            </div>
-            <div class="about-card learning">
-              <svg class="about-motif" viewBox="0 0 180 62" aria-hidden="true">
-                <path class="motif-soft" d="m22 14 46 0 45 17 44-17M22 48l46 0 45-17 44 17M22 14l46 34m-46 0 46-34m0 0v34"/>
-                <path d="m22 14 46 17 45 0 44-17M22 48l46-17m45 0 44 17"/>
-                <g class="motif-node"><circle cx="22" cy="14" r="5"/><circle cx="22" cy="48" r="5"/><circle cx="68" cy="14" r="5"/><circle cx="68" cy="31" r="5"/><circle cx="68" cy="48" r="5"/><rect x="106" y="24" width="14" height="14" rx="2"/><circle cx="157" cy="14" r="5"/><circle cx="157" cy="48" r="5"/></g>
-              </svg>
-              <h4>Scientific machine learning</h4>
-              <p>Neural operators, graph diffusion &amp; generative models with physical constraints.</p>
-            </div>
-            <div class="about-card agents">
-              <svg class="about-motif" viewBox="0 0 180 62" aria-hidden="true">
-                <rect class="motif-fill" x="65" y="16" width="44" height="29" rx="6"/>
-                <path d="M40 31h22m51 0h23M87 13V5h57v15M87 48v9H30V44m29-17 4 4-4 4m74-8 4 4-4 4"/>
-                <rect x="10" y="20" width="29" height="22" rx="4"/><rect x="66" y="16" width="43" height="29" rx="6"/><path d="m141 19 15 0 9 12-9 12h-15l-9-12Z"/>
-                <path d="M18 27h13m-13 7h8M78 27h19m-19 8h11"/>
-              </svg>
-              <h4>Language &amp; intelligent systems</h4>
-              <p>LLM agents, causal discovery &amp; natural-language-guided scientific analysis.</p>
-            </div>
-          </div>
-          <p class="about-panel-foot"><span>Uncertainty · Physical constraints · Generalization</span><a href="#trajectory">Explore my research trajectory →</a></p>
-        </div>
-        <div class="about-panel" id="trajectory" aria-labelledby="trajectory-heading">
-          <h3 class="about-panel-heading" id="trajectory-heading">Research trajectory</h3>
-          <p class="trajectory-intro">Since 2024, I have developed an interconnected research foundation in mathematical modeling, optimization, simulation, and deep learning, extending toward physics-informed learning, graph diffusion, and LLM-based scientific analysis. The diagram highlights this evolving emphasis; the methods overlap and continue to inform one another.</p>
-          <div class="trajectory-panel">
-          <svg class="trajectory-chart" viewBox="0 0 1060 625" role="img" aria-labelledby="trajectory-title trajectory-desc">
-          <title id="trajectory-title">Research trajectory from mathematical foundations to autonomous AI systems</title>
-          <desc id="trajectory-desc">Time progresses from 2024 to the present along the horizontal axis, while abstraction and autonomy increase vertically. Five differently shaped and colored stages trace the development from mathematics through modeling, engineering, machine learning, and AI systems.</desc>
-          <rect class="rp-frame" x="150" y="70" width="860" height="445"/>
-          <line class="rp-grid" x1="150" y1="500" x2="1010" y2="500"/>
-          <line class="rp-grid" x1="150" y1="405" x2="1010" y2="405"/>
-          <line class="rp-grid" x1="150" y1="310" x2="1010" y2="310"/>
-          <line class="rp-grid" x1="150" y1="215" x2="1010" y2="215"/>
-          <line class="rp-grid" x1="150" y1="120" x2="1010" y2="120"/>
-          <line class="rp-grid" x1="220" y1="70" x2="220" y2="515"/>
-          <line class="rp-grid" x1="405" y1="70" x2="405" y2="515"/>
-          <line class="rp-grid" x1="590" y1="70" x2="590" y2="515"/>
-          <line class="rp-grid" x1="775" y1="70" x2="775" y2="515"/>
-          <line class="rp-grid" x1="940" y1="70" x2="940" y2="515"/>
-          <line class="rp-axis" x1="150" y1="550" x2="1022" y2="550"/>
-          <polygon class="rp-axis-arrow" points="1022,550 1009,543 1009,557"/>
-          <line class="rp-axis" x1="150" y1="550" x2="150" y2="57"/>
-          <polygon class="rp-axis-arrow" points="150,57 143,70 157,70"/>
-          <line class="rp-tick" x1="220" y1="544" x2="220" y2="556"/>
-          <line class="rp-tick" x1="405" y1="544" x2="405" y2="556"/>
-          <line class="rp-tick" x1="590" y1="544" x2="590" y2="556"/>
-          <line class="rp-tick" x1="775" y1="544" x2="775" y2="556"/>
-          <line class="rp-tick" x1="940" y1="544" x2="940" y2="556"/>
-          <text class="rp-axis-label" x="132" y="505" text-anchor="end">Foundations</text>
-          <text class="rp-axis-label" x="132" y="410" text-anchor="end">Model Design</text>
-          <text class="rp-axis-label" x="132" y="315" text-anchor="end">Engineering AI</text>
-          <text class="rp-axis-label" x="132" y="220" text-anchor="end">Learning Systems</text>
-          <text class="rp-axis-label" x="132" y="125" text-anchor="end">Autonomous AI</text>
-          <text class="rp-axis-label" x="590" y="613" text-anchor="middle">Research development over time</text>
-          <text class="rp-time" x="220" y="580" text-anchor="middle">2024</text>
-          <text class="rp-time" x="405" y="580" text-anchor="middle">2024–2025</text>
-          <text class="rp-time" x="590" y="580" text-anchor="middle">2025</text>
-          <text class="rp-time" x="775" y="580" text-anchor="middle">2025–2026</text>
-          <text class="rp-time" x="940" y="580" text-anchor="middle">Current</text>
-          <line class="rp-stream" x1="220" y1="500" x2="1008" y2="500" stroke="var(--rp-math)"/>
-          <line class="rp-stream" x1="405" y1="405" x2="1008" y2="405" stroke="var(--rp-model)"/>
-          <line class="rp-stream" x1="590" y1="310" x2="1008" y2="310" stroke="var(--rp-engineering)"/>
-          <line class="rp-stream" x1="775" y1="215" x2="1008" y2="215" stroke="var(--rp-learning)"/>
-          <line class="rp-stream" x1="940" y1="120" x2="1008" y2="120" stroke="var(--rp-ai)"/>
-          <polyline class="rp-growth" points="220,500 405,405 590,310 775,215 940,120"/>
-          <g class="rp-stage-group">
-          <polyline class="rp-ray" points="220,500 238,461 250,461" stroke="var(--rp-math)"/>
-          <polygon class="rp-symbol" points="220,479 226,492 241,493 229,503 233,518 220,510 207,518 211,503 199,493 214,492" fill="var(--rp-math)"/>
-          <text class="rp-stage" x="258" y="447" fill="var(--rp-math)">Mathematical Foundations</text>
-          <text class="rp-detail" x="258" y="471">Statistics · Stochastic Processes</text>
-          <text class="rp-detail" x="258" y="492">Proof · Analytical Derivation</text>
-          </g>
-          <g class="rp-stage-group">
-          <polyline class="rp-ray" points="405,405 423,366 435,366" stroke="var(--rp-model)"/>
-          <circle class="rp-symbol" cx="405" cy="405" r="17" fill="var(--rp-model)"/>
-          <text class="rp-stage" x="443" y="352" fill="var(--rp-model)">Modeling &amp; Optimization</text>
-          <text class="rp-detail" x="443" y="376">Mathematical Modeling</text>
-          <text class="rp-detail" x="443" y="397">Stochastic Optimization · Simulation</text>
-          </g>
-          <g class="rp-stage-group">
-          <polyline class="rp-ray" points="590,310 608,271 620,271" stroke="var(--rp-engineering)"/>
-          <rect class="rp-symbol" x="573" y="293" width="34" height="34" rx="2" fill="var(--rp-engineering)"/>
-          <text class="rp-stage" x="628" y="257" fill="var(--rp-engineering)">Engineering Intelligence</text>
-          <text class="rp-detail" x="628" y="281">Engineering Applications</text>
-          <text class="rp-detail" x="628" y="302">Classification · Scientific Prediction</text>
-          </g>
-          <g class="rp-stage-group">
-          <polyline class="rp-ray" points="775,215 757,176 745,176" stroke="var(--rp-learning)"/>
-          <polygon class="rp-symbol" points="775,193 797,215 775,237 753,215" fill="var(--rp-learning)"/>
-          <text class="rp-stage" x="737" y="162" text-anchor="end" fill="var(--rp-learning)">Learning &amp; Generation</text>
-          <text class="rp-detail" x="737" y="186" text-anchor="end">Deep Learning · Graph Neural Networks</text>
-          <text class="rp-detail" x="737" y="207" text-anchor="end">Graph Diffusion · Generative Models</text>
-          </g>
-          <g class="rp-stage-group">
-          <polyline class="rp-ray" points="940,120 922,87 910,87" stroke="var(--rp-ai)"/>
-          <polygon class="rp-symbol" points="921,109 940,98 959,109 959,131 940,142 921,131" fill="var(--rp-ai)"/>
-          <text class="rp-stage" x="902" y="73" text-anchor="end" fill="var(--rp-ai)">Autonomous AI Systems</text>
-          <text class="rp-detail" x="902" y="97" text-anchor="end">Reinforcement Learning</text>
-          <text class="rp-detail" x="902" y="118" text-anchor="end">Large Language Models · Agent Systems</text>
-          </g>
-          </svg>
-          <div class="trajectory-mobile" aria-label="Research trajectory from mathematical foundations in 2024 to autonomous AI systems at present">
-          <ol>
-          <li style="--rp-color:var(--rp-math)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,2 20,11 30,12 22,19 25,29 16,23 7,29 10,19 2,12 12,11" fill="var(--rp-color)"/></svg><strong>2024 · Mathematical Foundations</strong><span>Statistics · Stochastic Processes · Proof · Analytical Derivation</span></li>
-          <li style="--rp-color:var(--rp-model)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="var(--rp-color)"/></svg><strong>2024–2025 · Modeling &amp; Optimization</strong><span>Mathematical Modeling · Stochastic Optimization · Numerical Simulation</span></li>
-          <li style="--rp-color:var(--rp-engineering)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="2" fill="var(--rp-color)"/></svg><strong>2025 · Engineering Intelligence</strong><span>Engineering Applications · Classification · Scientific Prediction</span></li>
-          <li style="--rp-color:var(--rp-learning)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,2 30,16 16,30 2,16" fill="var(--rp-color)"/></svg><strong>2025–2026 · Learning &amp; Generation</strong><span>Deep Learning · Graph Neural Networks · Graph Diffusion · Generative Models</span></li>
-          <li style="--rp-color:var(--rp-ai)"><svg class="rp-mobile-symbol" viewBox="0 0 32 32" aria-hidden="true"><polygon points="8,4 24,4 31,16 24,28 8,28 1,16" fill="var(--rp-color)"/></svg><strong>Current · Autonomous AI Systems</strong><span>Reinforcement Learning · Large Language Models · Agent Systems</span></li>
-          </ol>
-          </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section id="publications" class="plain-section">
       <h2>Full Publication List</h2>
-      <details class="full-publications">
-        <summary>View all 10 entries</summary>
-        <div class="paper-list">
-          <article class="paper" id="research-stressgdiff">
+      <div class="paper-grid">
+        <article class="paper paper-feature" id="research-stressgdiff">
+          <a class="paper-cover" href="paper-images/stressgdiff-overview-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/stressgdiff-overview-20261023.webp" alt="StressGDiff framework overview from the manuscript" width="2000" height="1386" loading="lazy" decoding="async"></a>
+          <div class="paper-body">
             <h3 class="paper-title">StressGDiff: Risk-Guided Heterogeneous Graph Diffusion for Stress-Scenario Discovery in Renewable-Rich Power Systems</h3>
             <p class="paper-meta"><strong>Dedai Wei</strong> · <span class="venue">Reliability Engineering &amp; System Safety</span>, 2026 · Second Author &amp; Corresponding Author <span class="status">Accepted</span> <span class="metric">JCR Q1 · IF 13.7</span></p>
             <p class="paper-desc">Risk-guided graph diffusion for rare but credible load, renewable, and price stress trajectories.</p>
-            <p class="paper-links"><a href="paper-images/stressgdiff-overview-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
-            <details class="paper-abstract"><summary>Read abstract</summary><p>As wind and solar penetration increases, power-system reliability risk is shifting from conventional capacity adequacy toward trajectory-level stress driven by load, renewable availability, reserve pressure, ramping demand, and scarcity-sensitive market signals. This paper proposes StressGDiff, a risk-guided heterogeneous graph diffusion framework for reliability-oriented stress screening in renewable-rich power systems. StressGDiff learns a graph-conditioned diffusion prior over load, wind, solar, and price nodes. During inference, the frozen prior is guided by train-derived objectives for net-load peaks, reserve-pressure accumulation, compound scarcity, and price-stress co-occurrence. Range, ramp, capacity, and hour-conditioned guardrails constrain the search to credible operating regions. On PJM 2023 test windows, StressGDiff increases the stress discovery rate from 0.114 to 0.999 and raises the reserve-pressure integral from 8.6 to 221.1 GWh, with zero raw range violations. On a 2024–2025 external holdout, the stress discovery rate reaches 1.000 and the reserve-pressure integral reaches 278.0 GWh. Robustness tests, mechanism interpretation, reserve screening, and RTS-GMLC DC-OPF replay show stable stress discovery associated with sustained reserve pressure, renewable drought, compound scarcity, and stronger load-shedding consequences. StressGDiff provides an interpretable stress-screening layer for reserve planning and operational risk identification in renewable-rich power systems.</p></details>
-          </article>
-          <article class="paper">
+            <div class="paper-abstract">
+              <h4>Abstract</h4>
+              <p>As wind and solar penetration increases, power-system reliability risk is shifting from conventional capacity adequacy toward trajectory-level stress driven by load, renewable availability, reserve pressure, ramping demand, and scarcity-sensitive market signals. This paper proposes StressGDiff, a risk-guided heterogeneous graph diffusion framework for reliability-oriented stress screening in renewable-rich power systems. StressGDiff learns a graph-conditioned diffusion prior over load, wind, solar, and price nodes. During inference, the frozen prior is guided by train-derived objectives for net-load peaks, reserve-pressure accumulation, compound scarcity, and price-stress co-occurrence. Range, ramp, capacity, and hour-conditioned guardrails constrain the search to credible operating regions. On PJM 2023 test windows, StressGDiff increases the stress discovery rate from 0.114 to 0.999 and raises the reserve-pressure integral from 8.6 to 221.1 GWh, with zero raw range violations. On a 2024–2025 external holdout, the stress discovery rate reaches 1.000 and the reserve-pressure integral reaches 278.0 GWh. Robustness tests, mechanism interpretation, reserve screening, and RTS-GMLC DC-OPF replay show stable stress discovery associated with sustained reserve pressure, renewable drought, compound scarcity, and stronger load-shedding consequences. StressGDiff provides an interpretable stress-screening layer for reserve planning and operational risk identification in renewable-rich power systems.</p>
+            </div>
+          </div>
+        </article>
+        <article class="paper">
+          <a class="paper-cover" href="paper-images/dung-beetle-framework.jpg" target="_blank" rel="noopener"><img src="paper-images/dung-beetle-framework.jpg" alt="Adaptive population-reduction mechanism from the published paper" width="1290" height="1000" loading="lazy" decoding="async"></a>
+          <div class="paper-body">
             <h3 class="paper-title">Multiple-Strategies dung beetle optimizer and its applications in engineering optimization and bankruptcy prediction</h3>
             <p class="paper-meta"><strong>Wei, D.</strong>, Ouyang, K., et al. · <span class="venue">Neural Networks</span>, 2026 <span class="metric">JCR Q1 · IF 7.2</span> · First Author</p>
             <p class="paper-desc">Multi-strategy stochastic optimization with neural prediction and feature selection.</p>
-            <p class="paper-links"><a href="https://doi.org/10.1016/j.neunet.2026.109274" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22Multiple-Strategies+dung+beetle+optimizer+and+its+applications+in+engineering+optimization+and+bankruptcy+prediction%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/dung-beetle-framework.jpg" target="_blank" rel="noopener">Framework figure</a></p>
-          </article>
-          <article class="paper">
+            <p class="paper-links"><a href="https://doi.org/10.1016/j.neunet.2026.109274" rel="noopener" target="_blank">DOI</a> <a href="https://scholar.google.com/scholar?q=%22Multiple-Strategies+dung+beetle+optimizer+and+its+applications+in+engineering+optimization+and+bankruptcy+prediction%22" rel="noopener" target="_blank">Scholar</a></p>
+          </div>
+        </article>
+        <article class="paper">
+          <a class="paper-cover" href="paper-images/agent-overview.png" target="_blank" rel="noopener"><img src="paper-images/agent-overview.png" alt="Overview of the generative-agent simulation from the arXiv paper" width="631" height="712" loading="lazy" decoding="async"></a>
+          <div class="paper-body">
             <h3 class="paper-title"><a href="https://arxiv.org/abs/2608.15181" rel="noopener" target="_blank">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</a></h3>
             <p class="paper-meta">Yuan, Y., <strong>Wei, D.</strong>, et al. · <span class="venue">AAMAS Workshop</span>, 2026 <span class="status">Accepted</span></p>
             <p class="paper-desc">Generative agents simulate heterogeneous AI-adoption decisions and evaluate risk-transfer mechanisms.</p>
-            <p class="paper-links"><a href="https://arxiv.org/abs/2608.15181" rel="noopener" target="_blank">arXiv preprint</a><a href="https://arxiv.org/pdf/2608.15181" rel="noopener" target="_blank">PDF</a><a href="https://scholar.google.com/scholar?q=%22Insurance+as+AI+Risk+Infrastructure%3A+A+Generative-Agent+Simulation+of+AI+Adoption%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/agent-overview.png" target="_blank" rel="noopener">Framework figure</a></p>
-          </article>
-          <article class="paper">
+            <p class="paper-links"><a href="https://arxiv.org/abs/2608.15181" rel="noopener" target="_blank">arXiv preprint</a> <a href="https://arxiv.org/pdf/2608.15181" rel="noopener" target="_blank">PDF</a> <a href="https://scholar.google.com/scholar?q=%22Insurance+as+AI+Risk+Infrastructure%3A+A+Generative-Agent+Simulation+of+AI+Adoption%22" rel="noopener" target="_blank">Scholar</a></p>
+          </div>
+        </article>
+        <article class="paper">
+          <a class="paper-cover" href="paper-images/digital-framework.png" target="_blank" rel="noopener"><img src="paper-images/digital-framework.png" alt="Research framework from the published paper" width="930" height="555" loading="lazy" decoding="async"></a>
+          <div class="paper-body">
             <h3 class="paper-title">Digital inclusive finance and high-quality enterprise development</h3>
             <p class="paper-meta"><strong>Wei, D.</strong>, et al. · <span class="venue">Scientific Reports</span>, 2025 <span class="metric">JCR Q1 · IF 4.3</span></p>
             <p class="paper-desc">A hybrid statistical and deep-learning framework for complex panel data.</p>
-            <p class="paper-links"><a href="https://doi.org/10.1038/s41598-025-14610-y" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22A+comprehensive+analysis+of+digital+inclusive+finance%27s+influence+on+high+quality+enterprise+development%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/digital-framework.png" target="_blank" rel="noopener">Framework figure</a></p>
-          </article>
-          <article class="paper">
+            <p class="paper-links"><a href="https://doi.org/10.1038/s41598-025-14610-y" rel="noopener" target="_blank">DOI</a> <a href="https://scholar.google.com/scholar?q=%22A+comprehensive+analysis+of+digital+inclusive+finance%27s+influence+on+high+quality+enterprise+development%22" rel="noopener" target="_blank">Scholar</a></p>
+          </div>
+        </article>
+        <article class="paper">
+          <a class="paper-cover" href="paper-images/low-carbon-framework.svg" target="_blank" rel="noopener"><img src="paper-images/low-carbon-framework.svg" alt="Causal evaluation framework for the low-carbon pilot city study" width="760" height="460" loading="lazy" decoding="async"></a>
+          <div class="paper-body">
             <h3 class="paper-title">Low-carbon Pilot Cities and Financialization of Listed Companies</h3>
             <p class="paper-meta">Wan, M., <strong>Wei, D.</strong>, et al. · <span class="venue">Finance Research Letters</span>, 2025 <span class="metric">JCR Q1 · IF 7.6</span></p>
             <p class="paper-desc">Causal modeling, mechanism testing, and robust policy-effect estimation.</p>
-            <p class="paper-links"><a href="https://doi.org/10.1016/j.frl.2024.106386" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22Low-carbon+Pilot+Cities+and+Financialization+of+Listed+Companies%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/low-carbon-framework.svg" target="_blank" rel="noopener">Framework figure</a></p>
-          </article>
-          <article class="paper">
+            <p class="paper-links"><a href="https://doi.org/10.1016/j.frl.2024.106386" rel="noopener" target="_blank">DOI</a> <a href="https://scholar.google.com/scholar?q=%22Low-carbon+Pilot+Cities+and+Financialization+of+Listed+Companies%22" rel="noopener" target="_blank">Scholar</a></p>
+          </div>
+        </article>
+        <article class="paper">
+          <a class="paper-cover" href="paper-images/beaver-framework.jpg" target="_blank" rel="noopener"><img src="paper-images/beaver-framework.jpg" alt="Graphical abstract of the Beaver Behavior Optimizer paper" width="1042" height="1000" loading="lazy" decoding="async"></a>
+          <div class="paper-body">
             <h3 class="paper-title">Beaver Behavior optimizer for solar PV parameter identification and engineering problems</h3>
             <p class="paper-meta">Ouyang, K., <strong>Wei, D.</strong>, et al. · <span class="venue">Journal of Advanced Research</span>, 2025 <span class="metric">JCR Q1 · IF 17.1</span> · Co-first Author</p>
             <p class="paper-desc">Nature-inspired stochastic optimization for photovoltaic parameter identification.</p>
-            <p class="paper-links"><a href="https://doi.org/10.1016/j.jare.2025.09.001" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22Beaver+Behavior+optimizer%22+%22solar+PV+parameter+identification%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/beaver-framework.jpg" target="_blank" rel="noopener">Framework figure</a></p>
-          </article>
-          <article class="paper">
+            <p class="paper-links"><a href="https://doi.org/10.1016/j.jare.2025.09.001" rel="noopener" target="_blank">DOI</a> <a href="https://scholar.google.com/scholar?q=%22Beaver+Behavior+optimizer%22+%22solar+PV+parameter+identification%22" rel="noopener" target="_blank">Scholar</a></p>
+          </div>
+        </article>
+        <article class="paper">
+          <a class="paper-cover" href="paper-images/bird-framework.png" target="_blank" rel="noopener"><img src="paper-images/bird-framework.png" alt="MOEBS-Transformer framework from the published paper" width="1010" height="810" loading="lazy" decoding="async"></a>
+          <div class="paper-body">
             <h3 class="paper-title">Multiple Objectives Escaping Bird Search Optimization for Transformer stock prediction</h3>
             <p class="paper-meta"><strong>Wei, D.</strong>, et al. · <span class="venue">Scientific Reports</span>, 2025 <span class="metric">JCR Q1 · IF 4.3</span></p>
             <p class="paper-desc">Multi-objective search coupled with a Transformer prediction architecture.</p>
-            <p class="paper-links"><a href="https://doi.org/10.1038/s41598-025-88883-8" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22Multiple+Objectives+Escaping+Bird+Search+Optimization%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/bird-framework.png" target="_blank" rel="noopener">Framework figure</a></p>
-          </article>
-          <article class="paper">
+            <p class="paper-links"><a href="https://doi.org/10.1038/s41598-025-88883-8" rel="noopener" target="_blank">DOI</a> <a href="https://scholar.google.com/scholar?q=%22Multiple+Objectives+Escaping+Bird+Search+Optimization%22" rel="noopener" target="_blank">Scholar</a></p>
+          </div>
+        </article>
+        <article class="paper">
+          <a class="paper-cover" href="paper-images/uav-pareto.jpg" target="_blank" rel="noopener"><img src="paper-images/uav-pareto.jpg" alt="Pareto optimization diagram from the published paper" width="1400" height="540" loading="lazy" decoding="async"></a>
+          <div class="paper-body">
             <h3 class="paper-title">Multi-objective Red-billed Blue Magpie Optimizer for UAV path planning</h3>
             <p class="paper-meta">Ouyang, K., <strong>Wei, D.</strong>, et al. · <span class="venue">Results in Engineering</span>, 2025 <span class="metric">JCR Q1 · IF 7.9</span></p>
             <p class="paper-desc">Pareto optimization for safe, smooth, and efficient three-dimensional paths.</p>
-            <p class="paper-links"><a href="https://doi.org/10.1016/j.rineng.2025.106785" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22Multi-objective+Red-billed+Blue+Magpie+Optimizer%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/uav-pareto.jpg" target="_blank" rel="noopener">Framework figure</a></p>
-          </article>
-          <article class="paper">
+            <p class="paper-links"><a href="https://doi.org/10.1016/j.rineng.2025.106785" rel="noopener" target="_blank">DOI</a> <a href="https://scholar.google.com/scholar?q=%22Multi-objective+Red-billed+Blue+Magpie+Optimizer%22" rel="noopener" target="_blank">Scholar</a></p>
+          </div>
+        </article>
+        <article class="paper">
+          <a class="paper-cover" href="paper-images/newton-optimizer.jpg" target="_blank" rel="noopener"><img src="paper-images/newton-optimizer.jpg" alt="Optimizer mechanism diagram from the published paper" width="1299" height="1000" loading="lazy" decoding="async"></a>
+          <div class="paper-body">
             <h3 class="paper-title">Newton Downhill Optimizer for engineering optimization and breast-cancer feature selection</h3>
             <p class="paper-meta">Xiao, W., <strong>Wei, D.</strong>, et al. · <span class="venue">Biomedical Signal Processing and Control</span>, 2025 <span class="metric">JCR Q1 · IF 4.9</span></p>
             <p class="paper-desc">A Newton-inspired optimizer for engineering search and compact feature selection.</p>
-            <p class="paper-links"><a href="https://doi.org/10.1016/j.bspc.2025.109184" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22Newton+Downhill+Optimizer%22+%22Breast+Cancer+Feature+Selection%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/newton-optimizer.jpg" target="_blank" rel="noopener">Framework figure</a></p>
-          </article>
-          <article class="paper">
+            <p class="paper-links"><a href="https://doi.org/10.1016/j.bspc.2025.109184" rel="noopener" target="_blank">DOI</a> <a href="https://scholar.google.com/scholar?q=%22Newton+Downhill+Optimizer%22+%22Breast+Cancer+Feature+Selection%22" rel="noopener" target="_blank">Scholar</a></p>
+          </div>
+        </article>
+        <article class="paper">
+          <a class="paper-cover" href="paper-images/rppg-framework.jpg" target="_blank" rel="noopener"><img src="paper-images/rppg-framework.jpg" alt="FLNM-Net architecture from the published paper" width="1400" height="787" loading="lazy" decoding="async"></a>
+          <div class="paper-body">
             <h3 class="paper-title">FLNM-Net: Frequency-Adaptive and Luminance-Noise Aware Mask Network for rPPG</h3>
             <p class="paper-meta">Xiao, W., Ouyang, K., …, <strong>Wei, D.</strong>, et al. · <span class="venue">Pattern Recognition</span>, 2026 <span class="metric">JCR Q1 · IF 9.1</span> · Co-author</p>
             <p class="paper-desc">Frequency-adaptive neural masking for robust physiological-signal extraction from video.</p>
-            <p class="paper-links"><a href="https://doi.org/10.1016/j.patcog.2026.113418" rel="noopener" target="_blank">DOI</a><a href="https://scholar.google.com/scholar?q=%22FLNM-Net%22+%22rPPG%22" rel="noopener" target="_blank">Scholar</a><a href="paper-images/rppg-framework.jpg" target="_blank" rel="noopener">Framework figure</a></p>
-          </article>
-        </div>
-      </details>
+            <p class="paper-links"><a href="https://doi.org/10.1016/j.patcog.2026.113418" rel="noopener" target="_blank">DOI</a> <a href="https://scholar.google.com/scholar?q=%22FLNM-Net%22+%22rPPG%22" rel="noopener" target="_blank">Scholar</a></p>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section id="ongoing-details" class="plain-section">
       <h2>Ongoing Research Details</h2>
-      <ol class="ongoing-list">
+      <ul class="ongoing-list">
         <li id="research-sturd">
           <h3>STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</h3>
           <p>Physics-guided probabilistic transfer learning across heterogeneous physical environments, combining hierarchical residual diffusion, regional adaptation, learning-curve analysis, and Wasserstein geometry to investigate the mechanisms of knowledge transfer and uncertainty generalization under data scarcity.</p>
         </li>
         <li id="research-ei-hlrd">
           <h3>HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</h3>
-          <p>Physics-guided generative modeling that integrates deterministic spectral anchoring with hierarchical residual diffusion to characterize joint probabilistic distributions, cross-period dependence, extreme engineering demands, and physical consistency.</p>
-          <p class="entry-links"><a href="paper-images/hfda-pc-hrd-framework-20261121.webp" target="_blank" rel="noopener">Framework figure</a></p>
+          <div class="research-overview">
+            <figure><a href="paper-images/hfda-pc-hrd-framework-20261121.webp" target="_blank" rel="noopener"><img src="paper-images/hfda-pc-hrd-framework-20261121.webp" alt="HFDA–PC-HRD overview showing central-spectrum prediction, residual diffusion and engineering evaluation" width="1600" height="741" loading="lazy" decoding="async"></a></figure>
+            <div class="research-summary">
+              <p>Physics-guided generative modeling that integrates deterministic spectral anchoring with hierarchical residual diffusion to characterize joint probabilistic distributions, cross-period dependence, extreme engineering demands, and physical consistency.</p>
+            </div>
+          </div>
         </li>
         <li id="research-dmgdn">
           <h3>DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</h3>
-          <p>Dynamic graph learning and diffusion-based modeling for structural change detection in nonstationary complex systems, focusing on evolving dependency structures, multivariate dynamics, interpretable diagnostics, and applications in financial and engineering systems.</p>
-          <p class="entry-links"><a href="paper-images/dmgdn-workflow-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
+          <div class="research-overview">
+            <figure><a href="paper-images/dmgdn-workflow-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/dmgdn-workflow-20261023.webp" alt="DMGDN framework overview from the manuscript" width="2000" height="1125" loading="lazy" decoding="async"></a></figure>
+            <div class="research-summary">
+              <p>Dynamic graph learning and diffusion-based modeling for structural change detection in nonstationary complex systems, focusing on evolving dependency structures, multivariate dynamics, interpretable diagnostics, and applications in financial and engineering systems.</p>
+            </div>
+          </div>
         </li>
         <li id="research-pic-go">
           <h3>PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</h3>
-          <p>Physics-informed neural operators integrating frozen physical dynamics with selective neural residual correction, focusing on generalization across hidden physical regimes, dynamical system prediction, and physically consistent learning.</p>
-          <p class="entry-links"><a href="paper-images/pic-go-overview-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
+          <div class="research-overview">
+            <figure><a href="paper-images/pic-go-overview-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/pic-go-overview-20261023.webp" alt="PIC-GO framework overview from the manuscript" width="1535" height="1024" loading="lazy" decoding="async"></a></figure>
+            <div class="research-summary">
+              <p>Physics-informed neural operators integrating frozen physical dynamics with selective neural residual correction, focusing on generalization across hidden physical regimes, dynamical system prediction, and physically consistent learning.</p>
+            </div>
+          </div>
         </li>
         <li id="research-fadc">
           <h3>FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</h3>
-          <p>LLM-driven scientific knowledge discovery through structured intent compilation, symbolic constraint validation, and controllable subgroup search, bridging natural-language research requirements with interpretable and reproducible computational discovery.</p>
-          <p class="entry-links"><a href="paper-images/fadc-overview-20261023.webp" target="_blank" rel="noopener">Framework figure</a></p>
+          <div class="research-overview">
+            <figure><a href="paper-images/fadc-overview-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/fadc-overview-20261023.webp" alt="FADC framework overview from the manuscript" width="2000" height="1334" loading="lazy" decoding="async"></a></figure>
+            <div class="research-summary">
+              <p>LLM-driven scientific knowledge discovery through structured intent compilation, symbolic constraint validation, and controllable subgroup search, bridging natural-language research requirements with interpretable and reproducible computational discovery.</p>
+            </div>
+          </div>
         </li>
         <li id="current-agent-study">
           <h3>Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</h3>
-          <p>LLM-driven generative multi-agent modeling integrating economic theory, heterogeneous agent behavior, and complex systems simulation to investigate AI adoption dynamics, risk propagation, collective behavior, and risk governance mechanisms.</p>
-          <p class="entry-links"><a href="https://arxiv.org/abs/2608.15181" target="_blank" rel="noopener">arXiv preprint</a></p>
+          <div class="research-overview">
+            <figure><a href="paper-images/agent-overview.png" target="_blank" rel="noopener"><img src="paper-images/agent-overview.png" alt="Overview of the generative-agent simulation from the arXiv paper" width="631" height="712" loading="lazy" decoding="async"></a></figure>
+            <div class="research-summary">
+              <p>LLM-driven generative multi-agent modeling integrating economic theory, heterogeneous agent behavior, and complex systems simulation to investigate AI adoption dynamics, risk propagation, collective behavior, and risk governance mechanisms.</p>
+              <p class="entry-links"><a href="https://arxiv.org/abs/2608.15181" rel="noopener" target="_blank">arXiv preprint</a></p>
+            </div>
+          </div>
         </li>
-      </ol>
+      </ul>
     </section>
 
     <section id="service">
@@ -670,66 +642,5 @@
 
   </main>
   <footer>© 2026 Dedai Wei · Last updated 7 December 2026</footer>
-  <script>
-    (() => {
-      const explorer = document.getElementById('about-explorer');
-      if (!explorer) return;
-      const tablist = explorer.querySelector('.about-tabs');
-      const tabs = Array.from(tablist.querySelectorAll('.about-tab'));
-      const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
-      if (panels.some(panel => !panel)) return;
-
-      const selectTab = (index, focus = false) => {
-        tabs.forEach((tab, i) => {
-          const selected = i === index;
-          tab.setAttribute('aria-selected', String(selected));
-          tab.tabIndex = selected ? 0 : -1;
-          panels[i].hidden = !selected;
-        });
-        if (focus) tabs[index].focus();
-      };
-
-      tablist.setAttribute('role', 'tablist');
-      tabs.forEach((tab, index) => {
-        tab.setAttribute('role', 'tab');
-        panels[index].setAttribute('role', 'tabpanel');
-        panels[index].setAttribute('aria-labelledby', tab.id);
-        panels[index].tabIndex = 0;
-        tab.addEventListener('click', () => selectTab(index));
-        tab.addEventListener('keydown', event => {
-          let next;
-          if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
-          else if (event.key === 'ArrowLeft') next = (index + tabs.length - 1) % tabs.length;
-          else if (event.key === 'Home') next = 0;
-          else if (event.key === 'End') next = tabs.length - 1;
-          else return;
-          event.preventDefault();
-          selectTab(next, true);
-        });
-      });
-      selectTab(0);
-      explorer.classList.add('is-interactive');
-      tablist.hidden = false;
-
-      const revealAnchor = hash => {
-        if (!hash || hash === '#') return false;
-        const target = document.getElementById(hash.slice(1));
-        if (!target) return false;
-        const index = panels.findIndex(panel => panel === target || panel.contains(target));
-        const details = target.closest('details');
-        if (index < 0 && !details) return false;
-        if (index >= 0) selectTab(index);
-        if (details) details.open = true;
-        requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
-        return true;
-      };
-      document.addEventListener('click', event => {
-        const link = event.target.closest('a[href^="#"]');
-        if (link) revealAnchor(link.getAttribute('href'));
-      });
-      window.addEventListener('hashchange', () => revealAnchor(location.hash));
-      revealAnchor(location.hash);
-    })();
-  </script>
 </body>
 </html>
