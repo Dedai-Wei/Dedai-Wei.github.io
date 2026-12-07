@@ -144,8 +144,17 @@
     .news-entry + .news-entry { margin-top:4px; }
     .news-entry time { color:var(--amber); font-weight:600; }
     .research-list-heading { scroll-margin-top:var(--anchor-offset); margin:12px 0 4px; color:var(--blue2); font-size:1rem; }
-    .research-titles { scroll-margin-top:var(--anchor-offset); margin:0; padding-left:18px; font-size:.9rem; }
-    .research-titles li + li { margin-top:3px; }
+    .research-titles { scroll-margin-top:var(--anchor-offset); margin:0; padding:0; list-style:none; counter-reset:research-paper; font-size:.9rem; }
+    .research-titles > li { --number-color:#285f9b; position:relative; padding-left:1.85rem; counter-increment:research-paper; }
+    .research-titles > li + li { margin-top:5px; }
+    .research-titles > li:nth-child(2) { --number-color:#146e64; }
+    .research-titles > li:nth-child(3) { --number-color:#68508e; }
+    .research-titles > li:nth-child(4) { --number-color:#925028; }
+    .research-titles > li:nth-child(5) { --number-color:#905064; }
+    .research-titles > li:nth-child(6) { --number-color:#466a37; }
+    .research-titles > li:nth-child(7) { --number-color:#4f6081; }
+    .research-titles > li::before { content:counter(research-paper); position:absolute; left:0; top:.08em; width:1.3rem; height:1.3rem; display:grid; place-items:center; border-radius:50%; background:var(--number-color); color:#fff; font-size:.75rem; font-weight:600; font-variant-numeric:tabular-nums; }
+    .research-date { display:inline-block; margin-right:.45em; color:#485661; font-size:.82rem; font-weight:600; white-space:nowrap; }
     .research-state { color:var(--muted); font-size:.82rem; white-space:nowrap; }
     .ongoing-list { list-style:none; margin:0; padding:0; }
     .ongoing-list > li { padding:12px 0; }
@@ -263,14 +272,14 @@
       <p class="news-entry"><time datetime="2026-12">Dec 2026</time> · <a href="#research-stressgdiff">StressGDiff: Risk-Guided Heterogeneous Graph Diffusion for Stress-Scenario Discovery in Renewable-Rich Power Systems</a> accepted by <i>Reliability Engineering &amp; System Safety</i> (JCR Q1 · IF 13.7) · 2nd and corresponding author.</p>
       <p class="news-entry"><time datetime="2026-06">Jun 2026</time> · <a href="https://doi.org/10.1016/j.neunet.2026.109274" target="_blank" rel="noopener">Multiple-Strategies dung beetle optimizer and its applications in engineering optimization and bankruptcy prediction</a> accepted by <i>Neural Networks</i> (JCR Q1 · IF 7.2) · 1st author.</p>
       <h3 class="research-list-heading" id="ongoing-papers">Ongoing Papers</h3>
-      <ol class="research-titles" id="about-projects" aria-labelledby="ongoing-papers">
-        <li><a href="#research-burgers-data-augmentation">From Burgers to Complex Dynamics: Identifying and Exploiting Physical Information for Data Augmentation</a> <span class="research-state">· Manuscript</span> <span class="research-state">· 1st Author</span></li>
-        <li><a href="#research-sturd">STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</a> <span class="research-state">· Manuscript</span> <span class="research-state">· 1st Author</span></li>
-        <li><a href="#research-ei-hlrd">HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</a> <span class="research-state">· Manuscript</span> <span class="research-state">· 1st Author</span></li>
-        <li><a href="#research-dmgdn">DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</a> <span class="research-state">· Under Review</span> <span class="research-state">· 1st Author</span></li>
-        <li><a href="#research-pic-go">PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</a> <span class="research-state">· Manuscript</span> <span class="research-state">· 2nd Author</span></li>
-        <li><a href="#research-fadc">FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</a> <span class="research-state">· Under Review</span> <span class="research-state">· 1st Author</span></li>
-        <li><a href="#current-agent-study">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</a> <span class="research-state">· Under Review (Extended Version)</span> <span class="research-state">· 2nd Author</span></li>
+      <ol class="research-titles" id="about-projects" role="list" aria-labelledby="ongoing-papers">
+        <li><span class="research-date"><time datetime="2026-12">Dec 2026</time></span> <a href="#research-burgers-data-augmentation">From Burgers to Complex Dynamics: Identifying and Exploiting Physical Information for Data Augmentation</a> <span class="research-state">· Manuscript</span> <span class="research-state">· 1st Author</span></li>
+        <li><span class="research-date"><time datetime="2026-08">Aug 2026</time></span> <a href="#research-sturd">STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</a> <span class="research-state">· Manuscript</span> <span class="research-state">· 1st Author</span></li>
+        <li><span class="research-date"><time datetime="2026-08">Aug 2026</time></span> <a href="#research-ei-hlrd">HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</a> <span class="research-state">· Manuscript</span> <span class="research-state">· 1st Author</span></li>
+        <li><span class="research-date"><time datetime="2026-05">May 2026</time></span> <a href="#research-dmgdn">DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</a> <span class="research-state">· Under Review</span> <span class="research-state">· 1st Author</span></li>
+        <li><span class="research-date"><time datetime="2026-07">Jul 2026</time></span> <a href="#research-pic-go">PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</a> <span class="research-state">· Manuscript</span> <span class="research-state">· 2nd Author</span></li>
+        <li><span class="research-date"><time datetime="2026-05">May</time>–<time datetime="2026-07">Jul 2026</time></span> <a href="#research-fadc">FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</a> <span class="research-state">· Under Review</span> <span class="research-state">· 1st Author</span></li>
+        <li><span class="research-date"><time datetime="2026-04">Apr 2026</time></span> <a href="#current-agent-study">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</a> <span class="research-state">· Under Review (Extended Version)</span> <span class="research-state">· 2nd Author</span></li>
       </ol>
     </section>
 
