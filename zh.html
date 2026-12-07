@@ -37,7 +37,7 @@
     }
   }
   </script>
-  <link rel="stylesheet" href="css/notebook-homepage.css?v=20261208-avatar">
+  <link rel="stylesheet" href="css/notebook-homepage.css?v=20261208-figures">
 </head>
 <body>
   <nav class="nav" aria-label="主导航">
@@ -189,7 +189,7 @@
         </div>
         <h2>完整论文列表</h2>
         <div class="paper-grid">
-          <article class="paper paper-feature" id="research-stressgdiff">
+          <article class="paper" id="research-stressgdiff">
             <a class="paper-cover" href="paper-images/stressgdiff-overview-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/stressgdiff-overview-20261023.webp" alt="StressGDiff 稿件中的框架图" width="2000" height="1386" loading="lazy" decoding="async"></a>
             <div class="paper-body">
               <h3 class="paper-title"><span lang="en">StressGDiff: Risk-Guided Heterogeneous Graph Diffusion for Stress-Scenario Discovery in Renewable-Rich Power Systems</span> <span class="title-translation">（StressGDiff：面向高比例可再生能源电力系统压力情景发现的风险引导异质图扩散）</span></h3>
@@ -313,55 +313,55 @@
             <p class="research-abstract">当观测轨迹有限、系统物理规律只能被部分观测时，建立动力系统预测模型较为困难。本研究从控制项已知的 Burgers 方程出发，检验有限观测能够辨识哪些动力学信息，再拓展到多种机制相互作用的系统。研究分别考察物理结构辨识，以及如何利用已辨识的结构重构观测或生成可信的训练轨迹，进而判断在什么条件下，物理引导的数据增强能提高留出轨迹上的预测表现，以及这些条件如何随系统复杂度变化。</p>
           </li>
           <li id="research-sturd">
-            <h3><span lang="en">STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</span> <span class="title-translation">（STURD：数据稀缺俯冲带的概率地震反应谱跨区域迁移）</span></h3>
             <div class="research-overview">
               <figure><a href="paper-images/sturd-framework.png" target="_blank" rel="noopener"><img src="paper-images/sturd-framework.png" alt="STURD 框架：区域预训练、目标区适配与迁移收益分析" width="1846" height="1052" loading="lazy" decoding="async"></a></figure>
               <div class="research-summary">
+                <h3><span lang="en">STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</span> <span class="title-translation">（STURD：数据稀缺俯冲带的概率地震反应谱跨区域迁移）</span></h3>
                 <p class="research-abstract">地震反应谱描述不同结构振动周期上的地震动需求。不同俯冲带的谱幅值和跨周期依赖可能存在差异，使一个区域学到的概率反应谱难以迁移。STURD 在源区域预训练多尺度谱预测主干和条件残差扩散模型，再用少量目标区记录调整谱中心与残差模型的条件。评估按地震事件留出测试数据，并在每个数据预算下与使用相同数量目标区数据的本地模型比较。研究用学习曲线分析迁移优势随本地数据增加的变化，以 Wasserstein 几何区分分布位置偏移和形状变化，并用空间分析考察迁移收益与区域物理异质性之间的关系。</p>
               </div>
             </div>
           </li>
           <li id="research-ei-hlrd">
-            <h3><span lang="en">HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</span> <span class="title-translation">（HFDA-PC-HRD：面向工程需求评估的地震反应谱中心锚定联合不确定性建模）</span></h3>
             <div class="research-overview">
               <figure><a href="paper-images/hfda-pc-hrd-framework-20261121.webp" target="_blank" rel="noopener"><img src="paper-images/hfda-pc-hrd-framework-20261121.webp" alt="HFDA–PC-HRD 框架：中心谱预测、残差扩散与工程评估" width="1600" height="741" loading="lazy" decoding="async"></a></figure>
               <div class="research-summary">
+                <h3><span lang="en">HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</span> <span class="title-translation">（HFDA-PC-HRD：面向工程需求评估的地震反应谱中心锚定联合不确定性建模）</span></h3>
                 <p class="research-abstract">地震动选取和抗震性能评估依赖各振动周期上的需求分布。大地震可能提高长周期需求，软土和沉积盆地可能移动谱峰并重新分配各周期带的需求。HFDA–PC-HRD 将高保真的确定性中心谱预测与分层残差扩散结合，使用震源、传播路径和场地信息作为条件，在地震事件、台站和记录层面建模变异，并通过软物理约束引导方差、跨周期依赖和谱形连续性。生成谱用于量化谱峰、高分位数、不同周期带构成和联合超越概率的不确定性。评估使用七个俯冲带的 45,460 条 NGA-Sub 记录，并按地震事件划分数据。独立分析使用新西兰 GeoNet 的实测加速度记录比较中心谱目标和概率谱目标。结果表明，保留跨周期依赖能改善部分联合预测，采用分布型谱目标则降低了所评估的地震动选取误差。</p>
               </div>
             </div>
           </li>
           <li id="research-dmgdn">
-            <h3><span lang="en">DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</span> <span class="title-translation">（DMGDN：用于结构变化检测的动态多视角图扩散网络）</span></h3>
             <div class="research-overview">
               <figure><a href="paper-images/dmgdn-workflow-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/dmgdn-workflow-20261023.webp" alt="DMGDN 稿件中的框架图" width="2000" height="1125" loading="lazy" decoding="async"></a></figure>
               <div class="research-summary">
+                <h3><span lang="en">DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</span> <span class="title-translation">（DMGDN：用于结构变化检测的动态多视角图扩散网络）</span></h3>
                 <p class="research-abstract">结构变化既会改变单个变量的预测作用，也会改变变量之间的关系。DMGDN 将多变量时间序列表示为动态网络，结合多视角图学习、图扩散和因果时序建模来表征随时间演化的依赖关系。框架通过预测损失、累计误差、图拓扑变化、隐空间分布变化与预测不确定性检测结构变化。在金融应用中，模型将宏观经济预测变量与从文本提取的政策不确定性、地缘政治风险和市场波动指标结合。研究通过预测比较、消融实验、蒙特卡洛模拟和历史比较评估检测结果，并用非线性筛选与双重机器学习解释不同状态之间的差异。</p>
               </div>
             </div>
           </li>
           <li id="research-pic-go">
-            <h3><span lang="en">PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</span> <span class="title-translation">（PIC-GO：面向运行时隐含物理工况的核心优先残差路由）</span></h3>
             <div class="research-overview">
               <figure><a href="paper-images/pic-go-overview-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/pic-go-overview-20261023.webp" alt="PIC-GO 稿件中的框架图" width="1535" height="1024" loading="lazy" decoding="async"></a></figure>
               <div class="research-summary">
+                <h3><span lang="en">PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</span> <span class="title-translation">（PIC-GO：面向运行时隐含物理工况的核心优先残差路由）</span></h3>
                 <p class="research-abstract">在局部物理工况发生变化时，已部署的物理代理模型通常只能获取近期状态历史。本研究考察推断时隐藏、但可从历史状态中观察到迹象的事件。受控事件标签可用于模型开发，推断阶段则无法获得事件身份、空间作用范围与未来演化设定。PIC-GO 将冻结的反对称通量核心与趋势基残差结合，并在验证阶段固定各节点与预测步长的门控规则。相对核心的收益与损失信号用于判断何时需要引入残差。应用门控矩阵全零时，模型在相应条件下精确回退到仅由物理核心生成的预测。在受控 AdvDiff-2D 基准上，最差的随机种子与分层组别组合中，整体相对 L₂ 误差下降 3.34%，平均下降 9.67%，并在所审计的无事件窗口和事件结束窗口保持核心预测。对比方法中，只有 PIC-GO 在事件、活跃期、平衡性和编辑效应四项指标的最差情形下均有正收益，且在事件可见前与开始阶段的完整审计中无过早激活。额外随机种子、同一生成器下的不同分辨率以及 ReactionDiff 第二系统的评估均保留正向事件收益，所审计的平静窗口无模型干预。</p>
               </div>
             </div>
           </li>
           <li id="research-fadc">
-            <h3><span lang="en">FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</span> <span class="title-translation">（FADC：面向意图对齐子群发现的大语言模型控制规范编译）</span></h3>
             <div class="research-overview">
               <figure><a href="paper-images/fadc-overview-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/fadc-overview-20261023.webp" alt="FADC 稿件中的框架图" width="2000" height="1334" loading="lazy" decoding="async"></a></figure>
               <div class="research-summary">
+                <h3><span lang="en">FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</span> <span class="title-translation">（FADC：面向意图对齐子群发现的大语言模型控制规范编译）</span></h3>
                 <p class="research-abstract">子群发现旨在识别目标行为具有显著差异、且易于解释的子群。传统方法通常要求分析人员手动设置特征限制、覆盖范围、搜索预算和多样性约束。FADC 使用大语言模型作为连接确定性子群搜索的控制编译器，将自然语言要求分解为目标、硬约束、软偏好、预算、多样性要求和依据，再编译为涵盖意图、控制、执行和依据四层的类型化控制规范。确定性验证器先检查规范，之后由受控搜索引擎执行。控制对齐评估覆盖四个表格数据集、七类自然语言控制要求和 560 条意图。意图分解的关键控制得分为 0.968，规范编译的关键控制字段一致率为 0.903，关键安全得分为 0.968。在 2,520 个构造的执行合法性压力测试案例中，验证器检测出所有无效规范，并将其恢复至验证器定义的结构和执行合法状态。在下游任务中，参考硬约束满足率为 0.872，非空且完全合规的比例为 0.827。执行侧消融显示，不同控制项分别影响合规性、搜索效用与结果多样性。</p>
               </div>
             </div>
           </li>
           <li id="current-agent-study">
-            <h3><a href="https://arxiv.org/abs/2608.15181" rel="noopener" target="_blank"><span lang="en">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</span> <span class="title-translation">（将保险作为人工智能风险基础设施：基于生成式智能体的 AI 采纳模拟）</span></a><span class="paper-title-links">研讨会版本预印本</span></h3>
             <div class="research-overview">
               <figure><a href="paper-images/agent-overview.png" target="_blank" rel="noopener"><img src="paper-images/agent-overview.png" alt="arXiv 论文中的生成式智能体模拟框架" width="631" height="712" loading="lazy" decoding="async"></a></figure>
               <div class="research-summary">
+                <h3><a href="https://arxiv.org/abs/2608.15181" rel="noopener" target="_blank"><span lang="en">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</span> <span class="title-translation">（将保险作为人工智能风险基础设施：基于生成式智能体的 AI 采纳模拟）</span></a><span class="paper-title-links">研讨会版本预印本</span></h3>
                 <p class="research-abstract">这项扩展研究使用生成式多智能体模拟，考察企业是否采用 AI 的决策如何与经济体中的风险分担安排相互作用。具有不同特征的企业智能体需要在工作流程结果和潜在损失均存在不确定性的情况下决定是否采纳 AI。研究借助经济学理论分析财务风险敞口对个体决策的影响、个体决策对总体采纳水平的影响，以及保险如何吸收和重新分配剩余损失。标题中的 arXiv 链接指向原研讨会论文及其模拟框架。</p>
               </div>
             </div>

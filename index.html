@@ -37,7 +37,7 @@
     }
   }
   </script>
-  <link rel="stylesheet" href="css/notebook-homepage.css?v=20261208-avatar">
+  <link rel="stylesheet" href="css/notebook-homepage.css?v=20261208-figures">
 </head>
 <body>
   <nav class="nav" aria-label="Main navigation">
@@ -189,7 +189,7 @@
         </div>
         <h2>Full Publication List</h2>
         <div class="paper-grid">
-          <article class="paper paper-feature" id="research-stressgdiff">
+          <article class="paper" id="research-stressgdiff">
             <a class="paper-cover" href="paper-images/stressgdiff-overview-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/stressgdiff-overview-20261023.webp" alt="StressGDiff framework overview from the manuscript" width="2000" height="1386" loading="lazy" decoding="async"></a>
             <div class="paper-body">
               <h3 class="paper-title">StressGDiff: Risk-Guided Heterogeneous Graph Diffusion for Stress-Scenario Discovery in Renewable-Rich Power Systems</h3>
@@ -313,55 +313,55 @@
             <p class="research-abstract">Learning predictive models of dynamical systems is difficult when trajectories are scarce and the underlying physics is only partly observed. This study begins with Burgers’ equation, where the governing terms are known, to test which aspects of the dynamics can be recovered from limited observations. It then considers systems with interacting mechanisms and separates the task of identifying physical structure from the task of using that structure to reconstruct observations or generate plausible training trajectories. The aim is to determine under what conditions physics-guided augmentation improves prediction on held-out trajectories and how those conditions change as the dynamics become more complex.</p>
           </li>
           <li id="research-sturd">
-            <h3>STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</h3>
             <div class="research-overview">
               <figure><a href="paper-images/sturd-framework.png" target="_blank" rel="noopener"><img src="paper-images/sturd-framework.png" alt="STURD framework for regional pretraining, target adaptation, and transfer-gain analysis" width="1846" height="1052" loading="lazy" decoding="async"></a></figure>
               <div class="research-summary">
+                <h3>STURD: Cross-regional Transfer of Probabilistic Seismic Response Spectra in Data-scarce Subduction Regions</h3>
                 <p class="research-abstract">Earthquake response spectra describe shaking demands across structural periods, yet probabilistic spectra learned in one subduction region may not transfer reliably to another with different spectral amplitudes and dependence across periods. STURD uses a multiscale spectral backbone and a conditional residual diffusion model trained on source regions, then adapts both the spectral center and the conditioning of the residual model using a small set of local records. The evaluation holds out entire earthquake events and compares the transfer model with a local model trained on the same amount of target-region data at each budget. Learning curves trace how the transfer advantage changes as more local data become available, Wasserstein geometry distinguishes location shifts from changes in distribution shape, and spatial analyses relate the gain to physical heterogeneity across regions.</p>
               </div>
             </div>
           </li>
           <li id="research-ei-hlrd">
-            <h3>HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</h3>
             <div class="research-overview">
               <figure><a href="paper-images/hfda-pc-hrd-framework-20261121.webp" target="_blank" rel="noopener"><img src="paper-images/hfda-pc-hrd-framework-20261121.webp" alt="HFDA–PC-HRD overview showing central-spectrum prediction, residual diffusion and engineering evaluation" width="1600" height="741" loading="lazy" decoding="async"></a></figure>
               <div class="research-summary">
+                <h3>HFDA-PC-HRD: Center-Anchored Joint Uncertainty Modeling of Seismic Response Spectra for Engineering Demand Assessment</h3>
                 <p class="research-abstract">Ground-motion selection and seismic performance assessment depend on how seismic demand is distributed across different vibration periods. Large earthquakes can increase demand at longer periods, while soft soils and sedimentary basins can shift spectral peaks and redistribute demand across period bands. HFDA–PC-HRD pairs a high-fidelity deterministic model of the central spectrum with a hierarchical residual diffusion model conditioned on source, path, and site information. The diffusion model represents variability at the event, station, and record levels and uses soft physics guidance to encourage realistic variance, cross-period dependence, and spectral continuity. Generated spectra quantify uncertainty in spectral peaks, upper quantiles, period-band composition, and joint exceedances. Evaluation uses 45,460 NGA-Sub records from seven subduction regions with event-disjoint splits. A separate study with measured New Zealand GeoNet accelerograms compares ground-motion selection using central and probabilistic targets. The results show that retaining cross-period dependence improves selected joint predictions and that distributional targets reduce error in the evaluated ground-motion selection measures.</p>
               </div>
             </div>
           </li>
           <li id="research-dmgdn">
-            <h3>DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</h3>
             <div class="research-overview">
               <figure><a href="paper-images/dmgdn-workflow-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/dmgdn-workflow-20261023.webp" alt="DMGDN framework overview from the manuscript" width="2000" height="1125" loading="lazy" decoding="async"></a></figure>
               <div class="research-summary">
+                <h3>DMGDN: Dynamic Multi-view Graph Diffusion Networks for Structural Change Detection</h3>
                 <p class="research-abstract">Structural change can alter both the predictive value of individual variables and the relationships among them. DMGDN models a multivariate time series as a changing network, combining learned graph views, graph diffusion, and causal temporal modeling to represent evolving dependencies. The detection framework tracks prediction loss, accumulated error, changes in graph topology and latent distributions, and predictive uncertainty. In the financial application, macroeconomic predictors are combined with text-derived measures of policy uncertainty, geopolitical risk, and market volatility. Forecasting tests, ablations, Monte Carlo experiments, and historical comparisons assess the detected changes, while nonlinear screening and double machine learning help interpret differences across regimes.</p>
               </div>
             </div>
           </li>
           <li id="research-pic-go">
-            <h3>PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</h3>
             <div class="research-overview">
               <figure><a href="paper-images/pic-go-overview-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/pic-go-overview-20261023.webp" alt="PIC-GO framework overview from the manuscript" width="1535" height="1024" loading="lazy" decoding="async"></a></figure>
               <div class="research-summary">
+                <h3>PIC-GO: Core-First Residual Routing for Runtime-Hidden Physical Regime</h3>
                 <p class="research-abstract">Deployed physical surrogates often receive only recent state history when local governing regimes change. We study runtime-hidden, history-evidenced events: controlled event labels support development, while event identity, spatial support, and future scripts are unavailable at inference. The objective is selective: improve event-affected rollouts without disturbing the physics-structured core when no actionable evidence is present. We introduce PIC-GO, a Physics-Informed Core-Relative Gated Operator that combines a frozen antisymmetric flux-form core with validation-locked node–horizon routing of a trend-basis residual. Core-relative benefit and harm signals determine when departure from the core is useful, while an all-zero applied-gate matrix yields conditional exact fallback to the core-only rollout. On a controlled AdvDiff-2D benchmark, PIC-GO reduces overall relative L₂ error by 3.34% in the worst seed–stratum cell and 9.67% on average, while preserving the core rollout on audited clean and ended windows. It is the only matched method with positive worst-case event, active, balance, and edited-effect gains, and it produces no early activation in the full pre-visible and onset audit. Consistent with this gain–fallback profile, additional-seed, same-generator resolution, and second-system ReactionDiff evaluations retain positive event-side gains with zero audited quiet-window intervention.</p>
               </div>
             </div>
           </li>
           <li id="research-fadc">
-            <h3>FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</h3>
             <div class="research-overview">
               <figure><a href="paper-images/fadc-overview-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/fadc-overview-20261023.webp" alt="FADC framework overview from the manuscript" width="2000" height="1334" loading="lazy" decoding="async"></a></figure>
               <div class="research-summary">
+                <h3>FADC: LLM-Compiled Control Specifications for Intent-Aligned Subgroup Discovery</h3>
                 <p class="research-abstract">Subgroup discovery identifies interpretable subpopulations with distinctive target behavior, but conventional methods typically require analysts to manually specify feature restrictions, coverage ranges, search budgets, and diversity controls. We propose FADC, a natural-language-controlled subgroup discovery framework that uses a large language model as a control compiler connected to deterministic subgroup discovery. FADC first decomposes natural-language requirements into structured control semantics, including goals, hard constraints, soft preferences, budgets, diversity requirements, and grounding information, and then compiles them into a four-layer Typed Control Specification covering intent, control, execution, and grounding. The generated specification is checked by a deterministic validator before being executed by a controlled subgroup search engine. We evaluate FADC using a designed control-alignment evaluation suite covering four tabular datasets with seven types of natural-language control requirements and 560 intents. Intent decomposition achieves a control-critical score of 0.968, while TCS compilation obtains 0.903 control-critical field agreement and a 0.968 safety-critical score. Under 2,520 constructed execution-legality stress cases, the deterministic validator detects all invalid specifications and restores them to validator-defined structural and execution validity. In downstream discovery, FADC achieves 0.872 reference hard-constraint satisfaction and a 0.827 non-empty fully compliant rate. Execution-side control ablations further show that different compiled controls affect compliance, search utility, and result diversity in complementary ways.</p>
               </div>
             </div>
           </li>
           <li id="current-agent-study">
-            <h3><a href="https://arxiv.org/abs/2608.15181" rel="noopener" target="_blank">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</a><span class="paper-title-links">Workshop preprint</span></h3>
             <div class="research-overview">
               <figure><a href="paper-images/agent-overview.png" target="_blank" rel="noopener"><img src="paper-images/agent-overview.png" alt="Overview of the generative-agent simulation from the arXiv paper" width="631" height="712" loading="lazy" decoding="async"></a></figure>
               <div class="research-summary">
+                <h3><a href="https://arxiv.org/abs/2608.15181" rel="noopener" target="_blank">Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption</a><span class="paper-title-links">Workshop preprint</span></h3>
                 <p class="research-abstract">This extended study uses generative multi-agent simulation to examine how firm-level decisions about AI use can interact with risk-sharing arrangements across an economy. The agents represent firms with different characteristics and make adoption decisions under uncertain workflow outcomes and potential losses. The research draws on economic theory to examine how financial exposure affects individual decisions, how those decisions influence aggregate adoption, and how insurance can absorb and redistribute residual losses. The linked arXiv paper presents the original workshop study and simulation framework.</p>
               </div>
             </div>
