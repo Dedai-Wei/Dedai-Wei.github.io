@@ -180,19 +180,19 @@ h3 { color:var(--heading); font-size:1.25rem; }
 .about-layout { display:grid; grid-template-columns:minmax(0,.89fr) minmax(0,1.11fr); column-gap:clamp(20px,3.25vw,42px); row-gap:10px; align-items:center; }
 .about-bio,.about-personal { min-width:0; }
 .about-copy { font-size:.96rem; line-height:1.66; }
-.about-intro strong,.about-publications strong { color:var(--heading); }
-.about-publications { margin-top:10px; }
+.about-intro strong { color:var(--heading); }
+.about-detail { grid-column:1 / -1; max-width:100ch; }
 .about-personal h3 { color:var(--rust); margin-bottom:4px; }
 .about-personal p + p { margin-top:7px; }
 .about-mode { min-width:0; margin:0; overflow:hidden; border-radius:9px 12px 8px 11px; background:#f1e4cf; }
 .about-mode img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:contain; background:#292620; }
 .about-mode figcaption { padding:4px 9px 5px; text-align:center; color:#704332; font:700 1.06rem/1.15 var(--script); }
-.mode-tagline { margin:0; color:#704332; font:700 1.13rem/1.25 var(--script); text-align:center; }
+.mode-tagline { grid-column:-2; margin:0; color:#704332; font:700 1.13rem/1.25 var(--script); text-align:center; }
 .notebook-arrow { position:relative; display:inline-block; width:1.46em; height:.68em; margin-right:.25em; vertical-align:.14em; color:#916445; transform:rotate(-12deg); }
 .notebook-arrow::before { content:""; position:absolute; inset:0 .12em .04em 0; border:solid currentColor; border-width:0 0 2px 2px; border-radius:0 0 80% 67%; }
 .notebook-arrow::after { content:""; position:absolute; width:.4em; height:.4em; right:.04em; top:.15em; border:solid currentColor; border-width:2px 2px 0 0; transform:rotate(12deg); }
-@media (width > 760px) {
-  .mode-tagline { grid-column:2; }
+@media (max-width:1050px) {
+  .about-layout { grid-template-columns:1fr; }
 }
 .about-trajectory { margin:0; }
 .about-trajectory a { display:block; }
@@ -308,7 +308,7 @@ footer { text-align:center; color:var(--muted); padding:0 18px 22px; font-size:.
     background-size:100% auto;
     mask-image:linear-gradient(#000 calc(var(--theme-art-margin) * .48),rgb(0 0 0 / .08) var(--theme-art-margin),transparent 86%);
   }
-  .news-notes,.about-layout { grid-template-columns:1fr; gap:10px; }
+  .news-notes { grid-template-columns:1fr; gap:10px; }
   .about-copy { font-size:.91rem; }
   .about-phd { margin-top:2px; }
   .selected-venues { grid-template-columns:repeat(2,minmax(0,1fr)); }
