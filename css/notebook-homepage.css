@@ -57,7 +57,7 @@ strong { font-weight:650; }
 .hero-inner { max-width:1180px; margin:auto; padding:48px 30px 44px; display:grid; grid-template-columns:150px minmax(0,1fr); gap:33px; align-items:center; text-shadow:0 2px 5px #102335; }
 .hero h1 { margin-bottom:6px; font-size:clamp(2.8rem,5.1vw,4rem); letter-spacing:-.035em; }
 .avatar { width:150px; height:150px; border:4px solid #fcf1d9; border-radius:50%; overflow:hidden; background:#d9e3e8; }
-.avatar img { display:block; width:100%; height:100%; object-fit:cover; object-position:center top; transform:scale(1.34); transform-origin:center 15%; }
+.avatar img { display:block; width:100%; height:100%; object-fit:cover; object-position:center 28%; }
 .hero-affiliation { max-width:620px; color:#fff7e7; font-size:.91rem; line-height:1.48; }
 .hero-affiliation a { color:inherit; text-decoration-color:#ddcbb2; }
 .hero-affiliation a:hover { color:#fff; }
@@ -225,7 +225,7 @@ h3 { color:var(--heading); font-size:1.25rem; }
 .selected-venues a:hover { text-decoration:underline; }
 .selected-venues span { display:block; margin-top:3px; color:var(--muted); font-size:.76rem; }
 
-.theme-publications,.theme-ongoing { --paper-figure-width:clamp(140px,17.5vw,224px); }
+.theme-publications,.theme-ongoing { --paper-figure-width:clamp(156px,20vw,256px); }
 .paper-grid { display:grid; gap:0; }
 .paper,.research-overview {
   display:grid;
@@ -239,7 +239,7 @@ h3 { color:var(--heading); font-size:1.25rem; }
   display:block;
   width:100%;
   aspect-ratio:4 / 3;
-  padding:4px;
+  padding:2px;
   border:1px solid var(--rule);
   border-radius:5px;
   background:#fffdf7;
@@ -327,7 +327,7 @@ footer { text-align:center; color:var(--muted); padding:0 18px 22px; font-size:.
   .service-grid { grid-template-columns:1fr; }
 }
 @media (max-width:600px) {
-  .theme-publications,.theme-ongoing { --paper-figure-width:clamp(96px,31vw,148px); }
+  .theme-publications,.theme-ongoing { --paper-figure-width:clamp(100px,33vw,160px); }
   .paper,.research-overview { gap:6px 10px; }
   .paper-body,.research-summary { display:contents; }
   .paper-cover { grid-area:1 / 1 / 3; align-self:center; }
