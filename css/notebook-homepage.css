@@ -86,71 +86,72 @@ main { --theme-gap:clamp(12px,1.2vw,18px); max-width:1600px; margin:0 auto; padd
 main > section,.selected-publications,.about-personal,#trajectory,.research-list-heading,.research-titles,.ongoing-list > li,.paper[id] { scroll-margin-top:var(--anchor-offset); }
 .about-section { display:grid; gap:var(--theme-gap); }
 .theme-band {
-  --theme-gutter:clamp(76px,12.25%,205px);
-  --theme-paper:rgb(var(--theme-tint) / .94);
-  --theme-inset:clamp(12px,1.4vw,20px);
-  --theme-art-fade:16px;
-  display:grid;
-  grid-template-columns:minmax(0,1fr);
-  container-type:inline-size;
+  --theme-gutter:clamp(62px,10%,172px);
+  --theme-art-height:clamp(150px,26vw,395px);
+  --theme-edge-clear:calc(var(--theme-gutter) * .56);
+  --theme-center-wash:rgb(var(--theme-tint) / .92);
+  position:relative;
   isolation:isolate;
+  padding-block:clamp(16px,1.65vw,26px);
   border-radius:clamp(10px,1.35vw,20px);
   background:rgb(var(--theme-tint));
 }
+.theme-band::before,.theme-band::after {
+  position:absolute;
+  z-index:-1;
+  height:min(100%,var(--theme-art-height));
+  pointer-events:none;
+  border-radius:inherit;
+  background-repeat:no-repeat;
+  mask-image:linear-gradient(#000 65%,transparent 96%);
+}
 .theme-band::before {
   content:"";
-  grid-area:1 / 1;
-  z-index:-1;
-  width:100%;
-  align-self:start;
-  aspect-ratio:var(--theme-art-ratio);
-  border-radius:inherit;
-  pointer-events:none;
-  background:var(--theme-art) center / 100% 100% no-repeat;
-  mask-image:linear-gradient(#000 calc(100% - var(--theme-art-fade)),transparent);
+  inset:0 0 auto;
+  background-image:
+    linear-gradient(90deg,transparent var(--theme-edge-clear),var(--theme-center-wash) var(--theme-gutter),var(--theme-center-wash) calc(100% - var(--theme-gutter)),transparent calc(100% - var(--theme-edge-clear))),
+    var(--theme-art);
+  background-position:center,center top;
+  background-size:100% 100%,100% auto;
 }
-.theme-body {
-  grid-area:1 / 1;
-  align-self:start;
-  width:calc(100% - var(--theme-gutter) - var(--theme-gutter));
-  max-width:1120px;
-  min-width:0;
-  margin:clamp(18px,2vw,28px) auto;
-}
-.theme-news .theme-body,
-.theme-experience .theme-body,
-.theme-publications .theme-body,
-.theme-ongoing .theme-body,
-.theme-service .theme-body,
-.theme-about :is(.about-bio,.about-detail),
-.theme-sports .about-personal {
-  padding:var(--theme-inset);
-  border-radius:11px;
-  background:var(--theme-paper);
-}
-.theme-about .about-heading h2,
-.theme-sports .mode-tagline {
-  padding:4px 9px;
-  border-radius:7px;
-  background:var(--theme-paper);
-}
-.theme-sports .about-mode { align-self:start; }
-.theme-sports .mode-tagline { justify-self:center; }
-@media (min-width:1051px) {
-  .theme-sports .about-mode { max-width:520px; }
-  .theme-sports .mode-tagline { grid-column:1; justify-self:start; }
-}
-.theme-trajectory .theme-body { margin-block-start:clamp(27px,4vw,56px); }
-.theme-service .theme-body { align-self:center; }
 
-.theme-about { --theme-tint:238 244 250; --theme-art-ratio:2.993103; --theme-art:url("../images/homepage/backgrounds-hd/01-about-campus.webp"); }
-.theme-sports { --theme-tint:255 241 222; --theme-art-ratio:2.993103; --theme-art:url("../images/homepage/backgrounds-hd/02-sports-fitness.webp"); }
-.theme-news { --theme-tint:255 244 219; --theme-art-ratio:2.993103; --theme-art:url("../images/homepage/backgrounds-hd/03-news-achievements.webp"); }
-.theme-trajectory { --theme-tint:252 246 234; --theme-art-ratio:2.993103; --theme-art:url("../images/homepage/backgrounds-hd/04-research-trajectory.webp"); }
-.theme-experience { --theme-tint:237 245 244; --theme-art-ratio:3.000000; --theme-art:url("../images/homepage/backgrounds-hd/05-research-experience.webp"); }
-.theme-publications { --theme-tint:237 243 250; --theme-art-ratio:2.993103; --theme-art:url("../images/homepage/backgrounds-hd/06-selected-publications.webp"); }
-.theme-ongoing { --theme-tint:241 239 251; --theme-art-ratio:2.993103; --theme-art:url("../images/homepage/backgrounds-hd/07-ongoing-research.webp"); }
-.theme-service { --theme-tint:248 240 229; --theme-art-ratio:2.991724; --theme-art:url("../images/homepage/backgrounds-hd/08-academic-service.webp"); }
+/* Keep the illustrated edges sharp while tinting the area behind the text. */
+@media (min-width:941px) {
+  .theme-band {
+    --theme-art-width:clamp(744px,78vw,960px);
+    --theme-art-height:calc(var(--theme-art-width) * .28);
+    --theme-edge-clear:clamp(43px,6.8vw,102px);
+    --theme-edge-fade:clamp(62px,9.2vw,148px);
+  }
+  .theme-band::before,.theme-band::after {
+    content:"";
+    width:50%;
+    background-image:
+      linear-gradient(var(--theme-edge-direction),transparent var(--theme-edge-clear),var(--theme-center-wash) var(--theme-edge-fade),rgb(var(--theme-tint)) calc(var(--theme-edge-fade) + 72px)),
+      var(--theme-art);
+    background-position:center,var(--theme-edge-side) top;
+    background-size:100% 100%,var(--theme-art-width) auto;
+  }
+  .theme-band::before {
+    inset:0 auto auto 0;
+    --theme-edge-direction:90deg;
+    --theme-edge-side:left;
+  }
+  .theme-band::after {
+    inset:0 0 auto auto;
+    --theme-edge-direction:270deg;
+    --theme-edge-side:right;
+  }
+}
+.theme-body { width:calc(100% - var(--theme-gutter) - var(--theme-gutter)); max-width:1120px; margin-inline:auto; min-width:0; }
+.theme-about { --theme-tint:238 244 250; --theme-art:url("../images/homepage/backgrounds-hd/01-about-campus.webp"); }
+.theme-sports { --theme-tint:255 241 222; --theme-art:url("../images/homepage/backgrounds-hd/02-sports-fitness.webp"); }
+.theme-news { --theme-tint:255 244 219; --theme-art:url("../images/homepage/backgrounds-hd/03-news-achievements.webp"); }
+.theme-trajectory { --theme-tint:252 246 234; --theme-art:url("../images/homepage/backgrounds-hd/04-research-trajectory.webp"); padding-top:clamp(27px,3.3vw,48px); }
+.theme-experience { --theme-tint:237 245 244; --theme-art:url("../images/homepage/backgrounds-hd/05-research-experience.webp"); }
+.theme-publications { --theme-tint:237 243 250; --theme-art:url("../images/homepage/backgrounds-hd/06-selected-publications.webp"); }
+.theme-ongoing { --theme-tint:241 239 251; --theme-art:url("../images/homepage/backgrounds-hd/07-ongoing-research.webp"); }
+.theme-service { --theme-tint:248 240 229; --theme-art:url("../images/homepage/backgrounds-hd/08-academic-service.webp"); }
 h2 { width:fit-content; margin-bottom:12px; color:var(--heading); font-size:clamp(1.75rem,3.4vw,2.26rem); }
 h2::after { content:""; display:block; width:2.8rem; height:3px; margin-top:.13rem; border-radius:60% 45% 60% 45%; background:#d4a865; transform:rotate(-2deg); }
 h3 { color:var(--heading); font-size:1.25rem; }
@@ -288,12 +289,8 @@ h3 { color:var(--heading); font-size:1.25rem; }
 footer { text-align:center; color:var(--muted); padding:0 18px 22px; font-size:.8rem; }
 
 @media (max-width:940px) {
-  :root { --anchor-offset:108px; }
-  .nav-inner { grid-template-columns:minmax(0,1fr) auto; gap:5px 14px; }
-  .nav-links { grid-column:1 / -1; justify-content:flex-start; gap:4px 12px; }
-  .language-switch { grid-area:1 / 2; }
-  .theme-band { --theme-gutter:clamp(17px,5.5%,52px); }
-  .theme-band .theme-body { margin-block-start:calc(100cqw / var(--theme-art-ratio) * .68); }
+  .nav-inner { gap:6px 14px; }
+  .theme-band { --theme-gutter:clamp(20px,5.8%,54px); }
   .service-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
 @media (max-width:860px) {
@@ -301,8 +298,7 @@ footer { text-align:center; color:var(--muted); padding:0 18px 22px; font-size:.
   .profile-link { width:auto; }
 }
 @media (max-width:760px) {
-  :root { --anchor-offset:142px; }
-  .nav-inner { padding:8px 18px; }
+  .nav-inner { padding:8px 18px; gap:6px 10px; }
   .nav-links { font-size:.74rem; }
   .hero { background-image:linear-gradient(180deg,rgba(15,29,44,.02),rgba(15,29,44,.06) 30vw,#152b3d 43vw),var(--hero-image); background-position:center top; background-size:100% 100%,100% auto; }
   .hero-inner { grid-template-columns:1fr; text-align:center; padding:clamp(102px,34vw,250px) 18px 22px; gap:11px; }
@@ -314,8 +310,18 @@ footer { text-align:center; color:var(--muted); padding:0 18px 22px; font-size:.
   .profile-icon svg { width:18px; height:18px; }
   .avatar { margin:auto; width:108px; height:108px; border-width:3px; }
   main { padding-top:15px; }
-  .theme-band { --theme-gutter:clamp(8px,2.6%,16px); --theme-inset:10px; --theme-art-fade:7px; }
-  .theme-band .theme-body { margin-block:calc(100cqw / var(--theme-art-ratio) - 6px) 12px; }
+  .theme-band {
+    --theme-gutter:clamp(9px,2.7%,16px);
+    --theme-art-height:clamp(78px,26vw,190px);
+    --theme-art-margin:clamp(29px,9vw,52px);
+    padding-block:var(--theme-art-margin) 15px;
+  }
+  .theme-band::before {
+    background-image:var(--theme-art);
+    background-position:center top;
+    background-size:100% auto;
+    mask-image:linear-gradient(#000 calc(var(--theme-art-margin) * .64),rgb(0 0 0 / .08) var(--theme-art-margin),transparent 86%);
+  }
   .news-notes { grid-template-columns:1fr; gap:10px; }
   .about-copy { font-size:.91rem; }
   .about-phd { margin-top:2px; }
