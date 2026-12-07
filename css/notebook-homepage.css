@@ -268,6 +268,15 @@ h3 { color:var(--heading); font-size:1.25rem; }
 .ongoing-list p { font-size:.87rem; line-height:1.6; }
 .ongoing-list .research-meta { margin-bottom:5px; color:var(--muted); font-size:.8rem; }
 .research-overview figure { margin:0; }
+
+@media (min-width:601px) {
+  .paper,.research-overview { display:flow-root; }
+  .paper-cover,.research-overview figure {
+    float:left;
+    width:var(--paper-figure-width);
+    margin:0 clamp(12px,1.6vw,20px) 8px 0;
+  }
+}
 .about-trajectory img,.paper-cover img,.research-overview img { transition:filter .2s ease; }
 .about-trajectory a:hover img,.paper-cover:hover img,.research-overview a:hover img { filter:brightness(1.06); }
 
