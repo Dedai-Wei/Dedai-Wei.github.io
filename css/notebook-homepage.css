@@ -201,9 +201,10 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
   }
 }
 
-/* Keep the gym and journal illustrations visible down the full margin. */
+/* Keep the side illustrations visible down the full margin. */
 @media (min-width:1051px) {
-  :is(.theme-sports,.theme-service)::before,:is(.theme-sports,.theme-service)::after {
+  :is(.theme-sports,.theme-trajectory,.theme-experience,.theme-service)::before,
+  :is(.theme-sports,.theme-trajectory,.theme-experience,.theme-service)::after {
     width:var(--theme-margin-width);
     height:100%;
     background-image:var(--theme-art);
