@@ -86,7 +86,6 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
   --theme-gutter:clamp(62px,10%,172px);
   --theme-art-height:clamp(150px,26vw,395px);
   --theme-edge-clear:calc(var(--theme-gutter) * .56);
-  --theme-art-shade:linear-gradient(rgb(29 28 27 / .12),rgb(29 28 27 / .12));
   --theme-center-wash:rgb(var(--theme-tint) / .92);
   position:relative;
   isolation:isolate;
@@ -108,15 +107,16 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
   inset:0 0 auto;
   background-image:
     linear-gradient(90deg,transparent var(--theme-edge-clear),var(--theme-center-wash) var(--theme-gutter),var(--theme-center-wash) calc(100% - var(--theme-gutter)),transparent calc(100% - var(--theme-edge-clear))),
-    var(--theme-art-shade),
     var(--theme-art);
-  background-position:center,center,center top;
-  background-size:100% 100%,100% 100%,100% auto;
+  background-position:center,center top;
+  background-size:100% 100%,100% auto;
 }
+.theme-margins { display:none; }
 
-/* Tint the upper illustrations while keeping the area behind text light. */
+/* Keep the illustrated edges sharp while tinting the area behind the text. */
 @media (min-width:941px) {
   .theme-band {
+    --theme-margin-width:max(var(--theme-gutter),calc((100% - var(--theme-body-max)) / 2));
     --theme-art-width:clamp(744px,78vw,960px);
     --theme-art-height:calc(var(--theme-art-width) * .28);
     --theme-edge-clear:clamp(43px,6.8vw,102px);
@@ -127,10 +127,9 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
     width:50%;
     background-image:
       linear-gradient(var(--theme-edge-direction),transparent var(--theme-edge-clear),var(--theme-center-wash) var(--theme-edge-fade),rgb(var(--theme-tint)) calc(var(--theme-edge-fade) + 72px)),
-      var(--theme-art-shade),
       var(--theme-art);
-    background-position:center,center,var(--theme-edge-side) top;
-    background-size:100% 100%,100% 100%,var(--theme-art-width) auto;
+    background-position:center,var(--theme-edge-side) top;
+    background-size:100% 100%,var(--theme-art-width) auto;
   }
   .theme-band::before {
     inset:0 auto auto 0;
@@ -142,6 +141,77 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
     --theme-edge-direction:270deg;
     --theme-edge-side:right;
   }
+
+  /* Run notebook sketches down the margins of the long research sections. */
+  .theme-margins {
+    position:absolute;
+    z-index:-1;
+    inset:0;
+    display:grid;
+    grid-template-columns:var(--theme-margin-width) minmax(0,1fr) var(--theme-margin-width);
+    overflow:hidden;
+    border-radius:inherit;
+    pointer-events:none;
+  }
+  .theme-margin {
+    --margin-direction:90deg;
+    grid-column:1;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:space-between;
+    padding:clamp(170px,15.5vw,225px) 12px 48px;
+    background-image:radial-gradient(circle,rgb(var(--margin-ink) / .27) .75px,transparent 1.15px);
+    background-size:15px 15px;
+    mask-image:linear-gradient(var(--margin-direction),#000 68%,transparent 98%);
+  }
+  .theme-margin + .theme-margin {
+    --margin-direction:270deg;
+    grid-column:3;
+    padding-block:clamp(190px,18vw,270px) 70px;
+  }
+  .theme-margin span {
+    position:relative;
+    padding:4px 0;
+    color:rgb(var(--margin-ink) / .86);
+    font:italic 700 clamp(1rem,1.75vw,1.74rem)/1.15 "Comic Neue",Georgia,serif;
+    white-space:nowrap;
+    transform:translateX(-3px) rotate(-9deg);
+  }
+  .theme-margin span:nth-child(even) {
+    color:rgb(var(--margin-detail) / .84);
+    transform:translateX(4px) rotate(7deg);
+  }
+  .theme-margin span::before {
+    content:"✧";
+    position:absolute;
+    top:-.55em;
+    left:-.6em;
+    color:rgb(var(--margin-detail) / .65);
+    font:normal .6em Georgia,serif;
+  }
+  .theme-margin span::after {
+    content:"";
+    position:absolute;
+    inset:auto 7% -3px 10%;
+    height:5px;
+    border-bottom:1.5px solid currentColor;
+    border-radius:50%;
+    opacity:.53;
+  }
+}
+
+/* Keep the side illustrations visible down the full margin. */
+@media (min-width:1051px) {
+  :is(.theme-sports,.theme-trajectory,.theme-experience,.theme-service)::before,
+  :is(.theme-sports,.theme-trajectory,.theme-experience,.theme-service)::after {
+    width:var(--theme-margin-width);
+    height:100%;
+    background-image:var(--theme-art);
+    background-position:var(--theme-edge-side) center;
+    background-size:auto 100%;
+    mask-image:linear-gradient(var(--theme-edge-direction),#000 75%,rgb(0 0 0 / .75) 87%,transparent);
+  }
 }
 .theme-body { width:calc(100% - var(--theme-gutter) - var(--theme-gutter)); max-width:var(--theme-body-max); margin-inline:auto; min-width:0; }
 .theme-about { --theme-tint:238 244 250; --theme-art:url("../images/homepage/backgrounds-hd/01-about-campus.webp"); }
@@ -149,8 +219,8 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
 .theme-news { --theme-tint:255 244 219; --theme-art:url("../images/homepage/backgrounds-hd/03-news-achievements.webp"); }
 .theme-trajectory { --theme-tint:252 246 234; --theme-art:url("../images/homepage/backgrounds-hd/04-research-trajectory.webp"); padding-top:clamp(27px,3.3vw,48px); }
 .theme-experience { --theme-tint:237 245 244; --theme-art:url("../images/homepage/backgrounds-hd/05-research-experience.webp"); }
-.theme-publications { --theme-tint:237 243 250; --theme-art:url("../images/homepage/backgrounds-hd/06-selected-publications.webp"); }
-.theme-ongoing { --theme-tint:241 239 251; --theme-art:url("../images/homepage/backgrounds-hd/07-ongoing-research.webp"); }
+.theme-publications { --theme-tint:237 243 250; --theme-art:url("../images/homepage/backgrounds-hd/06-selected-publications.webp"); --margin-ink:57 103 153; --margin-detail:145 105 51; }
+.theme-ongoing { --theme-tint:241 239 251; --theme-art:url("../images/homepage/backgrounds-hd/07-ongoing-research.webp"); --margin-ink:91 81 151; --margin-detail:43 110 127; }
 .theme-service { --theme-tint:248 240 229; --theme-art:url("../images/homepage/backgrounds-hd/08-academic-service.webp"); }
 h2 { width:fit-content; margin-bottom:12px; color:var(--heading); font-size:clamp(1.75rem,3.4vw,2.26rem); }
 h2::after { content:""; display:block; width:2.8rem; height:3px; margin-top:.13rem; border-radius:60% 45% 60% 45%; background:#d4a865; transform:rotate(-2deg); }
@@ -352,9 +422,9 @@ footer { text-align:center; color:var(--muted); padding:0 18px 22px; font-size:.
     padding-block:var(--theme-art-margin) 15px;
   }
   .theme-band::before {
-    background-image:var(--theme-art-shade),var(--theme-art);
-    background-position:center,center top;
-    background-size:100% 100%,100% auto;
+    background-image:var(--theme-art);
+    background-position:center top;
+    background-size:100% auto;
     mask-image:linear-gradient(#000 calc(var(--theme-art-margin) * .64),rgb(0 0 0 / .08) var(--theme-art-margin),transparent 86%);
   }
   .theme-sports { --theme-art-margin:clamp(50px,14vw,90px); }
