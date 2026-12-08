@@ -113,7 +113,7 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
 }
 .theme-margins { display:none; }
 
-/* Keep the illustrated edges sharp while tinting the area behind the text. */
+/* Soften the illustrated edges while keeping the area behind the text light. */
 @media (min-width:941px) {
   .theme-band {
     --theme-margin-width:max(var(--theme-gutter),calc((100% - var(--theme-body-max)) / 2));
@@ -130,6 +130,7 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
       var(--theme-art);
     background-position:center,var(--theme-edge-side) top;
     background-size:100% 100%,var(--theme-art-width) auto;
+    filter:blur(.75px);
   }
   .theme-band::before {
     inset:0 auto auto 0;
