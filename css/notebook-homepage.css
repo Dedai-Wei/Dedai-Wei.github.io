@@ -204,8 +204,8 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
 
 /* Keep the side illustrations visible down the full margin. */
 @media (min-width:1051px) {
-  :is(.theme-sports,.theme-trajectory,.theme-experience,.theme-service)::before,
-  :is(.theme-sports,.theme-trajectory,.theme-experience,.theme-service)::after {
+  :is(.theme-trajectory,.theme-experience,.theme-service)::before,
+  :is(.theme-trajectory,.theme-experience,.theme-service)::after {
     width:var(--theme-margin-width);
     height:100%;
     background-image:var(--theme-art);
@@ -216,7 +216,11 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
 }
 .theme-body { width:calc(100% - var(--theme-gutter) - var(--theme-gutter)); max-width:var(--theme-body-max); margin-inline:auto; min-width:0; }
 .theme-about { --theme-tint:238 244 250; --theme-art:url("../images/homepage/backgrounds-hd/01-about-campus.webp"); }
-.theme-sports { --theme-tint:255 241 222; --theme-art:url("../images/homepage/backgrounds-hd/02-sports-fitness.webp"); }
+.theme-sports {
+  --theme-tint:255 241 222;
+  --theme-art:url("../images/homepage/backgrounds-hd/02-sports-fitness.webp");
+  --theme-art-height:clamp(132px,13vw,186px);
+}
 .theme-news { --theme-tint:255 244 219; --theme-art:url("../images/homepage/backgrounds-hd/03-news-achievements.webp"); }
 .theme-trajectory { --theme-tint:252 246 234; --theme-art:url("../images/homepage/backgrounds-hd/04-research-trajectory.webp"); padding-top:clamp(27px,3.3vw,48px); }
 .theme-experience { --theme-tint:237 245 244; --theme-art:url("../images/homepage/backgrounds-hd/05-research-experience.webp"); }
@@ -368,6 +372,46 @@ h3 { color:var(--heading); font-size:1.25rem; }
 .paper-abstract { margin-top:6px; font-size:.87rem; line-height:1.6; }
 .paper-abstract h4 { margin-bottom:3px; color:var(--heading); font-size:1.02rem; }
 .paper-overview-label { margin-inline-end:.38em; color:var(--muted); font-size:.77rem; }
+.paper-figure-stack { display:contents; }
+.paper-journal-cover,.paper-journal-slot { display:none; }
+
+@media (min-width:1051px) {
+  .paper-body.with-journal-cover {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) clamp(64px,6.1vw,94px);
+    grid-template-rows:auto auto 1fr;
+    column-gap:clamp(12px,1.5vw,20px);
+    align-self:stretch;
+  }
+  .with-journal-cover > :is(.paper-heading,.paper-meta) { grid-column:1 / -1; }
+  .with-journal-cover > .paper-abstract { grid-area:3 / 1; align-self:start; }
+  .with-journal-cover > .paper-journal-cover { grid-area:3 / 2; align-self:end; }
+  .paper-journal-cover {
+    display:block;
+    width:100%;
+    height:auto;
+    max-height:124px;
+    object-fit:contain;
+    border-radius:3px;
+    box-shadow:0 2px 5px rgba(41,45,51,.14);
+  }
+  .paper-figure-stack {
+    display:grid;
+    grid-template-rows:auto minmax(0,1fr);
+    row-gap:9px;
+    align-self:stretch;
+  }
+  .paper-journal-slot { display:block; position:relative; }
+  .paper-journal-slot > .paper-journal-cover {
+    position:absolute;
+    top:0;
+    left:50%;
+    width:auto;
+    height:100%;
+    max-width:100%;
+    transform:translateX(-50%);
+  }
+}
 
 .ongoing-list { list-style:none; margin:0; padding:0; }
 .ongoing-list > li { padding:10px 0; }
