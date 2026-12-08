@@ -37,7 +37,7 @@
     }
   }
   </script>
-  <link rel="stylesheet" href="css/notebook-homepage.css?v=20261209-publication-covers">
+  <link rel="stylesheet" href="css/notebook-homepage.css?v=20261209-hero-and-ress">
 </head>
 <body>
   <nav class="nav" aria-label="Main navigation">
@@ -236,18 +236,14 @@
       <div class="theme-body">
         <h2>Full Publication List</h2>
         <div class="paper-grid">
-          <article class="paper" id="research-stressgdiff">
-            <div class="paper-figure-stack">
-              <a class="paper-cover" href="paper-images/stressgdiff-overview-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/stressgdiff-overview-20261023.webp" alt="StressGDiff framework overview from the manuscript" width="2000" height="1386" loading="lazy" decoding="async"></a>
-              <div class="paper-journal-slot">
-                <img class="paper-journal-cover" src="journal-images/reliability-engineering-system-safety.jpg" alt="" width="263" height="350" loading="lazy" decoding="async">
-              </div>
-            </div>
+          <article class="paper paper-full-abstract" id="research-stressgdiff">
+            <a class="paper-cover" href="paper-images/stressgdiff-overview-20261023.webp" target="_blank" rel="noopener"><img src="paper-images/stressgdiff-overview-20261023.webp" alt="StressGDiff framework overview from the manuscript" width="2000" height="1386" loading="lazy" decoding="async"></a>
             <div class="paper-body">
               <h3 class="paper-title">StressGDiff: Risk-Guided Heterogeneous Graph Diffusion for Stress-Scenario Discovery in Renewable-Rich Power Systems</h3>
               <p class="paper-meta"><strong>Dedai Wei</strong> · <span class="venue">Reliability Engineering &amp; System Safety</span>, 2026 · Second Author &amp; Corresponding Author <span class="status">Accepted</span> <span class="metric">JCR Q1 · IF 13.7</span></p>
               <div class="paper-abstract">
                 <h4>Abstract</h4>
+                <img class="paper-journal-cover" src="journal-images/reliability-engineering-system-safety.jpg" alt="" width="263" height="350" loading="lazy" decoding="async">
                 <p>As wind and solar penetration increases, power-system reliability risk is shifting from conventional capacity adequacy toward trajectory-level stress driven by load, renewable availability, reserve pressure, ramping demand, and scarcity-sensitive market signals. This paper proposes StressGDiff, a risk-guided heterogeneous graph diffusion framework for reliability-oriented stress screening in renewable-rich power systems. StressGDiff learns a graph-conditioned diffusion prior over load, wind, solar, and price nodes. During inference, the frozen prior is guided by train-derived objectives for net-load peaks, reserve-pressure accumulation, compound scarcity, and price-stress co-occurrence. Range, ramp, capacity, and hour-conditioned guardrails constrain the search to credible operating regions. On PJM 2023 test windows, StressGDiff increases the stress discovery rate from 0.114 to 0.999 and raises the reserve-pressure integral from 8.6 to 221.1 GWh, with zero raw range violations. On a 2024–2025 external holdout, the stress discovery rate reaches 1.000 and the reserve-pressure integral reaches 278.0 GWh. Robustness tests, mechanism interpretation, reserve screening, and RTS-GMLC DC-OPF replay show stable stress discovery associated with sustained reserve pressure, renewable drought, compound scarcity, and stronger load-shedding consequences. StressGDiff provides an interpretable stress-screening layer for reserve planning and operational risk identification in renewable-rich power systems.</p>
               </div>
             </div>

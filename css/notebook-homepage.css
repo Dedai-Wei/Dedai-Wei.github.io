@@ -50,11 +50,24 @@ strong { font-weight:650; }
 
 .hero {
   --hero-image:url("../images/homepage/campus-journey.png");
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
   scroll-margin-top:var(--anchor-offset);
   color:#fffaf0;
-  background:radial-gradient(ellipse 47% 108% at 45% 50%,rgba(12,25,42,.68),rgba(12,25,42,.55) 41%,rgba(12,25,42,.22) 72%,rgba(12,25,42,.04)),#152b3d var(--hero-image) center 25%/cover no-repeat;
+  background:#152b3d;
 }
-.hero-inner { max-width:1180px; margin:auto; padding:48px 30px 44px; display:grid; grid-template-columns:150px minmax(0,1fr); gap:33px; align-items:center; text-shadow:0 2px 5px #102335; }
+.hero::before {
+  content:"";
+  grid-area:1 / 1;
+  place-self:center;
+  width:min(100%,1600px);
+  aspect-ratio:1916 / 821;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse 47% 108% at 45% 50%,rgba(12,25,42,.68),rgba(12,25,42,.55) 41%,rgba(12,25,42,.22) 72%,rgba(12,25,42,.04)),
+    var(--hero-image) center / contain no-repeat;
+}
+.hero-inner { grid-area:1 / 1; width:100%; max-width:1180px; margin:auto; padding:48px 30px 44px; display:grid; grid-template-columns:150px minmax(0,1fr); gap:33px; align-items:center; text-shadow:0 2px 5px #102335; }
 .hero h1 { margin-bottom:6px; font-size:clamp(2.8rem,5.1vw,4rem); letter-spacing:-.035em; }
 .avatar { width:150px; height:150px; border:4px solid #fcf1d9; border-radius:50%; overflow:hidden; background:#d9e3e8; }
 .avatar img { display:block; width:100%; height:100%; object-fit:cover; object-position:center 28%; }
@@ -372,13 +385,13 @@ h3 { color:var(--heading); font-size:1.25rem; }
 .paper-abstract { margin-top:6px; font-size:.87rem; line-height:1.6; }
 .paper-abstract h4 { margin-bottom:3px; color:var(--heading); font-size:1.02rem; }
 .paper-overview-label { margin-inline-end:.38em; color:var(--muted); font-size:.77rem; }
-.paper-figure-stack { display:contents; }
-.paper-journal-cover,.paper-journal-slot { display:none; }
+.paper-journal-cover { display:none; }
 
 @media (min-width:1051px) {
+  .paper-grid { --paper-journal-width:clamp(64px,6.1vw,94px); }
   .paper-body.with-journal-cover {
     display:grid;
-    grid-template-columns:minmax(0,1fr) clamp(64px,6.1vw,94px);
+    grid-template-columns:minmax(0,1fr) var(--paper-journal-width);
     grid-template-rows:auto auto 1fr;
     column-gap:clamp(12px,1.5vw,20px);
     align-self:stretch;
@@ -395,21 +408,16 @@ h3 { color:var(--heading); font-size:1.25rem; }
     border-radius:3px;
     box-shadow:0 2px 5px rgba(41,45,51,.14);
   }
-  .paper-figure-stack {
-    display:grid;
-    grid-template-rows:auto minmax(0,1fr);
-    row-gap:9px;
-    align-self:stretch;
+  .paper-full-abstract { display:flow-root; }
+  .paper-full-abstract .paper-cover {
+    float:left;
+    width:var(--paper-figure-width);
+    margin:0 clamp(12px,1.6vw,20px) 8px 0;
   }
-  .paper-journal-slot { display:block; position:relative; }
-  .paper-journal-slot > .paper-journal-cover {
-    position:absolute;
-    top:0;
-    left:50%;
-    width:auto;
-    height:100%;
-    max-width:100%;
-    transform:translateX(-50%);
+  .paper-full-abstract .paper-journal-cover {
+    float:right;
+    width:var(--paper-journal-width);
+    margin:0 0 8px clamp(12px,1.6vw,20px);
   }
 }
 
@@ -449,8 +457,8 @@ footer { text-align:center; color:var(--muted); padding:0 18px 22px; font-size:.
   :root { --anchor-offset:142px; }
   .nav-inner { padding:8px 18px; }
   .nav-links { font-size:.74rem; }
-  .hero { background-image:linear-gradient(180deg,rgba(15,29,44,.02),rgba(15,29,44,.06) 30vw,#152b3d 43vw),var(--hero-image); background-position:center top; background-size:100% 100%,100% auto; }
-  .hero-inner { grid-template-columns:1fr; text-align:center; padding:clamp(102px,34vw,250px) 18px 22px; gap:11px; }
+  .hero::before { background:var(--hero-image) center / contain no-repeat; }
+  .hero-inner { grid-row:2; grid-template-columns:1fr; text-align:center; padding:16px 18px 22px; gap:11px; }
   .hero h1 { font-size:2.6rem; }
   .hero-affiliation { margin-inline:auto; }
   .hero-topics,.socials { justify-content:center; }
