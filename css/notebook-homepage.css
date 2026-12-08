@@ -111,9 +111,8 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
   background-position:center,center top;
   background-size:100% 100%,100% auto;
 }
-.theme-sports { overflow:clip; }
 .theme-sports::before,.theme-sports::after {
-  filter:blur(.9px) saturate(.78);
+  filter:blur(.9px) saturate(var(--theme-art-saturation));
   opacity:.89;
 }
 .theme-margins { display:none; }
@@ -122,6 +121,7 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
 @media (min-width:941px) {
   .theme-band {
     --theme-margin-width:max(var(--theme-gutter),calc((100% - var(--theme-body-max)) / 2));
+    overflow:clip;
   }
   .theme-band::before,.theme-band::after {
     content:"";
@@ -131,6 +131,7 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
     background-position:var(--theme-edge-side) center;
     background-size:auto 100%;
     mask-image:linear-gradient(var(--theme-edge-direction),#000 75%,rgb(0 0 0 / .75) 87%,transparent);
+    filter:blur(1.2px) saturate(var(--theme-art-saturation,1));
   }
   .theme-band::before {
     inset:0 auto auto 0;
@@ -184,6 +185,7 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
       linear-gradient(var(--margin-direction),rgb(var(--margin-ink) / .09),transparent);
     background-size:15px 15px,100% 100%;
     mask-image:linear-gradient(var(--margin-direction),#000 68%,transparent 98%);
+    filter:blur(.45px);
   }
   .theme-margin + .theme-margin {
     --margin-direction:270deg;
@@ -223,7 +225,12 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
 
 .theme-body { width:calc(100% - var(--theme-gutter) - var(--theme-gutter)); max-width:var(--theme-body-max); margin-inline:auto; min-width:0; }
 .theme-about { --theme-tint:238 244 250; --theme-art:url("../images/homepage/backgrounds-hd/01-about-campus.webp"); }
-.theme-sports { --theme-tint:255 241 222; --theme-art:url("../images/homepage/backgrounds-hd/02-sports-fitness.webp"); }
+.theme-sports {
+  --theme-tint:255 241 222;
+  --theme-art:url("../images/homepage/backgrounds-hd/02-sports-fitness.webp");
+  --theme-art-saturation:.78;
+  overflow:clip;
+}
 .theme-news { --theme-tint:255 244 219; --theme-art:url("../images/homepage/backgrounds-hd/03-news-achievements.webp"); }
 .theme-trajectory { --theme-tint:252 246 234; --theme-art:url("../images/homepage/backgrounds-hd/04-research-trajectory.webp"); padding-top:clamp(27px,3.3vw,48px); }
 .theme-experience { --theme-tint:237 245 244; --theme-art:url("../images/homepage/backgrounds-hd/05-research-experience.webp"); }
