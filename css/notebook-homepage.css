@@ -138,7 +138,7 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
 }
 .theme-margins { display:none; }
 
-/* Soften the illustrated edges while keeping the area behind the text light. */
+/* Keep the illustrated edges sharp while tinting the area behind the text. */
 @media (min-width:941px) {
   .theme-band {
     --theme-margin-width:max(var(--theme-gutter),calc((100% - var(--theme-body-max)) / 2));
@@ -155,7 +155,6 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
       var(--theme-art);
     background-position:center,var(--theme-edge-side) top;
     background-size:100% 100%,var(--theme-art-width) auto;
-    filter:blur(.75px);
   }
   .theme-band::before {
     inset:0 auto auto 0;
@@ -229,8 +228,8 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
 
 /* Keep the side illustrations visible down the full margin. */
 @media (min-width:1051px) {
-  :is(.theme-trajectory,.theme-experience,.theme-service)::before,
-  :is(.theme-trajectory,.theme-experience,.theme-service)::after {
+  :is(.theme-sports,.theme-trajectory,.theme-experience,.theme-service)::before,
+  :is(.theme-sports,.theme-trajectory,.theme-experience,.theme-service)::after {
     width:var(--theme-margin-width);
     height:100%;
     background-image:var(--theme-art);
@@ -241,11 +240,7 @@ main > section,.selected-publications,.about-personal,#trajectory,.research-list
 }
 .theme-body { width:calc(100% - var(--theme-gutter) - var(--theme-gutter)); max-width:var(--theme-body-max); margin-inline:auto; min-width:0; }
 .theme-about { --theme-tint:238 244 250; --theme-art:url("../images/homepage/backgrounds-hd/01-about-campus.webp"); }
-.theme-sports {
-  --theme-tint:255 241 222;
-  --theme-art:url("../images/homepage/backgrounds-hd/02-sports-fitness.webp");
-  --theme-art-height:clamp(132px,13vw,186px);
-}
+.theme-sports { --theme-tint:255 241 222; --theme-art:url("../images/homepage/backgrounds-hd/02-sports-fitness.webp"); }
 .theme-news { --theme-tint:255 244 219; --theme-art:url("../images/homepage/backgrounds-hd/03-news-achievements.webp"); }
 .theme-trajectory { --theme-tint:252 246 234; --theme-art:url("../images/homepage/backgrounds-hd/04-research-trajectory.webp"); padding-top:clamp(27px,3.3vw,48px); }
 .theme-experience { --theme-tint:237 245 244; --theme-art:url("../images/homepage/backgrounds-hd/05-research-experience.webp"); }
