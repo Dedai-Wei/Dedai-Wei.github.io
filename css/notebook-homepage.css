@@ -323,14 +323,28 @@ h3 { color:var(--heading); font-size:1.25rem; }
 }
 
 .experience-list { position:relative; }
-.experience-list::before { content:""; position:absolute; left:6px; top:10px; bottom:14px; border-left:1px dashed #baa991; }
+.experience-list::before { content:""; position:absolute; left:7px; top:10px; bottom:14px; border-left:1px dashed #baa991; }
 .experience-entry { --entry-accent:#3b6b66; position:relative; padding-left:25px; }
 .experience-entry + .experience-entry { margin-top:13px; }
 .experience-entry:nth-child(2) { --entry-accent:#7f532f; }
 .experience-entry:nth-child(3) { --entry-accent:#6e5880; }
 .experience-entry:nth-child(4) { --entry-accent:#4c6135; }
 .experience-entry:nth-child(5) { --entry-accent:#8f515e; }
-.experience-entry::before { content:""; position:absolute; inset:.4rem auto auto 2px; width:9px; height:9px; border-radius:50%; background:var(--entry-accent); box-shadow:0 0 0 3px var(--paper); }
+.experience-mark {
+  position:absolute;
+  inset:-2px auto auto -7px;
+  width:28px;
+  height:28px;
+  padding:2px;
+  border:1px solid var(--rule);
+  border-radius:7px;
+  background:var(--experience-logo) no-repeat content-box,#fffdf7;
+}
+/* Frame only the SKL-IoTSC emblem from the laboratory's co-branded header. */
+.experience-mark--skl-iotsc { --experience-logo:url("../images/homepage/affiliations/skl-iotsc.png") 18.4% 14% / 758% auto; }
+.experience-mark--macau { --experience-logo:url("../images/homepage/affiliations/university-of-macau.png") center / contain; }
+.experience-mark--macquarie { --experience-logo:url("../images/homepage/affiliations/macquarie-university.png") center / contain; }
+.experience-mark--hku { --experience-logo:url("../images/homepage/affiliations/university-of-hong-kong.png") center / contain; }
 .experience-entry h3 { margin:0 0 3px; font-size:1.16rem; line-height:1.26; }
 .experience-school { color:var(--entry-accent); }
 .experience-entry p { font-size:.88rem; line-height:1.56; }
