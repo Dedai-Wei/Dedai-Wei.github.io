@@ -48,22 +48,6 @@ strong { font-weight:650; }
 .nav-links a { white-space:nowrap; color:var(--ink); text-decoration:none; }
 .nav-links a:hover { color:var(--rust); text-decoration:underline; }
 
-.affiliation-mark {
-  display:block;
-  flex:none;
-  width:var(--affiliation-mark-size,28px);
-  height:var(--affiliation-mark-size,28px);
-  padding:2px;
-  border:1px solid var(--rule);
-  border-radius:7px;
-  background:var(--affiliation-logo) no-repeat content-box,#fffdf7;
-}
-/* Frame only the SKL-IoTSC emblem from the laboratory's co-branded header. */
-.affiliation-mark--skl-iotsc { --affiliation-logo:url("../images/homepage/affiliations/skl-iotsc.png") 18.4% 14% / 758% auto; }
-.affiliation-mark--macau { --affiliation-logo:url("../images/homepage/affiliations/university-of-macau.png") center / contain; }
-.affiliation-mark--macquarie { --affiliation-logo:url("../images/homepage/affiliations/macquarie-university.png") center / contain; }
-.affiliation-mark--hku { --affiliation-logo:url("../images/homepage/affiliations/university-of-hong-kong.png") center / contain; }
-
 .hero {
   --hero-image:url("../images/homepage/campus-journey.png");
   display:grid;
@@ -102,37 +86,6 @@ strong { font-weight:650; }
 .hero-affiliation { max-width:620px; color:#fff7e7; font-size:.88rem; line-height:1.44; }
 .hero-affiliation a { color:inherit; text-decoration-color:#ddcbb2; }
 .hero-affiliation a:hover { color:#fff; }
-.hero-collaborations { display:grid; justify-items:center; gap:4px; max-width:100%; }
-.hero-collaboration-label { color:#f3ddb7; font-size:.73rem; font-weight:650; line-height:1.28; }
-.hero-collaboration-list {
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-  gap:5px 7px;
-  padding:0;
-  margin:0;
-  list-style:none;
-}
-.hero-collaboration-list a {
-  display:flex;
-  align-items:center;
-  gap:6px;
-  min-height:34px;
-  height:100%;
-  padding:3px 8px 3px 4px;
-  border:1px solid rgb(236 221 188 / .6);
-  border-radius:8px;
-  background:rgb(20 37 50 / .88);
-  color:#fff7e7;
-  font-size:.74rem;
-  font-weight:650;
-  line-height:1.18;
-  text-align:left;
-  text-decoration:none;
-  text-shadow:none;
-}
-.hero-collaboration-list a:hover { color:#fff; background:#334f58; text-decoration:underline; }
-.hero-collaboration-list .affiliation-mark { --affiliation-mark-size:24px; border-radius:5px; }
 .hero-topics { display:flex; flex-wrap:wrap; justify-content:center; gap:6px; padding:0; margin:0; list-style:none; }
 .hero-topics li { padding:4px 9px; border:1px solid #cdbb9b; border-radius:16px; background:rgba(33,43,45,.87); color:#fff5d9; font-size:.75rem; text-shadow:none; }
 .hero-topics li:nth-child(2) { color:#ecf2dd; border-color:#b6c4a5; }
@@ -149,10 +102,10 @@ strong { font-weight:650; }
 .profile-link.lab { --profile-color:#3f6260; }
 .profile-link.entj { --profile-color:#74566c; }
 .profile-icon.text-icon { font-size:.68rem; letter-spacing:.04em; }
-.profile-link:focus-visible,.hero-affiliation a:focus-visible,.hero-collaboration-list a:focus-visible { outline-color:#fff4c9; }
+.profile-link:focus-visible,.hero-affiliation a:focus-visible { outline-color:#fff4c9; }
 
 main { --theme-gap:clamp(12px,1.2vw,18px); --theme-body-max:1120px; max-width:1600px; margin:0 auto; padding:22px clamp(8px,1.4vw,20px) 36px; display:grid; gap:var(--theme-gap); }
-main > section,.selected-publications,.about-personal,#trajectory,.research-list-heading,.research-titles,.ongoing-list > li,.paper[id],.experience-entry[id] { scroll-margin-top:var(--anchor-offset); }
+main > section,.selected-publications,.about-personal,#trajectory,.research-list-heading,.research-titles,.ongoing-list > li,.paper[id] { scroll-margin-top:var(--anchor-offset); }
 .about-section { display:grid; gap:var(--theme-gap); }
 .theme-band {
   --theme-gutter:clamp(62px,10%,172px);
@@ -377,7 +330,21 @@ h3 { color:var(--heading); font-size:1.25rem; }
 .experience-entry:nth-child(3) { --entry-accent:#6e5880; }
 .experience-entry:nth-child(4) { --entry-accent:#4c6135; }
 .experience-entry:nth-child(5) { --entry-accent:#8f515e; }
-.experience-mark { position:absolute; inset:-2px auto auto -7px; }
+.experience-mark {
+  position:absolute;
+  inset:-2px auto auto -7px;
+  width:28px;
+  height:28px;
+  padding:2px;
+  border:1px solid var(--rule);
+  border-radius:7px;
+  background:var(--experience-logo) no-repeat content-box,#fffdf7;
+}
+/* Frame only the SKL-IoTSC emblem from the laboratory's co-branded header. */
+.experience-mark--skl-iotsc { --experience-logo:url("../images/homepage/affiliations/skl-iotsc.png") 18.4% 14% / 758% auto; }
+.experience-mark--macau { --experience-logo:url("../images/homepage/affiliations/university-of-macau.png") center / contain; }
+.experience-mark--macquarie { --experience-logo:url("../images/homepage/affiliations/macquarie-university.png") center / contain; }
+.experience-mark--hku { --experience-logo:url("../images/homepage/affiliations/university-of-hong-kong.png") center / contain; }
 .experience-entry h3 { margin:0 0 3px; font-size:1.16rem; line-height:1.26; }
 .experience-school { color:var(--entry-accent); }
 .experience-entry p { font-size:.88rem; line-height:1.56; }
@@ -485,7 +452,6 @@ footer { text-align:center; color:var(--muted); padding:0 18px 22px; font-size:.
   .nav-inner { grid-template-columns:minmax(0,1fr) auto; gap:5px 14px; }
   .nav-links { grid-column:1 / -1; justify-content:flex-start; gap:4px 12px; }
   .language-switch { grid-area:1 / 2; }
-  .hero-inner { padding-block:7px; gap:5px; }
   .hero-topics li { padding:2px 7px; font-size:.7rem; }
   .profile-icon { width:38px; height:38px; }
   .profile-icon svg { width:18px; height:18px; }
@@ -523,10 +489,6 @@ footer { text-align:center; color:var(--muted); padding:0 18px 22px; font-size:.
   .about-copy { font-size:.91rem; }
   .about-phd { margin-top:2px; }
   .service-grid { grid-template-columns:1fr; }
-}
-@media (max-width:690px) {
-  .hero-collaborations { width:min(100%,362px); }
-  .hero-collaboration-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); width:100%; }
 }
 @media (max-width:600px) {
   .theme-publications,.theme-ongoing { --paper-figure-width:clamp(100px,33vw,160px); }
