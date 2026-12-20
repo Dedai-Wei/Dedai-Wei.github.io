@@ -429,6 +429,16 @@ h3 { color:var(--heading); font-size:1.25rem; }
 .ongoing-list h3 { margin:0 0 5px; font-size:1.13rem; line-height:1.22; }
 .ongoing-list p { font-size:.87rem; line-height:1.6; }
 .ongoing-list .research-meta { margin-bottom:5px; color:var(--muted); font-size:.8rem; }
+.research-figure { margin:10px 0 0; }
+.research-figure a { display:block; text-align:right; font-size:.78rem; }
+.research-figure img {
+  display:block;
+  width:100%;
+  height:auto;
+  margin-bottom:3px;
+  border:1px solid var(--rule);
+  border-radius:5px;
+}
 .research-overview figure { margin:0; }
 .about-trajectory img,.paper-cover img,.research-overview img { transition:filter .2s ease; }
 .about-trajectory a:hover img,.paper-cover:hover img,.research-overview a:hover img { filter:brightness(1.06); }
